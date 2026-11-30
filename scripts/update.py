@@ -95,6 +95,26 @@ def read_feed(query):
     return out
 
 
+STOP = {"for", "and", "the", "with", "inch", "in", "of", "a", "to", "laser", "pack", "set", "kit"}
+OTHER_SELLERS = re.compile(
+    r"\b(?:at|@|from|via)\s+(?:woot|home\s*depot|lowe'?s|target|best\s*buy|ebay|newegg|"
+    r"micro\s*center|harbor\s*freight|acme|ace|menards|sam'?s|kohl'?s|macy'?s|wayfair|"
+    r"rockler|woodcraft|bambu\s*lab\s*store|aliexpress|temu|b&h|adorama|staples)\b", re.I)
+
+
+def norm(word):
+    word = word.lower().strip(".,!?()[]\"'")
+    return word[:-1] if len(word) > 3 and word.endswith("s") else word
+
+
+def relevant(title, keyword):
+    """True when every meaningful word of the keyword appears in the deal title."""
+    words = {norm(w) for w in re.split(r"[\s/,-]+", title)}
+    need = [norm(w) for w in re.split(r"[\s/,-]+", keyword)
+            if w and norm(w) not in STOP and (len(w) > 1 or w.isdigit())]
+    return bool(need) and all(n in words for n in need)
+
+
 # ------------------------------------------------------------- price checks
 def jsonld_price(page):
     for block in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>',
@@ -186,9 +206,13 @@ def main():
                     errors.append(f"feed '{kw}': {type(e).__name__}")
                 time.sleep(1.5)
             for d in feed_cache[kw]:
-                deals.setdefault(d["url"], d)
+                if relevant(d["title"], kw) and not OTHER_SELLERS.search(d["title"]):
+                    deals.setdefault(d["url"], d)
+        kws = item.get("keywords", [])[:4]
         fresh = [d for d in deals.values()
-                 if datetime.fromisoformat(d["posted"]).timestamp() >= cutoff]
+                 if datetime.fromisoformat(d["posted"]).timestamp() >= cutoff
+                 and any(relevant(d["title"], k) for k in kws)
+                 and not OTHER_SELLERS.search(d["title"])]
         fresh.sort(key=lambda d: d["posted"], reverse=True)
 
         # 2) direct price checks for pasted product links
