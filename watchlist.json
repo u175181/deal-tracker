@@ -1,0 +1,43 @@
+{
+  "settings": {
+    "stores": ["Amazon", "Costco", "BJ's", "Walmart"],
+    "deal_alert_percent": 15,
+    "max_deals_per_item": 6
+  },
+  "categories": [
+    { "id": "laser", "name": "Laser engraving", "machine": "xTool S1" },
+    { "id": "wood", "name": "Woodworking & charcuterie", "machine": "Shop" },
+    { "id": "print", "name": "3D printing", "machine": "Bambu P2S" }
+  ],
+  "items": [
+    { "id": "basswood-3mm", "category": "laser", "name": "3mm basswood plywood sheets (12x12 packs)", "keywords": ["basswood plywood 3mm", "basswood sheets laser"], "target": 25, "urls": {} },
+    { "id": "hardwood-veneer-sheets", "category": "laser", "name": "Walnut / cherry plywood sheets for laser", "keywords": ["walnut plywood sheets laser", "cherry plywood laser"], "target": 30, "urls": {} },
+    { "id": "slate-coasters", "category": "laser", "name": "Slate coaster blanks", "keywords": ["slate coasters", "slate coaster blanks"], "target": 18, "urls": {} },
+    { "id": "cork-coasters", "category": "laser", "name": "Cork coaster blanks", "keywords": ["cork coasters blank", "cork coasters"], "target": 12, "urls": {} },
+    { "id": "cast-acrylic", "category": "laser", "name": "1/8\" cast acrylic sheets", "keywords": ["cast acrylic sheet 1/8", "acrylic sheets laser"], "target": 30, "urls": {} },
+    { "id": "anodized-cards", "category": "laser", "name": "Anodized aluminum business card blanks", "keywords": ["anodized aluminum business card blanks", "metal business card blanks"], "target": 20, "urls": {} },
+    { "id": "transfer-tape", "category": "laser", "name": "Laser masking / transfer tape", "keywords": ["transfer tape paper", "laser masking tape"], "target": 15, "urls": {} },
+    { "id": "xtool-s1-accessories", "category": "laser", "name": "xTool S1 accessories (air assist, honeycomb, rotary)", "keywords": ["xtool s1", "xtool air assist", "xtool rotary", "xtool honeycomb"], "target": null, "urls": {} },
+    { "id": "smoke-purifier", "category": "laser", "name": "Laser smoke purifier / inline fan", "keywords": ["xtool smoke purifier", "inline duct fan 6 inch"], "target": null, "urls": {} },
+
+    { "id": "walnut-lumber", "category": "wood", "name": "Walnut, maple & cherry boards", "keywords": ["walnut lumber", "hardwood boards walnut", "maple lumber"], "target": null, "urls": {} },
+    { "id": "mineral-oil", "category": "wood", "name": "Food-safe mineral oil / butcher block oil", "keywords": ["food grade mineral oil", "butcher block oil"], "target": 12, "urls": {} },
+    { "id": "board-butter", "category": "wood", "name": "Board butter / beeswax conditioner", "keywords": ["board butter", "cutting board wax", "beeswax wood conditioner"], "target": 12, "urls": {} },
+    { "id": "titebond-iii", "category": "wood", "name": "Titebond III wood glue", "keywords": ["titebond iii", "titebond 3"], "target": 15, "urls": {} },
+    { "id": "orbital-sander", "category": "wood", "name": "5\" random orbital sander", "keywords": ["random orbital sander", "dewalt orbital sander", "bosch orbital sander"], "target": 60, "urls": {} },
+    { "id": "sanding-discs", "category": "wood", "name": "5\" hook & loop sanding discs (80–400 grit)", "keywords": ["sanding discs 5 inch", "hook and loop sanding discs"], "target": 20, "urls": {} },
+    { "id": "clamps", "category": "wood", "name": "Bar / parallel clamps", "keywords": ["bar clamps", "parallel clamps", "pipe clamps"], "target": null, "urls": {} },
+    { "id": "router-bits", "category": "wood", "name": "Router + juice groove / roundover bits", "keywords": ["trim router", "router bit set", "juice groove router bit"], "target": null, "urls": {} },
+    { "id": "epoxy-resin", "category": "wood", "name": "Deep pour epoxy resin", "keywords": ["deep pour epoxy", "epoxy resin kit"], "target": 60, "urls": {} },
+    { "id": "board-handles", "category": "wood", "name": "Charcuterie board handles & rubber feet", "keywords": ["cutting board feet", "charcuterie board handles"], "target": 12, "urls": {} },
+
+    { "id": "bambu-pla", "category": "print", "name": "Bambu PLA Basic / Matte filament", "keywords": ["bambu pla", "bambu lab filament", "pla filament"], "target": 15, "urls": {} },
+    { "id": "petg-hf", "category": "print", "name": "PETG HF filament", "keywords": ["petg hf", "petg filament"], "target": 16, "urls": {} },
+    { "id": "silk-pla", "category": "print", "name": "Silk / multicolor PLA", "keywords": ["silk pla", "dual color silk pla"], "target": 18, "urls": {} },
+    { "id": "ams", "category": "print", "name": "AMS 2 Pro / AMS HT", "keywords": ["bambu ams", "ams 2 pro", "ams ht"], "target": null, "urls": {} },
+    { "id": "p2s-nozzles", "category": "print", "name": "P2S hardened steel nozzles (0.4 / 0.6)", "keywords": ["bambu hardened nozzle", "bambu p2s nozzle"], "target": null, "urls": {} },
+    { "id": "build-plates", "category": "print", "name": "Textured PEI build plates", "keywords": ["textured pei plate bambu", "pei build plate"], "target": 25, "urls": {} },
+    { "id": "filament-dryer", "category": "print", "name": "Filament dryer", "keywords": ["filament dryer", "sunlu filament dryer"], "target": 45, "urls": {} },
+    { "id": "bambu-p2s", "category": "print", "name": "Bambu Lab P2S / P2S Combo (gift wish)", "keywords": ["bambu p2s", "bambu lab p2s"], "target": null, "urls": {} }
+  ]
+}

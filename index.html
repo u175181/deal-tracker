@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Holiday Deal Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday shop tool, a little playful
+   IDEA a shop wall: walnut header board, each item a tagged bin with four store price slots
+   PICTURE the board of items itself, deals stamped in laser red
+   COLOUR white ground, walnut #2b1b12 band, laser red accent, filament green for "at or under target"
+   TYPE Archivo 800 + Archivo
+   LAYOUT header band with countdown + stats; filters; card grid (3 cols laptop, 2 at 720, 1 phone) */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#14100d);--card:light-dark(#ffffff,#1d1713);--soft:light-dark(#f4f1ed,#251e19);
+--ink:light-dark(#21160f,#f3ece5);--mute:light-dark(#6d5f55,#b3a69b);--line:light-dark(#e4ddd6,#3a3029);
+--walnut:#2b1b12;--walnut2:#4a2f1f;--maple:#e9c99a;--red:light-dark(#d9381e,#ff6a4d);--green:light-dark(#18804a,#4fd18b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--walnut);color:#f7efe6;padding-block:calc(env(safe-area-inset-top,0px) + 28px) 26px;background-image:repeating-linear-gradient(100deg,transparent 0 14px,rgba(255,255,255,.025) 14px 15px,transparent 15px 31px)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+.brand{color:var(--maple);font-weight:600;font-size:15px;margin:0 0 6px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800}
+.sub{margin:8px 0 0;color:#d9c9b8;max-width:60ch}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{background:var(--walnut2);border-radius:10px;padding:10px 14px;min-width:104px}
+.stat b{display:block;font-size:28px;line-height:1.1;font-weight:800;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:#d9c9b8}
+.stat.hot b{color:#ff8a70}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:12px}
+.bar .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 13px;cursor:pointer;min-height:38px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:hover{border-color:var(--mute)}
+input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:40px}
+#q{flex:1 1 180px}
+.btn{font:inherit;font-weight:600;border:0;border-radius:8px;padding:9px 16px;background:var(--red);color:#fff;cursor:pointer;min-height:40px;text-decoration:none;display:inline-flex;align-items:center}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+main{padding-block:22px 60px}
+.note{font-size:14px;color:var(--mute);margin:0 0 16px}
+.note.warn{color:var(--red)}
+h2{font-size:22px;letter-spacing:-.01em;margin:28px 0 12px;font-weight:800}
+.hotlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.deal{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);text-decoration:none}
+.deal:hover{border-color:var(--red)}
+.deal .t{font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.deal .p{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.deal .p.ok{color:var(--green)}
+.age{font-size:13px;color:var(--mute);white-space:nowrap}
+.deal .t .age{white-space:normal}
+.tag{font-size:12px;font-weight:600;border-radius:5px;padding:2px 7px;white-space:nowrap;color:#fff}
+.s-Amazon{background:#c96f00}.s-Costco{background:#c2172f}.s-BJs{background:#7a1422}.s-Walmart{background:#0a5bc4}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.stat{min-width:0;padding:8px 10px}.stat b{font-size:24px}.bar{position:static}.bar .chips{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:2px;scrollbar-width:none}.chip{white-space:nowrap}#addBtn{width:100%;justify-content:center}}
+.card{border:1px solid var(--line);border-radius:12px;background:var(--card);display:flex;flex-direction:column;overflow:hidden}
+.card.isdeal{border-color:var(--red);box-shadow:0 0 0 1px var(--red) inset}
+.ch{padding:14px 14px 10px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.ch h3{margin:0;font-size:17px;line-height:1.25}
+.cat{font-size:13px;color:var(--mute);margin-top:3px}
+.stamp{align-self:start;font-size:12px;font-weight:800;color:var(--red);border:2px solid var(--red);border-radius:6px;padding:2px 6px;transform:rotate(-4deg);white-space:nowrap}
+.stores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);background:var(--soft)}
+.st{padding:8px 6px;text-align:center;border-right:1px solid var(--line);font-size:13px;text-decoration:none;display:block}
+.st:last-child{border-right:0}
+.st b{display:block;font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.st small{color:var(--mute)}
+.st:hover{background:var(--line)}
+.st.best b{color:var(--green)}
+.cd{padding:10px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cd a{font-size:14px;text-decoration:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:baseline}
+.cd a:hover .tt{text-decoration:underline}
+.cd .tt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.empty{font-size:14px;color:var(--mute)}
+.cf{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 14px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.cf span:last-child{white-space:nowrap}
+.cf button{font:inherit;font-size:13px;background:none;border:0;color:var(--mute);cursor:pointer;padding:6px 4px;text-decoration:underline}
+.spark{display:block;width:100%;height:28px}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:0;width:min(560px,calc(100vw - 32px))}
+dialog::backdrop{background:rgba(20,12,8,.55)}
+form.f{padding:20px;display:grid;gap:12px}
+.f h3{margin:0;font-size:22px}
+.f label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.f .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.f .hint{font-weight:400;color:var(--mute);font-size:13px}
+.f .acts{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.lh{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lh h2{margin-bottom:12px}
+#delCat{color:var(--red);border-color:var(--red);margin-top:16px}
+footer{font-size:13px;color:var(--mute);padding-block:20px 40px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header class="pad"><div class="wrap top">
+  <div>
+    <p class="brand">Legacy Wood Works &amp; Beyond</p>
+    <h1>Holiday Deal Tracker</h1>
+    <p class="sub">Laser, sawdust and filament deals from Amazon, Costco, BJ's and Walmart. Refreshes itself every 3 hours, no coffee required.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="sDays">–</b><span>days to Dec 25</span></div>
+    <div class="stat hot"><b id="sHot">–</b><span>at or under target</span></div>
+    <div class="stat"><b id="sDeals">–</b><span>fresh deals</span></div>
+  </div>
+</div></header>
+
+<div class="bar pad"><div class="wrap">
+  <div class="chips" id="cats"></div>
+  <div class="chips" id="stores"></div>
+  <input id="q" type="search" placeholder="Search items or deals" aria-label="Search">
+  <button class="chip" id="onlyDeals" aria-pressed="false">Deals only</button>
+  <button class="btn" id="addBtn">+ Track an item</button>
+</div></div>
+
+<main class="pad"><div class="wrap">
+  <p class="note" id="status">Loading…</p>
+  <h2>Hot right now</h2>
+  <div class="hotlist" id="hot"></div>
+  <div class="lh"><h2 id="listHead">Your watchlist</h2><button class="chip" id="delCat" hidden></button></div>
+  <div class="grid" id="grid"></div>
+</div></main>
+
+<footer class="pad"><div class="wrap">Deals come from Slickdeals' public feeds; prices come from the product links you add. Always double-check the price at checkout. Some stores block automated checks, so tap a store box to see it live.</div></footer>
+
+<dialog id="dlg"><form class="f" id="form" method="dialog">
+  <h3 id="fTitle">Track an item</h3>
+  <label>Item name<input id="fName" required maxlength="120" placeholder="e.g. Maple cutting board blanks"></label>
+  <div class="row">
+    <label>Category<input id="fCat" list="catList" required maxlength="40" placeholder="Pick or type a new one"></label>
+    <label>Target price ($)<input id="fTarget" type="number" min="0" step="0.01" inputmode="decimal" placeholder="optional"></label>
+  </div>
+  <datalist id="catList"></datalist>
+  <label>Search words <span class="hint">comma separated, up to 4. These match deal posts.</span><input id="fKw" maxlength="240" placeholder="maple board, maple lumber"></label>
+  <label>Amazon link <span class="hint">optional, enables price history</span><input id="uAmazon" type="url" placeholder="https://www.amazon.com/dp/…"></label>
+  <label>Costco link<input id="uCostco" type="url" placeholder="https://www.costco.com/…"></label>
+  <label>BJ's link<input id="uBJs" type="url" placeholder="https://www.bjs.com/product/…"></label>
+  <label>Walmart link<input id="uWalmart" type="url" placeholder="https://www.walmart.com/ip/…"></label>
+  <p class="hint" id="fHint">Saving opens a pre-filled GitHub issue. Press "Create" there and the tracker updates itself in about a minute.</p>
+  <div class="acts"><button type="button" class="btn ghost" id="fCancel">Cancel</button><button class="btn" id="fSave">Save to tracker</button></div>
+</form></dialog>
+
+<script>
+{
+const STORES=["Amazon","Costco","BJ's","Walmart"];
+const SEARCH={Amazon:q=>"https://www.amazon.com/s?k="+q,Costco:q=>"https://www.costco.com/CatalogSearch?keyword="+q,"BJ's":q=>"https://www.bjs.com/search/"+q,Walmart:q=>"https://www.walmart.com/search?q="+q};
+// Set this if the page isn't hosted on <user>.github.io/<repo>, e.g. "myname/deal-tracker"
+const REPO_OVERRIDE="";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||"")?u:"#";
+const money=v=>v==null?"":"$"+(v>=100?Math.round(v):v.toFixed(2));
+const cls=s=>"s-"+s.replace(/\W/g,"");
+const $=id=>document.getElementById(id);
+const st={cat:"all",stores:new Set(STORES),q:"",only:false,watch:null,data:null};
+try{const s=JSON.parse(localStorage.getItem("dt-filters")||"{}");if(s.cat)st.cat=s.cat;if(s.stores)st.stores=new Set(s.stores);st.only=!!s.only}catch(e){}
+const saveF=()=>{try{localStorage.setItem("dt-filters",JSON.stringify({cat:st.cat,stores:[...st.stores],only:st.only}))}catch(e){}};
+
+function repo(){
+  if(REPO_OVERRIDE)return REPO_OVERRIDE;
+  const h=location.hostname.match(/^([^.]+)\.github\.io$/);const seg=location.pathname.split("/").filter(Boolean)[0];
+  return h&&seg?h[1]+"/"+seg:null;
+}
+function ago(iso){const d=(Date.now()-new Date(iso))/36e5;return d<1?Math.max(1,Math.round(d*60))+" min ago":d<24?Math.round(d)+"h ago":Math.round(d/24)+"d ago"}
+function days(){const n=new Date(),x=new Date(n.getFullYear(),11,25);if(n>x)x.setFullYear(x.getFullYear()+1);return Math.ceil((x-n)/864e5)}
+
+async function load(){
+  $("sDays").textContent=days();
+  try{
+    const [w,d]=await Promise.all(["watchlist.json","data.json"].map(f=>fetch(f+"?t="+Date.now()).then(r=>{if(!r.ok)throw new Error(f);return r.json()})));
+    st.watch=w;st.data=d;
+  }catch(e){$("status").textContent="Couldn't load the tracker data. If you opened this file directly, host it on GitHub Pages (see README).";$("status").className="note warn";return}
+  render();
+}
+
+function itemView(it){
+  const d=(st.data.items||[]).find(x=>x.id===it.id)||{deals:[],prices:{}};
+  const deals=(d.deals||[]).filter(x=>st.stores.has(x.store));
+  const prices=d.prices||{};
+  const known=STORES.filter(s=>prices[s]?.current!=null).map(s=>prices[s].current);
+  const best=known.length?Math.min(...known):null;
+  const dealPrices=deals.map(x=>x.price).filter(v=>v!=null);
+  const low=Math.min(...[best,...dealPrices].filter(v=>v!=null));
+  const hit=it.target!=null&&isFinite(low)&&low<=it.target;
+  return{it,deals,prices,best,hit,low:isFinite(low)?low:null};
+}
+
+function spark(prices){
+  const h=STORES.flatMap(s=>prices[s]?.history||[]).sort((a,b)=>a[0]<b[0]?-1:1);
+  if(h.length<2)return"";
+  const v=h.map(x=>x[1]),mn=Math.min(...v),mx=Math.max(...v),W=300,H=28;
+  const pts=v.map((y,i)=>`${(i/(v.length-1)*W).toFixed(1)},${(mx===mn?H/2:H-3-(y-mn)/(mx-mn)*(H-6)).toFixed(1)}`).join(" ");
+  return`<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-label="Price history"><polyline points="${pts}" fill="none" stroke="var(--green)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
+}
+
+function card(v,catName){
+  const{it,deals,prices,best}=v;const q=encodeURIComponent(it.keywords?.[0]||it.name);
+  const slots=STORES.map(s=>{const p=prices[s];const has=p?.current!=null;
+    const url=p?.url?safeUrl(p.url):SEARCH[s](q);
+    const sub=has?(p.low<p.current?"low "+money(p.low):"lowest yet"):p?.status&&p.status!=="ok"?"check live":"search";
+    return`<a class="st${has&&p.current===best?" best":""}" href="${esc(url)}" target="_blank" rel="noopener"><small>${esc(s)}</small><b>${has?money(p.current):"—"}</b><small>${esc(sub)}</small></a>`}).join("");
+  const list=deals.length?deals.slice(0,4).map(x=>`<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener"><span class="tag ${cls(x.store)}">${esc(x.store)}</span><span class="tt">${esc(x.title)}</span><span class="age">${ago(x.posted)}</span></a>`).join(""):`<span class="empty">No posted deals in the last 3 weeks. Patience, grasshopper.</span>`;
+  return`<article class="card${v.hit?" isdeal":""}">
+   <div class="ch"><div><h3>${esc(it.name)}</h3><div class="cat">${esc(catName)}${it.target!=null?" · target "+money(it.target):""}${it.pending?" · <b>waiting for next update</b>":""}</div></div>${v.hit?`<span class="stamp">DEAL ${money(v.low)}</span>`:""}</div>
+   <div class="stores">${slots}</div>${spark(prices)}
+   <div class="cd">${list}</div>
+   <div class="cf"><span>${it.keywords?.length?esc(it.keywords.slice(0,2).join(", ")):""}</span><span><button data-edit="${esc(it.id)}">Edit</button><button data-del="${esc(it.id)}">Remove</button></span></div></article>`;
+}
+
+function render(){
+  const w=st.watch,cats=w.categories;
+  const catName=id=>(cats.find(c=>c.id===id)||{name:id}).name;
+  $("cats").innerHTML=[{id:"all",name:"All"},...cats].map(c=>`<button class="chip" data-cat="${esc(c.id)}" aria-pressed="${st.cat===c.id}">${esc(c.name)}${c.machine&&c.machine!=="Shop"?" · "+esc(c.machine):""}</button>`).join("");
+  $("stores").innerHTML=STORES.map(s=>`<button class="chip" data-store="${esc(s)}" aria-pressed="${st.stores.has(s)}">${esc(s)}</button>`).join("");
+  $("onlyDeals").setAttribute("aria-pressed",st.only);
+  $("catList").innerHTML=cats.map(c=>`<option value="${esc(c.name)}">`).join("");
+  const pend=pending().filter(p=>!w.items.some(i=>i.name.toLowerCase()===p.name.toLowerCase()));
+  const all=[...w.items,...pend].map(itemView);
+  const q=st.q.toLowerCase();
+  const shown=all.filter(v=>(st.cat==="all"||v.it.category===st.cat)&&(!st.only||v.hit||v.deals.length)&&(!q||(v.it.name+" "+(v.it.keywords||[]).join(" ")+" "+v.deals.map(d=>d.title).join(" ")).toLowerCase().includes(q)));
+  shown.sort((a,b)=>(b.hit-a.hit)||(b.deals.length>0)-(a.deals.length>0));
+  $("grid").innerHTML=shown.map(v=>card(v,catName(v.it.category))).join("")||`<p class="empty">Nothing matches. Try another filter, or add the item.</p>`;
+  $("listHead").textContent=`Your watchlist (${shown.length})`;
+  const cur=cats.find(c=>c.id===st.cat),dc=$("delCat");dc.hidden=!cur;delete dc.dataset.sure;
+  if(cur){const n=w.items.filter(i=>i.category===cur.id).length;dc.textContent=`Remove "${cur.name}" category`+(n?` and its ${n} item${n>1?"s":""}`:"")}
+  const hot=shown.flatMap(v=>v.deals.map(d=>({...d,item:v.it}))).sort((a,b)=>a.posted<b.posted?1:-1);
+  const seen=new Set();const top=hot.filter(d=>!seen.has(d.url)&&seen.add(d.url)).slice(0,8);
+  $("hot").innerHTML=top.map(d=>{const ok=d.item.target!=null&&d.price!=null&&d.price<=d.item.target;
+    return`<a class="deal" href="${esc(safeUrl(d.url))}" target="_blank" rel="noopener"><span class="tag ${cls(d.store)}">${esc(d.store)}</span><span class="t">${esc(d.title)}<br><span class="age">${esc(d.item.name)} · ${ago(d.posted)}</span></span><span class="p${ok?" ok":""}">${money(d.price)}</span></a>`}).join("")||`<p class="empty">No fresh deals yet. The first automatic update fills this in.</p>`;
+  $("sHot").textContent=all.filter(v=>v.hit).length;
+  $("sDeals").textContent=new Set(all.flatMap(v=>v.deals.map(d=>d.url))).size;
+  const u=st.data.updated;const err=(st.data.errors||[]).length;
+  $("status").textContent=u?`Last checked ${ago(u)} (${new Date(u).toLocaleString()}). Next check within 3 hours.${err?` ${err} feed lookups failed this round and will retry.`:""}`:"Waiting for the first automatic update. On GitHub: Actions → Update deals → Run workflow to start it now.";
+}
+
+// ---- add / edit / remove through GitHub issues (no servers, no AI usage)
+function pending(){try{return JSON.parse(localStorage.getItem("dt-pending")||"[]")}catch(e){return[]}}
+function addPending(x){try{localStorage.setItem("dt-pending",JSON.stringify([...pending(),x].slice(-20)))}catch(e){}}
+function issueUrl(title,payload,note){
+  const r=repo();if(!r)return null;
+  const body=`${note}\n\n\`\`\`json\n${JSON.stringify(payload,null,1)}\n\`\`\`\n\n_Created by the Holiday Deal Tracker page. Just press **Create** below._`;
+  return`https://github.com/${r}/issues/new?title=${encodeURIComponent("[tracker] "+title)}&body=${encodeURIComponent(body)}`;
+}
+function go(url){if(!url){$("status").textContent="Can't find the GitHub repo for this page. Set REPO_OVERRIDE in index.html.";$("status").className="note warn";return false}window.open(url,"_blank","noopener");return true}
+let editing=null;
+function openForm(it){
+  editing=it||null;const cats=st.watch.categories;
+  $("fTitle").textContent=it?"Edit item":"Track an item";
+  $("fName").value=it?.name||"";$("fCat").value=it?(cats.find(c=>c.id===it.category)||{name:it.category}).name:(cats.find(c=>c.id===st.cat)?.name||"");
+  $("fTarget").value=it?.target??"";$("fKw").value=(it?.keywords||[]).join(", ");
+  STORES.forEach(s=>$("u"+s.replace(/\W/g,"")).value=it?.urls?.[s]||"");
+  $("dlg").showModal();
+}
+$("form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const urls={};STORES.forEach(s=>{const v=$("u"+s.replace(/\W/g,"")).value.trim();if(v)urls[s]=v});
+  const p={action:editing?"edit":"track",id:editing?.id,name:$("fName").value.trim(),category:$("fCat").value.trim(),
+    target:$("fTarget").value===""?null:+$("fTarget").value,keywords:$("fKw").value.split(",").map(s=>s.trim()).filter(Boolean).slice(0,4),urls};
+  if(!editing)delete p.id;
+  if(go(issueUrl((editing?"Edit: ":"Track: ")+p.name,p,editing?"Update this tracked item.":"Please start tracking this item."))){
+    if(!editing){const cat=st.watch.categories.find(c=>c.name.toLowerCase()===p.category.toLowerCase());addPending({...p,id:"pending-"+Date.now(),category:cat?cat.id:p.category,pending:true})}
+    $("dlg").close();render();
+  }
+});
+$("fCancel").onclick=()=>$("dlg").close();
+$("addBtn").onclick=()=>openForm();
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-cat],[data-store],[data-edit],[data-del]");if(!t)return;
+  if(t.dataset.cat){st.cat=t.dataset.cat}
+  else if(t.dataset.store){const s=t.dataset.store;st.stores.has(s)&&st.stores.size>1?st.stores.delete(s):st.stores.add(s)}
+  else if(t.dataset.edit){const it=st.watch.items.find(i=>i.id===t.dataset.edit);if(it)openForm(it);return}
+  else if(t.dataset.del){const it=st.watch.items.find(i=>i.id===t.dataset.del);
+    if(!it){try{localStorage.setItem("dt-pending",JSON.stringify(pending().filter(p=>p.id!==t.dataset.del)))}catch(e){}render();return}
+    if(t.dataset.sure){go(issueUrl("Untrack: "+it.name,{action:"untrack",id:it.id},"Stop tracking this item."));return}
+    t.dataset.sure="1";t.textContent="Tap again to remove";setTimeout(()=>{delete t.dataset.sure;t.textContent="Remove"},4000);return}
+  saveF();render();
+});
+$("delCat").onclick=()=>{const dc=$("delCat"),cur=st.watch.categories.find(c=>c.id===st.cat);if(!cur)return;
+  if(!dc.dataset.sure){dc.dataset.sure="1";dc.textContent="Tap again to confirm. This removes every item in it";setTimeout(()=>{if(dc.dataset.sure)render()},5000);return}
+  if(go(issueUrl("Remove category: "+cur.name,{action:"remove_category",id:cur.id},"Remove this category and every item in it."))){st.cat="all";saveF();render()}};
+$("onlyDeals").onclick=()=>{st.only=!st.only;saveF();render()};
+$("q").addEventListener("input",e=>{st.q=e.target.value;render()});
+load();
+setInterval(load,15*60*1000); // pick up new data while the page stays open
+}
+</script>
+</body>
+</html>
