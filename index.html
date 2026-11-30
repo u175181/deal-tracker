@@ -93,6 +93,8 @@ form.f{padding:20px;display:grid;gap:12px}
 .lh{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .lh h2{margin-bottom:12px}
 #delCat{color:var(--red);border-color:var(--red);margin-top:16px}
+.old{opacity:.62}
+.old .age{color:var(--red)}
 footer{font-size:13px;color:var(--mute);padding-block:20px 40px;border-top:1px solid var(--line)}
 </style>
 </head>
@@ -101,11 +103,11 @@ footer{font-size:13px;color:var(--mute);padding-block:20px 40px;border-top:1px s
   <div>
     <p class="brand">Legacy Wood Works &amp; Beyond</p>
     <h1>Holiday Deal Tracker</h1>
-    <p class="sub">Laser, sawdust and filament deals from Amazon, Costco, BJ's and Walmart. Refreshes itself every 3 hours, no coffee required.</p>
+    <p class="sub">Laser, sawdust and filament deals from Amazon, Costco, BJ's and Walmart. Finds prices and refreshes itself every 3 hours, no coffee required.</p>
   </div>
   <div class="stats">
     <div class="stat"><b id="sDays">–</b><span>days to Dec 25</span></div>
-    <div class="stat hot"><b id="sHot">–</b><span>at or under target</span></div>
+    <div class="stat hot"><b id="sHot">–</b><span>deals &amp; price drops</span></div>
     <div class="stat"><b id="sDeals">–</b><span>fresh deals</span></div>
   </div>
 </div></header>
@@ -126,7 +128,7 @@ footer{font-size:13px;color:var(--mute);padding-block:20px 40px;border-top:1px s
   <div class="grid" id="grid"></div>
 </div></main>
 
-<footer class="pad"><div class="wrap">Deals come from Slickdeals' public feeds; prices come from the product links you add. Always double-check the price at checkout. Some stores block automated checks, so tap a store box to see it live.</div></footer>
+<footer class="pad"><div class="wrap">Deal prices are what each deal cost when it was posted on Slickdeals (last 7 days; older than 3 days is marked "may have ended"). Store prices are found automatically by searching Walmart and Amazon every 3 hours (the cheapest matching product); paste a product link to track one exact item. Always double-check the price at checkout. Some stores block automated checks, so tap a store box to see it live.</div></footer>
 
 <dialog id="dlg"><form class="f" id="form" method="dialog">
   <h3 id="fTitle">Track an item</h3>
@@ -165,6 +167,7 @@ function repo(){
   const h=location.hostname.match(/^([^.]+)\.github\.io$/);const seg=location.pathname.split("/").filter(Boolean)[0];
   return h&&seg?h[1]+"/"+seg:null;
 }
+const OLD_H=72;const isOld=iso=>(Date.now()-new Date(iso))/36e5>OLD_H;const agoTxt=iso=>ago(iso)+(isOld(iso)?" · may have ended":"");
 function ago(iso){const d=(Date.now()-new Date(iso))/36e5;return d<1?Math.max(1,Math.round(d*60))+" min ago":d<24?Math.round(d)+"h ago":Math.round(d/24)+"d ago"}
 function days(){const n=new Date(),x=new Date(n.getFullYear(),11,25);if(n>x)x.setFullYear(x.getFullYear()+1);return Math.ceil((x-n)/864e5)}
 
@@ -181,16 +184,23 @@ function itemView(it){
   const d=(st.data.items||[]).find(x=>x.id===it.id)||{deals:[],prices:{}};
   const deals=(d.deals||[]).filter(x=>st.stores.has(x.store));
   const prices=d.prices||{};
-  const known=STORES.filter(s=>prices[s]?.current!=null).map(s=>prices[s].current);
-  const best=known.length?Math.min(...known):null;
-  const dealPrices=deals.map(x=>x.price).filter(v=>v!=null);
-  const low=Math.min(...[best,...dealPrices].filter(v=>v!=null));
+  const shown=STORES.filter(s=>st.stores.has(s)&&prices[s]?.current!=null);
+  const best=shown.length?Math.min(...shown.map(s=>prices[s].current)):null;
+  // target stamp: only exact products (pasted links) and fresh deal posts; auto search finds "a" matching product
+  const exact=shown.filter(s=>!prices[s].auto).map(s=>prices[s].current);
+  const dealPrices=deals.filter(x=>!isOld(x.posted)).map(x=>x.price).filter(v=>v!=null);
+  const low=Math.min(...[...exact,...dealPrices]);
   const hit=it.target!=null&&isFinite(low)&&low<=it.target;
-  return{it,deals,prices,best,hit,low:isFinite(low)?low:null};
+  // price drop: today's price at least 10% under its usual (median of history)
+  let drop=null;
+  for(const s of shown){const h=(prices[s].history||[]).map(x=>x[1]);if(h.length<3)continue;
+    const m=[...h].sort((a,b)=>a-b)[Math.floor(h.length/2)];if(prices[s].current<=m*0.9&&(!drop||prices[s].current<drop.price))drop={store:s,price:prices[s].current,was:m}}
+  return{it,deals,prices,best,hit,drop,low:isFinite(low)?low:null};
 }
 
 function spark(prices){
-  const h=STORES.flatMap(s=>prices[s]?.history||[]).sort((a,b)=>a[0]<b[0]?-1:1);
+  const cand=STORES.filter(s=>st.stores.has(s)&&prices[s]?.current!=null&&(prices[s].history||[]).length>1).sort((a,b)=>prices[a].current-prices[b].current);
+  const h=cand.length?prices[cand[0]].history:[];
   if(h.length<2)return"";
   const v=h.map(x=>x[1]),mn=Math.min(...v),mx=Math.max(...v),W=300,H=28;
   const pts=v.map((y,i)=>`${(i/(v.length-1)*W).toFixed(1)},${(mx===mn?H/2:H-3-(y-mn)/(mx-mn)*(H-6)).toFixed(1)}`).join(" ");
@@ -201,11 +211,11 @@ function card(v,catName){
   const{it,deals,prices,best}=v;const q=encodeURIComponent(it.keywords?.[0]||it.name);
   const slots=STORES.map(s=>{const p=prices[s];const has=p?.current!=null;
     const url=p?.url?safeUrl(p.url):SEARCH[s](q);
-    const sub=has?(p.low<p.current?"low "+money(p.low):"lowest yet"):p?.status&&p.status!=="ok"?"check live":"search";
+    const sub=has?(p.auto?"cheapest match":(p.low<p.current?"low "+money(p.low):"lowest yet")):p?.status==="blocked"||String(p?.status).startsWith("error")?"check live":"search";
     return`<a class="st${has&&p.current===best?" best":""}" href="${esc(url)}" target="_blank" rel="noopener"><small>${esc(s)}</small><b>${has?money(p.current):"—"}</b><small>${esc(sub)}</small></a>`}).join("");
-  const list=deals.length?deals.slice(0,4).map(x=>`<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener"><span class="tag ${cls(x.store)}">${esc(x.store)}</span><span class="tt">${esc(x.title)}</span><span class="age">${ago(x.posted)}</span></a>`).join(""):`<span class="empty">No posted deals in the last 3 weeks. Patience, grasshopper.</span>`;
-  return`<article class="card${v.hit?" isdeal":""}">
-   <div class="ch"><div><h3>${esc(it.name)}</h3><div class="cat">${esc(catName)}${it.target!=null?" · target "+money(it.target):""}${it.pending?" · <b>waiting for next update</b>":""}</div></div>${v.hit?`<span class="stamp">DEAL ${money(v.low)}</span>`:""}</div>
+  const list=deals.length?deals.slice(0,4).map(x=>`<a class="${isOld(x.posted)?"old":""}" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener"><span class="tag ${cls(x.store)}">${esc(x.store)}</span><span class="tt">${esc(x.title)}</span><span class="age">${esc(agoTxt(x.posted))}</span></a>`).join(""):`<span class="empty">No deals posted this week. Patience, grasshopper.</span>`;
+  return`<article class="card${v.hit||v.drop?" isdeal":""}">
+   <div class="ch"><div><h3>${esc(it.name)}</h3><div class="cat">${esc(catName)}${it.target!=null?" · target "+money(it.target):""}${it.pending?" · <b>waiting for next update</b>":""}</div></div>${v.hit?`<span class="stamp">DEAL ${money(v.low)}</span>`:v.drop?`<span class="stamp" title="Usually about ${money(v.drop.was)} at ${esc(v.drop.store)}">PRICE DROP</span>`:""}</div>
    <div class="stores">${slots}</div>${spark(prices)}
    <div class="cd">${list}</div>
    <div class="cf"><span>${it.keywords?.length?esc(it.keywords.slice(0,2).join(", ")):""}</span><span><button data-edit="${esc(it.id)}">Edit</button><button data-del="${esc(it.id)}">Remove</button></span></div></article>`;
@@ -221,8 +231,8 @@ function render(){
   const pend=pending().filter(p=>!w.items.some(i=>i.name.toLowerCase()===p.name.toLowerCase()));
   const all=[...w.items,...pend].map(itemView);
   const q=st.q.toLowerCase();
-  const shown=all.filter(v=>(st.cat==="all"||v.it.category===st.cat)&&(!st.only||v.hit||v.deals.length)&&(!q||(v.it.name+" "+(v.it.keywords||[]).join(" ")+" "+v.deals.map(d=>d.title).join(" ")).toLowerCase().includes(q)));
-  shown.sort((a,b)=>(b.hit-a.hit)||(b.deals.length>0)-(a.deals.length>0));
+  const shown=all.filter(v=>(st.cat==="all"||v.it.category===st.cat)&&(!st.only||v.hit||v.drop||v.deals.length)&&(!q||(v.it.name+" "+(v.it.keywords||[]).join(" ")+" "+v.deals.map(d=>d.title).join(" ")).toLowerCase().includes(q)));
+  shown.sort((a,b)=>(b.hit-a.hit)||(!!b.drop-!!a.drop)||(b.deals.length>0)-(a.deals.length>0));
   $("grid").innerHTML=shown.map(v=>card(v,catName(v.it.category))).join("")||`<p class="empty">Nothing matches. Try another filter, or add the item.</p>`;
   $("listHead").textContent=`Your watchlist (${shown.length})`;
   const cur=cats.find(c=>c.id===st.cat),dc=$("delCat");dc.hidden=!cur;delete dc.dataset.sure;
@@ -230,8 +240,8 @@ function render(){
   const hot=shown.flatMap(v=>v.deals.map(d=>({...d,item:v.it}))).sort((a,b)=>a.posted<b.posted?1:-1);
   const seen=new Set();const top=hot.filter(d=>!seen.has(d.url)&&seen.add(d.url)).slice(0,8);
   $("hot").innerHTML=top.map(d=>{const ok=d.item.target!=null&&d.price!=null&&d.price<=d.item.target;
-    return`<a class="deal" href="${esc(safeUrl(d.url))}" target="_blank" rel="noopener"><span class="tag ${cls(d.store)}">${esc(d.store)}</span><span class="t">${esc(d.title)}<br><span class="age">${esc(d.item.name)} · ${ago(d.posted)}</span></span><span class="p${ok?" ok":""}">${money(d.price)}</span></a>`}).join("")||`<p class="empty">No fresh deals yet. The first automatic update fills this in.</p>`;
-  $("sHot").textContent=all.filter(v=>v.hit).length;
+    return`<a class="deal${isOld(d.posted)?" old":""}" href="${esc(safeUrl(d.url))}" target="_blank" rel="noopener"><span class="tag ${cls(d.store)}">${esc(d.store)}</span><span class="t">${esc(d.title)}<br><span class="age">${esc(d.item.name)} · ${esc(agoTxt(d.posted))}</span></span><span class="p${ok?" ok":""}">${money(d.price)}</span></a>`}).join("")||`<p class="empty">No fresh deals yet. The first automatic update fills this in.</p>`;
+  $("sHot").textContent=all.filter(v=>v.hit||v.drop).length;
   $("sDeals").textContent=new Set(all.flatMap(v=>v.deals.map(d=>d.url))).size;
   const u=st.data.updated;const err=(st.data.errors||[]).length;
   $("status").textContent=u?`Last checked ${ago(u)} (${new Date(u).toLocaleString()}). Next check within 3 hours.${err?` ${err} feed lookups failed this round and will retry.`:""}`:"Waiting for the first automatic update. On GitHub: Actions → Update deals → Run workflow to start it now.";
