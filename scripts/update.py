@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Refresh data.json: deal feed matches + prices for any product links in watchlist.json.
+"""Refresh data.json: deal feed matches, automatic Walmart/Amazon price searches,
+and prices for any product links in watchlist.json.
 
 Runs on GitHub Actions (free). Uses only the Python standard library and never
 calls an AI service, so it costs no Claude usage.
@@ -22,7 +23,7 @@ DATA = ROOT / "data.json"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
 HISTORY_LIMIT = 120          # price points kept per item+store
-DEAL_MAX_AGE_DAYS = 21       # drop feed deals older than this
+DEAL_MAX_AGE_DAYS = 7        # drop feed deals older than this
 
 STORE_PATTERNS = {
     "Amazon": re.compile(r"\bamazon\b|amzn\.", re.I),
@@ -183,6 +184,77 @@ def store_for_url(url):
     return None
 
 
+# ------------------------------------------------- automatic store searches
+# No links needed: search each store for the item's first keyword and keep the
+# cheapest result whose title really matches. Stores may block this; when they
+# do, the item simply shows "check live" for that store.
+AUTO_STORES = ("Walmart", "Amazon")
+AUTO_RESULTS_KEPT = 3
+
+
+def walmart_results(page):
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    if not m:
+        return []
+    out, stack = [], [json.loads(m.group(1))]
+    while stack:  # walk the JSON for product entries with a name, price and link
+        node = stack.pop()
+        if isinstance(node, list):
+            stack.extend(node)
+        elif isinstance(node, dict):
+            name, link = node.get("name"), node.get("canonicalUrl")
+            price = node.get("price")
+            if price is None:
+                price = ((node.get("priceInfo") or {}).get("currentPrice") or {}).get("price")
+            if isinstance(name, str) and isinstance(link, str) and link.startswith("/ip/"):
+                try:
+                    price = float(price)
+                except (TypeError, ValueError):
+                    price = None
+                if price and price > 0:
+                    out.append({"title": html.unescape(name), "price": price,
+                                "url": "https://www.walmart.com" + link.split("?")[0]})
+                continue
+            stack.extend(v for v in node.values() if isinstance(v, (dict, list)))
+    return out
+
+
+def amazon_results(page):
+    out = []
+    for block in re.split(r'(?=<div[^>]+data-component-type="s-search-result")', page)[1:]:
+        asin = re.search(r'data-asin="([A-Z0-9]{10})"', block)
+        title = re.search(r'<h2[^>]*>.*?<span[^>]*>(.*?)</span>', block, re.S)
+        price = re.search(r'class="a-price"[^>]*>\s*<span class="a-offscreen">\$([\d,]+\.\d{2})', block)
+        if asin and title and price and "Sponsored" not in block[:3000]:
+            out.append({"title": strip_tags(title.group(1)), "price": float(price.group(1).replace(",", "")),
+                        "url": f"https://www.amazon.com/dp/{asin.group(1)}"})
+    return out
+
+
+def auto_search(store, keyword):
+    q = urllib.parse.quote_plus(keyword)
+    url = {"Walmart": f"https://www.walmart.com/search?q={q}",
+           "Amazon": f"https://www.amazon.com/s?k={q}"}[store]
+    try:
+        page = fetch(url)
+    except Exception as e:
+        return None, f"error: {type(e).__name__}"
+    results = walmart_results(page) if store == "Walmart" else amazon_results(page)
+    if not results:
+        return None, "blocked" if BLOCK_SIGNS.search(page[:30000]) else "no results"
+    good = [r for r in results if relevant(r["title"], keyword) and not OTHER_SELLERS.search(r["title"])]
+    good.sort(key=lambda r: r["price"])
+    return (good[:AUTO_RESULTS_KEPT], "ok") if good else (None, "no matching results")
+
+
+def record_price(rec, price):
+    rec["current"] = price
+    rec["low"] = min(price, rec.get("low") or price)
+    today = now_iso()[:10]
+    hist = [h for h in rec.get("history", []) if h[0] != today]  # one point per day
+    rec["history"] = (hist + [[today, price]])[-HISTORY_LIMIT:]
+
+
 # ------------------------------------------------------------------- main
 def main():
     watch = json.loads(WATCHLIST.read_text())
@@ -191,6 +263,7 @@ def main():
     max_deals = watch.get("settings", {}).get("max_deals_per_item", 6)
     cutoff = time.time() - DEAL_MAX_AGE_DAYS * 86400
     feed_cache, errors = {}, []
+    auto_stats = {s: {} for s in AUTO_STORES}
     items_out = []
 
     for item in watch["items"]:
@@ -214,32 +287,48 @@ def main():
                  and any(relevant(d["title"], k) for k in kws)
                  and not OTHER_SELLERS.search(d["title"])]
         fresh.sort(key=lambda d: d["posted"], reverse=True)
+        seen_titles = set()  # same deal posted twice: keep the newest
+        fresh = [d for d in fresh if not (d["title"].lower() in seen_titles or seen_titles.add(d["title"].lower()))]
 
-        # 2) direct price checks for pasted product links
-        prices = prev.get("prices", {})
-        for store, url in (item.get("urls") or {}).items():
+        # 2) prices: pasted product links first, otherwise automatic store search
+        old_prices = prev.get("prices", {})
+        prices = {}
+        links = item.get("urls") or {}
+        for store, url in links.items():
             if not url or store_for_url(url) != store:
                 continue
             price, status = page_price(url)
-            rec = prices.get(store, {"history": []})
-            rec.update({"url": url, "status": status, "checked": now_iso()})
+            rec = old_prices.get(store) if not old_prices.get(store, {}).get("auto") else None
+            rec = rec or {"history": []}
+            rec.update({"url": url, "status": status, "checked": now_iso(), "auto": False})
             if price:
-                rec["current"] = price
-                rec["low"] = min(price, rec.get("low") or price)
-                today = now_iso()[:10]
-                hist = [h for h in rec["history"] if h[0] != today]  # one point per day
-                rec["history"] = (hist + [[today, price]])[-HISTORY_LIMIT:]
+                record_price(rec, price)
             prices[store] = rec
             time.sleep(2)
-        # forget stores whose link was removed
-        prices = {s: v for s, v in prices.items() if (item.get("urls") or {}).get(s)}
+        kw = (item.get("keywords") or [item["name"]])[0]
+        for store in AUTO_STORES:
+            if store in prices:
+                continue
+            found, status = auto_search(store, kw)
+            auto_stats[store][status.split(":")[0]] = auto_stats[store].get(status.split(":")[0], 0) + 1
+            rec = old_prices.get(store) if old_prices.get(store, {}).get("auto") else None
+            rec = rec or {"history": []}
+            rec.update({"status": status, "checked": now_iso(), "auto": True, "query": kw})
+            if found:
+                rec["url"] = found[0]["url"]
+                rec["results"] = found
+                record_price(rec, found[0]["price"])
+            elif "url" not in rec:
+                rec["url"] = None
+            prices[store] = rec
+            time.sleep(3)
 
         items_out.append({"id": item["id"], "deals": fresh[:max_deals], "prices": prices})
 
-    out = {"updated": now_iso(), "errors": errors[:20], "items": items_out}
+    out = {"updated": now_iso(), "errors": errors[:20], "auto_search": auto_stats, "items": items_out}
     DATA.write_text(json.dumps(out, indent=1) + "\n")
     print(f"Updated {len(items_out)} items; {sum(len(i['deals']) for i in items_out)} deals; "
-          f"{len(errors)} feed errors")
+          f"{len(errors)} feed errors; auto search {auto_stats}")
 
 
 if __name__ == "__main__":
