@@ -1,71 +1,302 @@
 {
- "updated": "2026-11-30T05:01:34+00:00",
+ "updated": "2026-11-30T05:34:33+00:00",
  "errors": [],
+ "auto_search": {
+  "Walmart": {
+   "blocked": 27
+  },
+  "Amazon": {
+   "error": 22,
+   "ok": 2,
+   "no results": 3
+  }
+ },
  "items": [
   {
    "id": "basswood-3mm",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:29:17+00:00",
+     "auto": true,
+     "query": "basswood plywood 3mm",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:29:20+00:00",
+     "auto": true,
+     "query": "basswood plywood 3mm",
+     "url": null
+    }
+   }
   },
   {
    "id": "hardwood-veneer-sheets",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:29:28+00:00",
+     "auto": true,
+     "query": "walnut plywood sheets laser",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:29:31+00:00",
+     "auto": true,
+     "query": "walnut plywood sheets laser",
+     "url": null
+    }
+   }
   },
   {
    "id": "slate-coasters",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:29:39+00:00",
+     "auto": true,
+     "query": "slate coasters",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:29:42+00:00",
+     "auto": true,
+     "query": "slate coasters",
+     "url": null
+    }
+   }
   },
   {
    "id": "cork-coasters",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:29:50+00:00",
+     "auto": true,
+     "query": "cork coasters blank",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:29:53+00:00",
+     "auto": true,
+     "query": "cork coasters blank",
+     "url": null
+    }
+   }
   },
   {
    "id": "cast-acrylic",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:30:00+00:00",
+     "auto": true,
+     "query": "cast acrylic sheet 1/8",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:30:03+00:00",
+     "auto": true,
+     "query": "cast acrylic sheet 1/8",
+     "url": null
+    }
+   }
   },
   {
    "id": "anodized-cards",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:30:12+00:00",
+     "auto": true,
+     "query": "anodized aluminum business card blanks",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:30:15+00:00",
+     "auto": true,
+     "query": "anodized aluminum business card blanks",
+     "url": null
+    }
+   }
   },
   {
    "id": "transfer-tape",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:30:23+00:00",
+     "auto": true,
+     "query": "transfer tape paper",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:30:26+00:00",
+     "auto": true,
+     "query": "transfer tape paper",
+     "url": null
+    }
+   }
   },
   {
    "id": "xtool-s1-accessories",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:30:37+00:00",
+     "auto": true,
+     "query": "xtool s1",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:30:40+00:00",
+     "auto": true,
+     "query": "xtool s1",
+     "url": null
+    }
+   }
   },
   {
    "id": "smoke-purifier",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:30:47+00:00",
+     "auto": true,
+     "query": "xtool smoke purifier",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:30:50+00:00",
+     "auto": true,
+     "query": "xtool smoke purifier",
+     "url": null
+    }
+   }
   },
   {
    "id": "walnut-lumber",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:31:00+00:00",
+     "auto": true,
+     "query": "walnut lumber",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:31:03+00:00",
+     "auto": true,
+     "query": "walnut lumber",
+     "url": null
+    }
+   }
   },
   {
    "id": "mineral-oil",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:31:11+00:00",
+     "auto": true,
+     "query": "food grade mineral oil",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:31:14+00:00",
+     "auto": true,
+     "query": "food grade mineral oil",
+     "url": null
+    }
+   }
   },
   {
    "id": "board-butter",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:31:25+00:00",
+     "auto": true,
+     "query": "board butter",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:31:28+00:00",
+     "auto": true,
+     "query": "board butter",
+     "url": null
+    }
+   }
   },
   {
    "id": "titebond-iii",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:31:35+00:00",
+     "auto": true,
+     "query": "titebond iii",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:31:39+00:00",
+     "auto": true,
+     "query": "titebond iii",
+     "url": null
+    }
+   }
   },
   {
    "id": "orbital-sander",
@@ -78,32 +309,48 @@
      "posted": "2026-11-27T08:15:35+00:00",
      "source": "Slickdeals",
      "query": "dewalt orbital sander"
-    },
-    {
-     "title": "DEWALT 5\" 3-Amp Corded Random Orbital Sander Kit $64.89 + Free Shipping",
-     "url": "https://slickdeals.net/f/20353569-dewalt-5-3-amp-corded-random-orbital-sander-kit-64-89-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 64.89,
-     "posted": "2026-11-20T05:08:53+00:00",
-     "source": "Slickdeals",
-     "query": "random orbital sander"
-    },
-    {
-     "title": "BOSCH GET75-6N Electric Orbital Sander, Polisher - 7.5 Amp, 6 Inch Disc $249.99",
-     "url": "https://slickdeals.net/f/20351487-bosch-get75-6n-electric-orbital-sander-polisher-7-5-amp-6-inch-disc-249-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 249.99,
-     "posted": "2026-11-20T00:17:51+00:00",
-     "source": "Slickdeals",
-     "query": "random orbital sander"
     }
    ],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:31:49+00:00",
+     "auto": true,
+     "query": "random orbital sander",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:31:52+00:00",
+     "auto": true,
+     "query": "random orbital sander",
+     "url": null
+    }
+   }
   },
   {
    "id": "sanding-discs",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:32:01+00:00",
+     "auto": true,
+     "query": "sanding discs 5 inch",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:32:04+00:00",
+     "auto": true,
+     "query": "sanding discs 5 inch",
+     "url": null
+    }
+   }
   },
   {
    "id": "clamps",
@@ -134,88 +381,140 @@
      "posted": "2026-11-25T00:20:25+00:00",
      "source": "Slickdeals",
      "query": "pipe clamps"
-    },
-    {
-     "title": "$23.99* | 4-Pk JORGENSEN E-Z Hold 6\" Light Duty Woodworking Bar Clamps at Amazon",
-     "url": "https://slickdeals.net/f/20372085-23-99-4-pk-jorgensen-e-z-hold-6-light-duty-woodworking-bar-clamps-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 23.99,
-     "posted": "2026-11-22T22:54:08+00:00",
-     "source": "Slickdeals",
-     "query": "bar clamps"
-    },
-    {
-     "title": "2-Pack IRWIN QUICK-GRIP 12\" One-Handed Mini Bar Clamps (1964745) $19.29 + Free Shipping w/ Prime or on $35+",
-     "url": "https://slickdeals.net/f/20371143-2-pack-irwin-quick-grip-12-one-handed-mini-bar-clamps-1964745-19-29-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 19.29,
-     "posted": "2026-11-22T18:49:36+00:00",
-     "source": "Slickdeals",
-     "query": "bar clamps"
-    },
-    {
-     "title": "$26.99: WORKPRO Bar Clamp Set, 6-Pack, 6\" (4) & 12\" (2), Pink Ribbon",
-     "url": "https://slickdeals.net/f/20361534-26-99-workpro-bar-clamp-set-6-pack-6-4-12-2-pink-ribbon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 26.99,
-     "posted": "2026-11-21T04:39:44+00:00",
-     "source": "Slickdeals",
-     "query": "bar clamps"
     }
    ],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:32:15+00:00",
+     "auto": true,
+     "query": "bar clamps",
+     "url": null
+    },
+    "Amazon": {
+     "history": [
+      [
+       "2026-11-30",
+       8.48
+      ]
+     ],
+     "status": "ok",
+     "checked": "2026-11-30T05:32:19+00:00",
+     "auto": true,
+     "query": "bar clamps",
+     "url": "https://www.amazon.com/dp/B0BXS8QJ9W",
+     "results": [
+      {
+       "title": "WORKPRO 6\" Mini Bar Clamps for Woodworking, 50 lbs Load Limit, 2-Pack",
+       "price": 8.48,
+       "url": "https://www.amazon.com/dp/B0BXS8QJ9W"
+      },
+      {
+       "title": "6\" Mini Bar Clamps for Woodworking, 2-Piece One-Handed F Clamp/Spreader, 75LBS Load Limit Wood Clamp, Quick Release Grip Clamps for Table Wood Working, Light-duty Tools",
+       "price": 8.48,
+       "url": "https://www.amazon.com/dp/B0DZ1SC9J9"
+      },
+      {
+       "title": "Mr. Pen- Bar Clamps for Woodworking, 6\", 2 Pack, Orange",
+       "price": 8.85,
+       "url": "https://www.amazon.com/dp/B092L925J4"
+      }
+     ],
+     "current": 8.48,
+     "low": 8.48
+    }
+   }
   },
   {
    "id": "router-bits",
-   "deals": [
-    {
-     "title": "BOSCH RBS030MBS 30-Piece (Universally Compatible Accessory) Carbide-Tipped Wood Router Bit Assorted Set $109.99",
-     "url": "https://slickdeals.net/f/20373297-bosch-rbs030mbs-30-piece-universally-compatible-accessory-carbide-tipped-wood-router-bit-assorted-set-109-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 109.99,
-     "posted": "2026-11-23T04:05:33+00:00",
-     "source": "Slickdeals",
-     "query": "router bit set"
+   "deals": [],
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:32:30+00:00",
+     "auto": true,
+     "query": "trim router",
+     "url": null
     },
-    {
-     "title": "BOSCH RBS030MBS 30-Piece (Universally Compatible Accessory) Carbide-Tipped Wood Router Bit Assorted Set $109.99",
-     "url": "https://slickdeals.net/f/20351466-bosch-rbs030mbs-30-piece-universally-compatible-accessory-carbide-tipped-wood-router-bit-assorted-set-109-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 109.99,
-     "posted": "2026-11-20T00:14:33+00:00",
-     "source": "Slickdeals",
-     "query": "router bit set"
-    },
-    {
-     "title": "10-Piece Bosch RBS010 All-Purpose 1/4\" Shank Router Bit Set w/ Storage Case $87.37 + Free Shipping",
-     "url": "https://slickdeals.net/f/20340327-10-piece-bosch-rbs010-all-purpose-1-4-shank-router-bit-set-w-storage-case-87-37-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 87.37,
-     "posted": "2026-11-19T08:27:23+00:00",
-     "source": "Slickdeals",
-     "query": "router bit set"
-    },
-    {
-     "title": "1/2\" x 3/8\" Bosch Carbide-Tipped Smooth-Edge Laminate Trim Router Bit (85316MC) $19.16 + Free Shipping w/ Prime or on $35+",
-     "url": "https://slickdeals.net/f/20317362-1-2-x-3-8-bosch-carbide-tipped-smooth-edge-laminate-trim-router-bit-85316mc-19-16-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 19.16,
-     "posted": "2026-11-16T06:15:44+00:00",
-     "source": "Slickdeals",
-     "query": "trim router"
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:32:33+00:00",
+     "auto": true,
+     "query": "trim router",
+     "url": null
     }
-   ],
-   "prices": {}
+   }
   },
   {
    "id": "epoxy-resin",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:32:41+00:00",
+     "auto": true,
+     "query": "deep pour epoxy",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:32:44+00:00",
+     "auto": true,
+     "query": "deep pour epoxy",
+     "url": null
+    }
+   }
   },
   {
    "id": "board-handles",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:32:52+00:00",
+     "auto": true,
+     "query": "cutting board feet",
+     "url": null
+    },
+    "Amazon": {
+     "history": [
+      [
+       "2026-11-30",
+       4.49
+      ]
+     ],
+     "status": "ok",
+     "checked": "2026-11-30T05:32:56+00:00",
+     "auto": true,
+     "query": "cutting board feet",
+     "url": "https://www.amazon.com/dp/B0D97B6VCN",
+     "results": [
+      {
+       "title": "8 Pcs Cutting Board Feet with Stainless Steel Screws, 1/2 Inch Rubber Feet for Cutting Board, Non Slip Round Rubber Feet for Furniture Appliances Electronics",
+       "price": 4.49,
+       "url": "https://www.amazon.com/dp/B0D97B6VCN"
+      },
+      {
+       "title": "Rubber Feet for Cutting Boards, 24PCS Cutting Board Feet Non Slip with Stainless Steel Screws, Rubber Bumpers Feet for Furniture and Electronics",
+       "price": 7.99,
+       "url": "https://www.amazon.com/dp/B0GDDV7WQ7"
+      },
+      {
+       "title": "128PCS Cutting Board Rubber Feet Non Slip with 304 Stainless Screws Small and Large Size Rubber Bumpers for Cutting Board, Furniture, Electronics YY009-KIT",
+       "price": 7.99,
+       "url": "https://www.amazon.com/dp/B0F12GKDMZ"
+      }
+     ],
+     "current": 4.49,
+     "low": 4.49
+    }
+   }
   },
   {
    "id": "bambu-pla",
@@ -257,7 +556,24 @@
      "query": "pla filament"
     }
    ],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:33:07+00:00",
+     "auto": true,
+     "query": "bambu pla",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:33:10+00:00",
+     "auto": true,
+     "query": "bambu pla",
+     "url": null
+    }
+   }
   },
   {
    "id": "petg-hf",
@@ -270,18 +586,26 @@
      "posted": "2026-11-25T16:00:06+00:00",
      "source": "Slickdeals",
      "query": "petg filament"
-    },
-    {
-     "title": "Prime Members: YOOPAI 1kg PETG HF 3D Printer Filament, 1.75mm (Black) $10.99 + Free Shipping w/ Prime or on $35+",
-     "url": "https://slickdeals.net/f/20311674-prime-members-yoopai-1kg-petg-hf-3d-printer-filament-1-75mm-black-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 10.99,
-     "posted": "2026-11-15T03:18:29+00:00",
-     "source": "Slickdeals",
-     "query": "petg hf"
     }
    ],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:33:18+00:00",
+     "auto": true,
+     "query": "petg hf",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:33:21+00:00",
+     "auto": true,
+     "query": "petg hf",
+     "url": null
+    }
+   }
   },
   {
    "id": "silk-pla",
@@ -294,70 +618,136 @@
      "posted": "2026-11-26T08:12:45+00:00",
      "source": "Slickdeals",
      "query": "silk pla"
-    },
-    {
-     "title": "1KG ERYONE Silk PLA Quad-Color Filament (Purple & Silver & Black & Green) $11.89 w/ Prime s/h",
-     "url": "https://slickdeals.net/f/20369691-1kg-eryone-silk-pla-quad-color-filament-purple-silver-black-green-11-89-w-prime-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 11.89,
-     "posted": "2026-11-22T13:57:54+00:00",
-     "source": "Slickdeals",
-     "query": "silk pla"
-    },
-    {
-     "title": "1KG ERYONE Silk PLA 3D Printer Filament (Olive Green) $11.04 w/ Prime s/h",
-     "url": "https://slickdeals.net/f/20349078-1kg-eryone-silk-pla-3d-printer-filament-olive-green-11-04-w-prime-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 11.04,
-     "posted": "2026-11-19T19:51:37+00:00",
-     "source": "Slickdeals",
-     "query": "silk pla"
-    },
-    {
-     "title": "[Prime, SnS] $12.15 or $11.51* | 1KG Polymaker Panchroma Silk PLA 1.75mm 3D Printer Filament at Amazon",
-     "url": "https://slickdeals.net/f/20343369-prime-sns-12-15-or-11-51-1kg-polymaker-panchroma-silk-pla-1-75mm-3d-printer-filament-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 12.15,
-     "posted": "2026-11-19T12:10:34+00:00",
-     "source": "Slickdeals",
-     "query": "silk pla"
-    },
-    {
-     "title": "Prime: 3DHoJor 1kg Silk PLA Filament, 1.75mm Dual-Color Blue/Green $12.99",
-     "url": "https://slickdeals.net/f/20331174-prime-3dhojor-1kg-silk-pla-filament-1-75mm-dual-color-blue-green-12-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 12.99,
-     "posted": "2026-11-18T03:02:55+00:00",
-     "source": "Slickdeals",
-     "query": "silk pla"
     }
    ],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:33:30+00:00",
+     "auto": true,
+     "query": "silk pla",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:33:33+00:00",
+     "auto": true,
+     "query": "silk pla",
+     "url": null
+    }
+   }
   },
   {
    "id": "ams",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:33:43+00:00",
+     "auto": true,
+     "query": "bambu ams",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:33:47+00:00",
+     "auto": true,
+     "query": "bambu ams",
+     "url": null
+    }
+   }
   },
   {
    "id": "p2s-nozzles",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:33:54+00:00",
+     "auto": true,
+     "query": "bambu hardened nozzle",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "no results",
+     "checked": "2026-11-30T05:33:57+00:00",
+     "auto": true,
+     "query": "bambu hardened nozzle",
+     "url": null
+    }
+   }
   },
   {
    "id": "build-plates",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:34:05+00:00",
+     "auto": true,
+     "query": "textured pei plate bambu",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "no results",
+     "checked": "2026-11-30T05:34:09+00:00",
+     "auto": true,
+     "query": "textured pei plate bambu",
+     "url": null
+    }
+   }
   },
   {
    "id": "filament-dryer",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:34:17+00:00",
+     "auto": true,
+     "query": "filament dryer",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "no results",
+     "checked": "2026-11-30T05:34:20+00:00",
+     "auto": true,
+     "query": "filament dryer",
+     "url": null
+    }
+   }
   },
   {
    "id": "bambu-p2s",
    "deals": [],
-   "prices": {}
+   "prices": {
+    "Walmart": {
+     "history": [],
+     "status": "blocked",
+     "checked": "2026-11-30T05:34:27+00:00",
+     "auto": true,
+     "query": "bambu p2s",
+     "url": null
+    },
+    "Amazon": {
+     "history": [],
+     "status": "error: HTTPError",
+     "checked": "2026-11-30T05:34:30+00:00",
+     "auto": true,
+     "query": "bambu p2s",
+     "url": null
+    }
+   }
   }
  ]
 }
