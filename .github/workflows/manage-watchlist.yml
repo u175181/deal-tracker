@@ -1,0 +1,57 @@
+name: Add or remove tracked items
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, '[tracker]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Apply request
+        id: apply
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          set +e
+          result="$(python scripts/manage_watchlist.py)"
+          code=$?
+          printf 'result<<EOF\n%s\nEOF\n' "$result" >> "$GITHUB_OUTPUT"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: Save watchlist
+        if: steps.apply.outputs.code == '0'
+        run: |
+          git config user.name "deal-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add watchlist.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Watchlist: ${{ github.event.issue.number }}"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
+      - name: Refresh deals for the new list
+        if: steps.apply.outputs.code == '0'
+        run: |
+          python scripts/update.py
+          git add data.json
+          git diff --cached --quiet || { git commit -m "Update deals after watchlist change"; git pull --rebase && git push; }
+      - name: Reply and close
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ steps.apply.outputs.result }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --repo "$GITHUB_REPOSITORY" --body "$RESULT"
+          gh issue close ${{ github.event.issue.number }} --repo "$GITHUB_REPOSITORY"
