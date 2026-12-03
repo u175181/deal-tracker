@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-02T11:01:28+00:00",
+ "updated": "2026-12-03T15:10:48+00:00",
  "errors": [],
  "auto_search": {
   "Walmart": {
    "blocked": 27
   },
   "Amazon": {
-   "no results": 12,
-   "error": 15
+   "no results": 3,
+   "error": 22,
+   "ok": 2
   }
  },
  "items": [
@@ -18,7 +19,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:56:19+00:00",
+     "checked": "2026-12-03T15:05:29+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": null
@@ -31,7 +32,7 @@
       ]
      ],
      "status": "no results",
-     "checked": "2026-12-02T10:56:22+00:00",
+     "checked": "2026-12-03T15:05:32+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": "https://www.amazon.com/dp/B0DN1KTC4Y",
@@ -64,7 +65,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:56:30+00:00",
+     "checked": "2026-12-03T15:05:40+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": null
@@ -72,7 +73,7 @@
     "Amazon": {
      "history": [],
      "status": "no results",
-     "checked": "2026-12-02T10:56:33+00:00",
+     "checked": "2026-12-03T15:05:43+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": null
@@ -86,7 +87,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:56:41+00:00",
+     "checked": "2026-12-03T15:05:51+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": null
@@ -98,8 +99,8 @@
        7.99
       ]
      ],
-     "status": "no results",
-     "checked": "2026-12-02T10:56:44+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-03T15:05:54+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": "https://www.amazon.com/dp/B0D3Q1DNVS",
@@ -132,15 +133,15 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:56:52+00:00",
+     "checked": "2026-12-03T15:06:02+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "no results",
-     "checked": "2026-12-02T10:56:55+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-03T15:06:05+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": null
@@ -154,7 +155,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:57:03+00:00",
+     "checked": "2026-12-03T15:06:12+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": null
@@ -166,8 +167,8 @@
        13.99
       ]
      ],
-     "status": "no results",
-     "checked": "2026-12-02T10:57:06+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-03T15:06:16+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": "https://www.amazon.com/dp/B0BYSCZKPP",
@@ -200,15 +201,15 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:57:14+00:00",
+     "checked": "2026-12-03T15:06:25+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "no results",
-     "checked": "2026-12-02T10:57:17+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-03T15:06:28+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": null
@@ -222,7 +223,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:57:25+00:00",
+     "checked": "2026-12-03T15:06:35+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": null
@@ -230,7 +231,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T10:57:28+00:00",
+     "checked": "2026-12-03T15:06:38+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": null
@@ -244,7 +245,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:57:39+00:00",
+     "checked": "2026-12-03T15:06:50+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": null
@@ -252,7 +253,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T10:57:42+00:00",
+     "checked": "2026-12-03T15:06:53+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": null
@@ -266,7 +267,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:57:49+00:00",
+     "checked": "2026-12-03T15:07:00+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": null
@@ -274,7 +275,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T10:57:53+00:00",
+     "checked": "2026-12-03T15:07:03+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": null
@@ -288,7 +289,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:58:02+00:00",
+     "checked": "2026-12-03T15:07:13+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": null
@@ -296,7 +297,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T10:58:05+00:00",
+     "checked": "2026-12-03T15:07:16+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": null
@@ -310,15 +311,15 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:58:13+00:00",
+     "checked": "2026-12-03T15:07:24+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-02T10:58:16+00:00",
+     "status": "no results",
+     "checked": "2026-12-03T15:07:27+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": null
@@ -332,18 +333,42 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:58:26+00:00",
+     "checked": "2026-12-03T15:07:37+00:00",
      "auto": true,
      "query": "board butter",
      "url": null
     },
     "Amazon": {
-     "history": [],
-     "status": "no results",
-     "checked": "2026-12-02T10:58:29+00:00",
+     "history": [
+      [
+       "2026-12-03",
+       7.59
+      ]
+     ],
+     "status": "ok",
+     "checked": "2026-12-03T15:07:41+00:00",
      "auto": true,
      "query": "board butter",
-     "url": null
+     "url": "https://www.amazon.com/dp/B0GWKL4BNL",
+     "results": [
+      {
+       "title": "Cutting Board Wax 3 oz Wood Butcher Block Butter",
+       "price": 7.59,
+       "url": "https://www.amazon.com/dp/B0GWKL4BNL"
+      },
+      {
+       "title": "Cutting Board Wax 2.7 oz Wood Butter Conditioner",
+       "price": 7.59,
+       "url": "https://www.amazon.com/dp/B0GWKD3H9G"
+      },
+      {
+       "title": "Natural Wood Wax for Cutting Boards, Wooden Utensils, Butcher Blocks, Wooden Surfaces - Made with Natural Beeswax and Mineral Oil, Handcrafted in USA, Food Safe, Conditioner, Wood Butter (2 oz)",
+       "price": 7.95,
+       "url": "https://www.amazon.com/dp/B0D123JLG1"
+      }
+     ],
+     "current": 7.59,
+     "low": 7.59
     }
    }
   },
@@ -354,15 +379,15 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:58:37+00:00",
+     "checked": "2026-12-03T15:07:49+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "no results",
-     "checked": "2026-12-02T10:58:40+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-03T15:07:52+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": null
@@ -395,15 +420,15 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:58:50+00:00",
+     "checked": "2026-12-03T15:08:03+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "no results",
-     "checked": "2026-12-02T10:58:53+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-03T15:08:06+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": null
@@ -417,15 +442,15 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:59:01+00:00",
+     "checked": "2026-12-03T15:08:15+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "no results",
-     "checked": "2026-12-02T10:59:04+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-03T15:08:18+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": null
@@ -435,6 +460,15 @@
   {
    "id": "clamps",
    "deals": [
+    {
+     "title": "2-Pack VEVOR 50\" Parallel Bar Clamp Set (1,100-Lb Load Limit) $61.99 + Free Shipping",
+     "url": "https://slickdeals.net/f/20462244-2-pack-vevor-50-parallel-bar-clamp-set-1-100-lb-load-limit-61-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+     "store": "Amazon",
+     "price": 61.99,
+     "posted": "2026-12-02T17:37:09+00:00",
+     "source": "Slickdeals",
+     "query": "bar clamps"
+    },
     {
      "title": "Bessey 12\" GearKlamp Quick Action Bar Clamp (450-Lb Force, GK30) $14.79 + Free Shipping w/ Prime or on $35+",
      "url": "https://slickdeals.net/f/20444100-bessey-12-gearklamp-quick-action-bar-clamp-450-lb-force-gk30-14-79-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -452,22 +486,13 @@
      "posted": "2026-11-27T08:15:43+00:00",
      "source": "Slickdeals",
      "query": "bar clamps"
-    },
-    {
-     "title": "Amz: JORGENSEN 4-Pack Steel 600LBS Bar Clamps Set, 6\" (2) & 12\" (2) F-Clamps $31.61",
-     "url": "https://slickdeals.net/f/20399580-amz-jorgensen-4-pack-steel-600lbs-bar-clamps-set-6-2-12-2-f-clamps-31-61?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 31.61,
-     "posted": "2026-11-26T00:59:35+00:00",
-     "source": "Slickdeals",
-     "query": "bar clamps"
     }
    ],
    "prices": {
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:59:14+00:00",
+     "checked": "2026-12-03T15:08:29+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": null
@@ -480,7 +505,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T10:59:17+00:00",
+     "checked": "2026-12-03T15:08:32+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": "https://www.amazon.com/dp/B0BXS8QJ9W",
@@ -510,6 +535,15 @@
    "id": "router-bits",
    "deals": [
     {
+     "title": "$99.99 | 30-Piece Bosch Carbide-Tipped Wood Router Bit Assorted Set at Amazon",
+     "url": "https://slickdeals.net/f/20459991-99-99-30-piece-bosch-carbide-tipped-wood-router-bit-assorted-set-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+     "store": "Amazon",
+     "price": 99.99,
+     "posted": "2026-12-02T11:40:27+00:00",
+     "source": "Slickdeals",
+     "query": "router bit set"
+    },
+    {
      "title": "SHARPRO Compression Flush Trim Router Bit 1/4 Inch Shank,Flush Cut Router Bit with Bottom Bearing,Extra Long Coated Carbide Bit $25.12",
      "url": "https://slickdeals.net/f/20454834-sharpro-compression-flush-trim-router-bit-1-4-inch-shank-flush-cut-router-bit-with-bottom-bearing-extra-long-coated-carbide-bit-25-12?utm_source=rss&utm_content=def&utm_medium=RSS2",
      "store": "Amazon",
@@ -523,7 +557,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:59:28+00:00",
+     "checked": "2026-12-03T15:08:44+00:00",
      "auto": true,
      "query": "trim router",
      "url": null
@@ -531,7 +565,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T10:59:31+00:00",
+     "checked": "2026-12-03T15:08:47+00:00",
      "auto": true,
      "query": "trim router",
      "url": null
@@ -545,7 +579,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:59:38+00:00",
+     "checked": "2026-12-03T15:08:55+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": null
@@ -553,7 +587,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T10:59:41+00:00",
+     "checked": "2026-12-03T15:08:58+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": null
@@ -567,7 +601,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T10:59:49+00:00",
+     "checked": "2026-12-03T15:09:06+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": null
@@ -580,7 +614,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T10:59:52+00:00",
+     "checked": "2026-12-03T15:09:09+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": "https://www.amazon.com/dp/B0D97B6VCN",
@@ -653,22 +687,13 @@
      "posted": "2026-11-27T15:17:02+00:00",
      "source": "Slickdeals",
      "query": "pla filament"
-    },
-    {
-     "title": "[Prime, AC] $34.87* | 4-Pk 1KG SUNLU Silk PLA 1.75mm 3D Printer Filament (Various) at Amazon",
-     "url": "https://slickdeals.net/f/20402484-prime-ac-34-87-4-pk-1kg-sunlu-silk-pla-1-75mm-3d-printer-filament-various-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 34.87,
-     "posted": "2026-11-26T08:12:45+00:00",
-     "source": "Slickdeals",
-     "query": "pla filament"
     }
    ],
    "prices": {
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T11:00:03+00:00",
+     "checked": "2026-12-03T15:09:20+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": null
@@ -676,7 +701,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T11:00:06+00:00",
+     "checked": "2026-12-03T15:09:23+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": null
@@ -694,62 +719,67 @@
      "posted": "2026-11-30T12:07:02+00:00",
      "source": "Slickdeals",
      "query": "petg filament"
-    },
-    {
-     "title": "SUNLU PETG Filament 1.75mm,4kg,Black+Olive Green+Silver+Yellow - $30.62 S&S w/prime",
-     "url": "https://slickdeals.net/f/20395488-sunlu-petg-filament-1-75mm-4kg-black-olive-green-silver-yellow-30-62-s-s-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 30.62,
-     "posted": "2026-11-25T16:00:06+00:00",
-     "source": "Slickdeals",
-     "query": "petg filament"
     }
    ],
    "prices": {
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T11:00:14+00:00",
+     "checked": "2026-12-03T15:09:30+00:00",
      "auto": true,
      "query": "petg hf",
      "url": null
     },
     "Amazon": {
-     "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-02T11:00:17+00:00",
+     "history": [
+      [
+       "2026-12-03",
+       10.99
+      ]
+     ],
+     "status": "ok",
+     "checked": "2026-12-03T15:09:34+00:00",
      "auto": true,
      "query": "petg hf",
-     "url": null
+     "url": "https://www.amazon.com/dp/B0G2XY3BNJ",
+     "results": [
+      {
+       "title": "PETG HF Black, 30-600mm/s Rapid Printing | Low Stringing, High Toughness, Odorless, Better Flow, 1KG (2.2lbs) High Speed 3D Printer Filament 1.75mm",
+       "price": 10.99,
+       "url": "https://www.amazon.com/dp/B0G2XY3BNJ"
+      },
+      {
+       "title": "iSANMATE Navy Blue PETG HF Filament 1.75mm 50-400mm/s 1KG Rapid for Bambu",
+       "price": 13.99,
+       "url": "https://www.amazon.com/dp/B0FDWL1L8L"
+      },
+      {
+       "title": "Bambu Lab PETG HF (1.75mm, 1kg)",
+       "price": 27.83,
+       "url": "https://www.amazon.com/dp/B0FPKG85B3"
+      }
+     ],
+     "current": 10.99,
+     "low": 10.99
     }
    }
   },
   {
    "id": "silk-pla",
-   "deals": [
-    {
-     "title": "[Prime, AC] $34.87* | 4-Pk 1KG SUNLU Silk PLA 1.75mm 3D Printer Filament (Various) at Amazon",
-     "url": "https://slickdeals.net/f/20402484-prime-ac-34-87-4-pk-1kg-sunlu-silk-pla-1-75mm-3d-printer-filament-various-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 34.87,
-     "posted": "2026-11-26T08:12:45+00:00",
-     "source": "Slickdeals",
-     "query": "silk pla"
-    }
-   ],
+   "deals": [],
    "prices": {
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T11:00:25+00:00",
+     "checked": "2026-12-03T15:09:43+00:00",
      "auto": true,
      "query": "silk pla",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "no results",
-     "checked": "2026-12-02T11:00:28+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-03T15:09:46+00:00",
      "auto": true,
      "query": "silk pla",
      "url": null
@@ -758,20 +788,30 @@
   },
   {
    "id": "ams",
-   "deals": [],
+   "deals": [
+    {
+     "title": "Bambu Lab P1S + AMS (Combo) 3D Printer - P1SC, Bivolt $479.99",
+     "url": "https://slickdeals.net/f/20466234-bambu-lab-p1s-ams-combo-3d-printer-p1sc-bivolt-479-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+     "store": "Amazon",
+     "price": 479.99,
+     "posted": "2026-12-03T08:28:41+00:00",
+     "source": "Slickdeals",
+     "query": "bambu ams"
+    }
+   ],
    "prices": {
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T11:00:39+00:00",
+     "checked": "2026-12-03T15:09:57+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "no results",
-     "checked": "2026-12-02T11:00:42+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-03T15:10:00+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": null
@@ -785,7 +825,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T11:00:49+00:00",
+     "checked": "2026-12-03T15:10:08+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": null
@@ -793,7 +833,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T11:00:52+00:00",
+     "checked": "2026-12-03T15:10:11+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": null
@@ -807,7 +847,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T11:01:00+00:00",
+     "checked": "2026-12-03T15:10:19+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": null
@@ -815,7 +855,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T11:01:03+00:00",
+     "checked": "2026-12-03T15:10:22+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": null
@@ -829,7 +869,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T11:01:11+00:00",
+     "checked": "2026-12-03T15:10:30+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": null
@@ -837,7 +877,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T11:01:14+00:00",
+     "checked": "2026-12-03T15:10:33+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": null
@@ -851,7 +891,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-02T11:01:22+00:00",
+     "checked": "2026-12-03T15:10:42+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": null
@@ -859,7 +899,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-02T11:01:25+00:00",
+     "checked": "2026-12-03T15:10:45+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": null
