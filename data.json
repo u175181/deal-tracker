@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-05T12:04:28+00:00",
+ "updated": "2026-12-05T20:36:50+00:00",
  "errors": [],
  "auto_search": {
   "Walmart": {
    "blocked": 27
   },
   "Amazon": {
-   "error": 26,
-   "ok": 1
+   "error": 22,
+   "ok": 1,
+   "no results": 4
   }
  },
  "items": [
@@ -18,7 +19,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T11:59:24+00:00",
+     "checked": "2026-12-05T20:31:40+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": null
@@ -31,7 +32,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T11:59:27+00:00",
+     "checked": "2026-12-05T20:31:43+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": "https://www.amazon.com/dp/B0DN1KTC4Y",
@@ -64,7 +65,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T11:59:35+00:00",
+     "checked": "2026-12-05T20:31:51+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": null
@@ -72,7 +73,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T11:59:38+00:00",
+     "checked": "2026-12-05T20:31:54+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": null
@@ -86,7 +87,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T11:59:45+00:00",
+     "checked": "2026-12-05T20:32:01+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": null
@@ -99,7 +100,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T11:59:48+00:00",
+     "checked": "2026-12-05T20:32:04+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": "https://www.amazon.com/dp/B0D3Q1DNVS",
@@ -132,7 +133,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T11:59:56+00:00",
+     "checked": "2026-12-05T20:32:12+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": null
@@ -140,7 +141,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T11:59:59+00:00",
+     "checked": "2026-12-05T20:32:15+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": null
@@ -154,7 +155,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:00:06+00:00",
+     "checked": "2026-12-05T20:32:22+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": null
@@ -164,10 +165,14 @@
       [
        "2026-12-01",
        13.99
+      ],
+      [
+       "2026-12-05",
+       13.99
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-05T12:00:09+00:00",
+     "status": "ok",
+     "checked": "2026-12-05T20:32:26+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": "https://www.amazon.com/dp/B0BYSCZKPP",
@@ -178,14 +183,14 @@
        "url": "https://www.amazon.com/dp/B0BYSCZKPP"
       },
       {
-       "title": "2 Pack 12x16 Inch Acrylic Sheet 1/8\" Thick, Cast Acrylic Sheet, Clear Plexiglass Sheets, for Craft Projects, Display Cases, Signs, Photo Frame",
-       "price": 14.99,
-       "url": "https://www.amazon.com/dp/B0D22JN6SZ"
-      },
-      {
        "title": "Clear Cast Acrylic Sheet 12\" x 16\" x 1/8\" Thick (3mm), Pack of 2",
        "price": 18.99,
        "url": "https://www.amazon.com/dp/B0BHSBV7CP"
+      },
+      {
+       "title": "Blue Acrylic Sheet 12\" x 16\" x 1/8\", ALCCIFI Cast Plexiglass Sheets for Laser Cutting & Engraving, 2 Pack Translucent Acrylic Board for Cricut, Signs & DIY Projects",
+       "price": 21.29,
+       "url": "https://www.amazon.com/dp/B0GRNRWCQ5"
       }
      ],
      "current": 13.99,
@@ -200,7 +205,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:00:18+00:00",
+     "checked": "2026-12-05T20:32:35+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": null
@@ -208,7 +213,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:00:21+00:00",
+     "checked": "2026-12-05T20:32:38+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": null
@@ -222,7 +227,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:00:28+00:00",
+     "checked": "2026-12-05T20:32:45+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": null
@@ -230,7 +235,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:00:31+00:00",
+     "checked": "2026-12-05T20:32:49+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": null
@@ -244,7 +249,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:00:42+00:00",
+     "checked": "2026-12-05T20:32:59+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": null
@@ -252,7 +257,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:00:45+00:00",
+     "checked": "2026-12-05T20:33:03+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": null
@@ -266,7 +271,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:00:52+00:00",
+     "checked": "2026-12-05T20:33:10+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": null
@@ -274,7 +279,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:00:55+00:00",
+     "checked": "2026-12-05T20:33:13+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": null
@@ -288,7 +293,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:01:04+00:00",
+     "checked": "2026-12-05T20:33:22+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": null
@@ -296,7 +301,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:01:07+00:00",
+     "checked": "2026-12-05T20:33:25+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": null
@@ -310,7 +315,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:01:15+00:00",
+     "checked": "2026-12-05T20:33:33+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": null
@@ -318,7 +323,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:01:18+00:00",
+     "checked": "2026-12-05T20:33:36+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": null
@@ -332,7 +337,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:01:28+00:00",
+     "checked": "2026-12-05T20:33:45+00:00",
      "auto": true,
      "query": "board butter",
      "url": null
@@ -345,7 +350,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:01:31+00:00",
+     "checked": "2026-12-05T20:33:48+00:00",
      "auto": true,
      "query": "board butter",
      "url": "https://www.amazon.com/dp/B0GWKL4BNL",
@@ -378,15 +383,15 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:01:38+00:00",
+     "checked": "2026-12-05T20:33:56+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-05T12:01:41+00:00",
+     "status": "no results",
+     "checked": "2026-12-05T20:33:59+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": null
@@ -410,15 +415,15 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:01:52+00:00",
+     "checked": "2026-12-05T20:34:09+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-05T12:01:55+00:00",
+     "status": "no results",
+     "checked": "2026-12-05T20:34:13+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": null
@@ -432,7 +437,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:02:03+00:00",
+     "checked": "2026-12-05T20:34:21+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": null
@@ -440,7 +445,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:02:06+00:00",
+     "checked": "2026-12-05T20:34:24+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": null
@@ -482,7 +487,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:02:16+00:00",
+     "checked": "2026-12-05T20:34:35+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": null
@@ -495,7 +500,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:02:19+00:00",
+     "checked": "2026-12-05T20:34:38+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": "https://www.amazon.com/dp/B0BXS8QJ9W",
@@ -565,7 +570,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:02:30+00:00",
+     "checked": "2026-12-05T20:34:48+00:00",
      "auto": true,
      "query": "trim router",
      "url": null
@@ -573,7 +578,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:02:33+00:00",
+     "checked": "2026-12-05T20:34:51+00:00",
      "auto": true,
      "query": "trim router",
      "url": null
@@ -587,7 +592,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:02:41+00:00",
+     "checked": "2026-12-05T20:34:59+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": null
@@ -595,7 +600,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:02:44+00:00",
+     "checked": "2026-12-05T20:35:02+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": null
@@ -609,7 +614,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:02:52+00:00",
+     "checked": "2026-12-05T20:35:10+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": null
@@ -622,7 +627,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:02:55+00:00",
+     "checked": "2026-12-05T20:35:13+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": "https://www.amazon.com/dp/B0D97B6VCN",
@@ -677,30 +682,21 @@
      "posted": "2026-11-30T02:16:54+00:00",
      "source": "Slickdeals",
      "query": "pla filament"
-    },
-    {
-     "title": "Magic Jimmy Spark AI 3D Printer with 1 PLA Filament Spool Yellow $183.99 + Free Shipping",
-     "url": "https://slickdeals.net/f/20428161-magic-jimmy-spark-ai-3d-printer-with-1-pla-filament-spool-yellow-183-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 183.99,
-     "posted": "2026-11-28T15:52:19+00:00",
-     "source": "Slickdeals",
-     "query": "pla filament"
     }
    ],
    "prices": {
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:03:05+00:00",
+     "checked": "2026-12-05T20:35:24+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-05T12:03:08+00:00",
+     "status": "no results",
+     "checked": "2026-12-05T20:35:27+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": null
@@ -724,7 +720,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:03:16+00:00",
+     "checked": "2026-12-05T20:35:35+00:00",
      "auto": true,
      "query": "petg hf",
      "url": null
@@ -736,8 +732,8 @@
        10.99
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-05T12:03:19+00:00",
+     "status": "no results",
+     "checked": "2026-12-05T20:35:38+00:00",
      "auto": true,
      "query": "petg hf",
      "url": "https://www.amazon.com/dp/B0G2XY3BNJ",
@@ -770,7 +766,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:03:27+00:00",
+     "checked": "2026-12-05T20:35:47+00:00",
      "auto": true,
      "query": "silk pla",
      "url": null
@@ -782,8 +778,8 @@
        16.99
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-05T12:03:30+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-05T20:35:50+00:00",
      "auto": true,
      "query": "silk pla",
      "url": "https://www.amazon.com/dp/B0FJCR7HM1",
@@ -826,7 +822,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:03:40+00:00",
+     "checked": "2026-12-05T20:36:00+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": null
@@ -834,7 +830,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:03:43+00:00",
+     "checked": "2026-12-05T20:36:03+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": null
@@ -848,7 +844,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:03:51+00:00",
+     "checked": "2026-12-05T20:36:10+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": null
@@ -856,7 +852,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:03:54+00:00",
+     "checked": "2026-12-05T20:36:13+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": null
@@ -870,7 +866,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:04:01+00:00",
+     "checked": "2026-12-05T20:36:22+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": null
@@ -878,7 +874,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:04:04+00:00",
+     "checked": "2026-12-05T20:36:25+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": null
@@ -892,7 +888,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:04:12+00:00",
+     "checked": "2026-12-05T20:36:32+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": null
@@ -900,7 +896,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:04:15+00:00",
+     "checked": "2026-12-05T20:36:35+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": null
@@ -914,7 +910,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-05T12:04:22+00:00",
+     "checked": "2026-12-05T20:36:44+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": null
@@ -927,7 +923,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-05T12:04:25+00:00",
+     "checked": "2026-12-05T20:36:47+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": "https://www.amazon.com/dp/B0HHM8YKTC",
