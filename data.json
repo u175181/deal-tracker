@@ -1,12 +1,14 @@
 {
- "updated": "2026-12-06T02:26:44+00:00",
+ "updated": "2026-12-06T12:02:12+00:00",
  "errors": [],
  "auto_search": {
   "Walmart": {
    "blocked": 27
   },
   "Amazon": {
-   "error": 27
+   "no results": 4,
+   "ok": 7,
+   "error": 16
   }
  },
  "items": [
@@ -17,7 +19,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:21:39+00:00",
+     "checked": "2026-12-06T11:56:56+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": null
@@ -29,8 +31,8 @@
        6.79
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-06T02:21:42+00:00",
+     "status": "no results",
+     "checked": "2026-12-06T11:56:59+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": "https://www.amazon.com/dp/B0DN1KTC4Y",
@@ -63,15 +65,15 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:21:50+00:00",
+     "checked": "2026-12-06T11:57:07+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-06T02:21:53+00:00",
+     "status": "no results",
+     "checked": "2026-12-06T11:57:11+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": null
@@ -85,7 +87,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:22:00+00:00",
+     "checked": "2026-12-06T11:57:18+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": null
@@ -97,8 +99,8 @@
        7.99
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-06T02:22:03+00:00",
+     "status": "no results",
+     "checked": "2026-12-06T11:57:21+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": "https://www.amazon.com/dp/B0D3Q1DNVS",
@@ -131,18 +133,42 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:22:11+00:00",
+     "checked": "2026-12-06T11:57:29+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": null
     },
     "Amazon": {
-     "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-06T02:22:14+00:00",
+     "history": [
+      [
+       "2026-12-06",
+       6.99
+      ]
+     ],
+     "status": "ok",
+     "checked": "2026-12-06T11:57:33+00:00",
      "auto": true,
      "query": "cork coasters blank",
-     "url": null
+     "url": "https://www.amazon.com/dp/B08PZ15J2N",
+     "results": [
+      {
+       "title": "12 Pcs Cork Coasters, Reuse Cork Coaster for Drink, Blank Coaster for Craft",
+       "price": 6.99,
+       "url": "https://www.amazon.com/dp/B08PZ15J2N"
+      },
+      {
+       "title": "24 Pcs Cork Coasters for Drinks, Bulk Blank Coasters DIY Crafts, Non-Slip, Heat-Resistant, Absorbent and Reusable Coffee Coaster for Home Tabletop Decoration",
+       "price": 9.98,
+       "url": "https://www.amazon.com/dp/B0CLV1ZNJS"
+      },
+      {
+       "title": "Faithful Panda Cork Coaster Blanks for Laser Engraving 30 Pack 3.5 Inch",
+       "price": 12.9,
+       "url": "https://www.amazon.com/dp/B09TWJYB9H"
+      }
+     ],
+     "current": 6.99,
+     "low": 6.99
     }
    }
   },
@@ -153,7 +179,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:22:21+00:00",
+     "checked": "2026-12-06T11:57:40+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": null
@@ -167,14 +193,23 @@
       [
        "2026-12-05",
        13.99
+      ],
+      [
+       "2026-12-06",
+       8.85
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-06T02:22:24+00:00",
+     "status": "ok",
+     "checked": "2026-12-06T11:57:44+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
-     "url": "https://www.amazon.com/dp/B0BYSCZKPP",
+     "url": "https://www.amazon.com/dp/B0BBQ8B41F",
      "results": [
+      {
+       "title": "Duco 1/8\" Clear Cast Acrylic Sheet, 12\"x12\" Plexiglass Sheet, 1 Pack",
+       "price": 8.85,
+       "url": "https://www.amazon.com/dp/B0BBQ8B41F"
+      },
       {
        "title": "8x12 3mm 1/8\" Clear Cast Acrylic Sheets Plastic Board 4 Pack",
        "price": 13.99,
@@ -184,15 +219,10 @@
        "title": "Clear Cast Acrylic Sheet 12\" x 16\" x 1/8\" Thick (3mm), Pack of 2",
        "price": 18.99,
        "url": "https://www.amazon.com/dp/B0BHSBV7CP"
-      },
-      {
-       "title": "Blue Acrylic Sheet 12\" x 16\" x 1/8\", ALCCIFI Cast Plexiglass Sheets for Laser Cutting & Engraving, 2 Pack Translucent Acrylic Board for Cricut, Signs & DIY Projects",
-       "price": 21.29,
-       "url": "https://www.amazon.com/dp/B0GRNRWCQ5"
       }
      ],
-     "current": 13.99,
-     "low": 13.99
+     "current": 8.85,
+     "low": 8.85
     }
    }
   },
@@ -203,18 +233,42 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:22:33+00:00",
+     "checked": "2026-12-06T11:57:53+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": null
     },
     "Amazon": {
-     "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-06T02:22:36+00:00",
+     "history": [
+      [
+       "2026-12-06",
+       9.99
+      ]
+     ],
+     "status": "ok",
+     "checked": "2026-12-06T11:57:57+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
-     "url": null
+     "url": "https://www.amazon.com/dp/B0B99THZ5F",
+     "results": [
+      {
+       "title": "Anodized Aluminum Business Cards Blanks Metal Engraving Sheets Aluminum Blanks 10 Pack (Black)",
+       "price": 9.99,
+       "url": "https://www.amazon.com/dp/B0B99THZ5F"
+      },
+      {
+       "title": "100Pcs Black Anodized Aluminum Metal Business Cards Blanks for Laser Engraving, 3.4 x 2.1 In, 0.008 in Thick, Premium Matte Double-Sided Custom Blank Cards for DIY, VIP, Membership, Gift Tags",
+       "price": 9.99,
+       "url": "https://www.amazon.com/dp/B0HMHQ7281"
+      },
+      {
+       "title": "Metal Business Cards Anodized Aluminum Plaque Plate 86X54X0.8mm (Black, Blank,10PCS)",
+       "price": 14.99,
+       "url": "https://www.amazon.com/dp/B07D4989XR"
+      }
+     ],
+     "current": 9.99,
+     "low": 9.99
     }
    }
   },
@@ -225,18 +279,42 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:22:43+00:00",
+     "checked": "2026-12-06T11:58:04+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": null
     },
     "Amazon": {
-     "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-06T02:22:46+00:00",
+     "history": [
+      [
+       "2026-12-06",
+       5.99
+      ]
+     ],
+     "status": "ok",
+     "checked": "2026-12-06T11:58:08+00:00",
      "auto": true,
      "query": "transfer tape paper",
-     "url": null
+     "url": "https://www.amazon.com/dp/B0CWJXVL9G",
+     "results": [
+      {
+       "title": "Frisco Craft Roll of Paper Transfer Tape for Vinyl (4\u201d x 50ft)",
+       "price": 5.99,
+       "url": "https://www.amazon.com/dp/B0CWJXVL9G"
+      },
+      {
+       "title": "MAQIHAN Transfer Tape for Vinyl - 12 in x 16.4 Ft Vinyl Transfer Paper",
+       "price": 6.99,
+       "url": "https://www.amazon.com/dp/B0DJ9245TW"
+      },
+      {
+       "title": "Frisco Craft Roll of Paper Transfer Tape for Vinyl (6\u201d x 50ft)",
+       "price": 7.99,
+       "url": "https://www.amazon.com/dp/B0CWJCVZRL"
+      }
+     ],
+     "current": 5.99,
+     "low": 5.99
     }
    }
   },
@@ -247,7 +325,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:22:57+00:00",
+     "checked": "2026-12-06T11:58:19+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": null
@@ -255,7 +333,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:23:00+00:00",
+     "checked": "2026-12-06T11:58:22+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": null
@@ -269,18 +347,42 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:23:07+00:00",
+     "checked": "2026-12-06T11:58:29+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": null
     },
     "Amazon": {
-     "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-06T02:23:10+00:00",
+     "history": [
+      [
+       "2026-12-06",
+       66.99
+      ]
+     ],
+     "status": "ok",
+     "checked": "2026-12-06T11:58:34+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
-     "url": null
+     "url": "https://www.amazon.com/dp/B0G4GQBP44",
+     "results": [
+      {
+       "title": "6 Pcs 3-Stage Filtration Kit Compatible with XTool F1 Smoke Purifier",
+       "price": 66.99,
+       "url": "https://www.amazon.com/dp/B0G4GQBP44"
+      },
+      {
+       "title": "F1 Desktop Smoke Air Purifier  Filter Compatible With Xtool F1 Filter",
+       "price": 69.99,
+       "url": "https://www.amazon.com/dp/B0G4L6B9GB"
+      },
+      {
+       "title": "3-Stage Filtration Replacement Filter for xTool Smoke Purifier 4PCS",
+       "price": 78.99,
+       "url": "https://www.amazon.com/dp/B0GH5XL8ZW"
+      }
+     ],
+     "current": 66.99,
+     "low": 66.99
     }
    }
   },
@@ -291,7 +393,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:23:20+00:00",
+     "checked": "2026-12-06T11:58:43+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": null
@@ -299,7 +401,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:23:23+00:00",
+     "checked": "2026-12-06T11:58:46+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": null
@@ -313,7 +415,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:23:31+00:00",
+     "checked": "2026-12-06T11:58:54+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": null
@@ -321,7 +423,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:23:34+00:00",
+     "checked": "2026-12-06T11:58:57+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": null
@@ -335,7 +437,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:23:43+00:00",
+     "checked": "2026-12-06T11:59:07+00:00",
      "auto": true,
      "query": "board butter",
      "url": null
@@ -348,7 +450,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:23:46+00:00",
+     "checked": "2026-12-06T11:59:10+00:00",
      "auto": true,
      "query": "board butter",
      "url": "https://www.amazon.com/dp/B0GWKL4BNL",
@@ -381,18 +483,32 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:23:54+00:00",
+     "checked": "2026-12-06T11:59:17+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": null
     },
     "Amazon": {
-     "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-06T02:23:57+00:00",
+     "history": [
+      [
+       "2026-12-06",
+       18.04
+      ]
+     ],
+     "status": "ok",
+     "checked": "2026-12-06T11:59:21+00:00",
      "auto": true,
      "query": "titebond iii",
-     "url": null
+     "url": "https://www.amazon.com/dp/B07587361G",
+     "results": [
+      {
+       "title": "10OZ Titebond III Glue",
+       "price": 18.04,
+       "url": "https://www.amazon.com/dp/B07587361G"
+      }
+     ],
+     "current": 18.04,
+     "low": 18.04
     }
    }
   },
@@ -413,7 +529,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:24:07+00:00",
+     "checked": "2026-12-06T11:59:32+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": null
@@ -421,7 +537,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:24:10+00:00",
+     "checked": "2026-12-06T11:59:35+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": null
@@ -435,7 +551,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:24:18+00:00",
+     "checked": "2026-12-06T11:59:43+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": null
@@ -443,7 +559,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:24:21+00:00",
+     "checked": "2026-12-06T11:59:46+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": null
@@ -485,7 +601,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:24:32+00:00",
+     "checked": "2026-12-06T11:59:57+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": null
@@ -498,7 +614,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:24:35+00:00",
+     "checked": "2026-12-06T12:00:00+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": "https://www.amazon.com/dp/B0BXS8QJ9W",
@@ -546,6 +662,15 @@
      "query": "router bit set"
     },
     {
+     "title": "BOSCH RBS006SBS 6-Piece Carbide-Tipped Groove Cutter Router Bit Assorted Set $42.50 @Amazon",
+     "url": "https://slickdeals.net/f/20473473-bosch-rbs006sbs-6-piece-carbide-tipped-groove-cutter-router-bit-assorted-set-42-50-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+     "store": "Amazon",
+     "price": 42.5,
+     "posted": "2026-12-04T09:01:36+00:00",
+     "source": "Slickdeals",
+     "query": "router bit set"
+    },
+    {
      "title": "$99.99 | 30-Piece Bosch Carbide-Tipped Wood Router Bit Assorted Set at Amazon",
      "url": "https://slickdeals.net/f/20459991-99-99-30-piece-bosch-carbide-tipped-wood-router-bit-assorted-set-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
      "store": "Amazon",
@@ -568,7 +693,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:24:45+00:00",
+     "checked": "2026-12-06T12:00:10+00:00",
      "auto": true,
      "query": "trim router",
      "url": null
@@ -576,7 +701,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:24:48+00:00",
+     "checked": "2026-12-06T12:00:13+00:00",
      "auto": true,
      "query": "trim router",
      "url": null
@@ -590,7 +715,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:24:56+00:00",
+     "checked": "2026-12-06T12:00:21+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": null
@@ -598,7 +723,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:24:59+00:00",
+     "checked": "2026-12-06T12:00:24+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": null
@@ -612,7 +737,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:25:07+00:00",
+     "checked": "2026-12-06T12:00:32+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": null
@@ -622,10 +747,14 @@
       [
        "2026-11-30",
        4.49
+      ],
+      [
+       "2026-12-06",
+       4.49
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-06T02:25:10+00:00",
+     "status": "ok",
+     "checked": "2026-12-06T12:00:36+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": "https://www.amazon.com/dp/B0D97B6VCN",
@@ -636,9 +765,9 @@
        "url": "https://www.amazon.com/dp/B0D97B6VCN"
       },
       {
-       "title": "Rubber Feet for Cutting Boards, 24PCS Cutting Board Feet Non Slip with Stainless Steel Screws, Rubber Bumpers Feet for Furniture and Electronics",
-       "price": 7.99,
-       "url": "https://www.amazon.com/dp/B0GDDV7WQ7"
+       "title": "16Pcs Non-Slip Cutting Board Feet, Round Self-Adhesive Silicone Pad",
+       "price": 6.49,
+       "url": "https://www.amazon.com/dp/B0HL71G5J9"
       },
       {
        "title": "128PCS Cutting Board Rubber Feet Non Slip with 304 Stainless Screws Small and Large Size Rubber Bumpers for Cutting Board, Furniture, Electronics YY009-KIT",
@@ -686,15 +815,15 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:25:20+00:00",
+     "checked": "2026-12-06T12:00:46+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": null
     },
     "Amazon": {
      "history": [],
-     "status": "error: HTTPError",
-     "checked": "2026-12-06T02:25:23+00:00",
+     "status": "no results",
+     "checked": "2026-12-06T12:00:50+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": null
@@ -718,7 +847,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:25:31+00:00",
+     "checked": "2026-12-06T12:00:58+00:00",
      "auto": true,
      "query": "petg hf",
      "url": null
@@ -731,7 +860,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:25:34+00:00",
+     "checked": "2026-12-06T12:01:01+00:00",
      "auto": true,
      "query": "petg hf",
      "url": "https://www.amazon.com/dp/B0G2XY3BNJ",
@@ -764,7 +893,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:25:42+00:00",
+     "checked": "2026-12-06T12:01:10+00:00",
      "auto": true,
      "query": "silk pla",
      "url": null
@@ -777,7 +906,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:25:45+00:00",
+     "checked": "2026-12-06T12:01:13+00:00",
      "auto": true,
      "query": "silk pla",
      "url": "https://www.amazon.com/dp/B0FJCR7HM1",
@@ -820,7 +949,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:25:55+00:00",
+     "checked": "2026-12-06T12:01:23+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": null
@@ -828,7 +957,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:25:58+00:00",
+     "checked": "2026-12-06T12:01:26+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": null
@@ -842,7 +971,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:26:05+00:00",
+     "checked": "2026-12-06T12:01:33+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": null
@@ -850,7 +979,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:26:08+00:00",
+     "checked": "2026-12-06T12:01:36+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": null
@@ -864,7 +993,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:26:17+00:00",
+     "checked": "2026-12-06T12:01:44+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": null
@@ -872,7 +1001,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:26:20+00:00",
+     "checked": "2026-12-06T12:01:47+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": null
@@ -886,7 +1015,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:26:27+00:00",
+     "checked": "2026-12-06T12:01:56+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": null
@@ -894,7 +1023,7 @@
     "Amazon": {
      "history": [],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:26:30+00:00",
+     "checked": "2026-12-06T12:01:59+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": null
@@ -908,7 +1037,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-06T02:26:38+00:00",
+     "checked": "2026-12-06T12:02:06+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": null
@@ -921,7 +1050,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-06T02:26:41+00:00",
+     "checked": "2026-12-06T12:02:09+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": "https://www.amazon.com/dp/B0HHM8YKTC",
