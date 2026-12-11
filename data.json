@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-11T05:59:00+00:00",
+ "updated": "2026-12-11T23:39:24+00:00",
  "errors": [],
  "auto_search": {
   "Walmart": {
-   "blocked": 25,
-   "ok": 2
+   "blocked": 27
   },
   "Amazon": {
-   "ok": 2,
-   "error": 21,
-   "no results": 4
+   "no results": 1,
+   "error": 23,
+   "ok": 3
   }
  },
  "items": [
@@ -20,7 +19,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:53:43+00:00",
+     "checked": "2026-12-11T23:34:07+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": null
@@ -44,8 +43,8 @@
        13.99
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-11T05:53:47+00:00",
+     "status": "no results",
+     "checked": "2026-12-11T23:34:11+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": "https://www.amazon.com/dp/B0FZVNW3FK",
@@ -78,7 +77,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:53:55+00:00",
+     "checked": "2026-12-11T23:34:19+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": null
@@ -95,7 +94,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:53:58+00:00",
+     "checked": "2026-12-11T23:34:22+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": "https://www.amazon.com/dp/B0GZVVT3KC",
@@ -128,7 +127,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:54:05+00:00",
+     "checked": "2026-12-11T23:34:29+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": null
@@ -149,7 +148,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:54:08+00:00",
+     "checked": "2026-12-11T23:34:32+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": "https://www.amazon.com/dp/B0D3Q1DNVS",
@@ -182,7 +181,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:54:16+00:00",
+     "checked": "2026-12-11T23:34:40+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": null
@@ -207,7 +206,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:54:19+00:00",
+     "checked": "2026-12-11T23:34:43+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": "https://www.amazon.com/dp/B08PZ15J2N",
@@ -240,7 +239,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:54:26+00:00",
+     "checked": "2026-12-11T23:34:51+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": null
@@ -273,7 +272,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:54:29+00:00",
+     "checked": "2026-12-11T23:34:54+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": "https://www.amazon.com/dp/B0BYSCZKPP",
@@ -306,7 +305,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:54:38+00:00",
+     "checked": "2026-12-11T23:35:03+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": null
@@ -327,7 +326,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:54:41+00:00",
+     "checked": "2026-12-11T23:35:06+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": "https://www.amazon.com/dp/B0B99THZ5F",
@@ -360,7 +359,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:54:49+00:00",
+     "checked": "2026-12-11T23:35:13+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": null
@@ -380,8 +379,8 @@
        5.99
       ]
      ],
-     "status": "no results",
-     "checked": "2026-12-11T05:54:52+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-11T23:35:16+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": "https://www.amazon.com/dp/B0CWJXVL9G",
@@ -414,7 +413,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:55:03+00:00",
+     "checked": "2026-12-11T23:35:28+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": null
@@ -431,7 +430,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:55:06+00:00",
+     "checked": "2026-12-11T23:35:32+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": "https://www.amazon.com/dp/B0HJQBJR53",
@@ -464,7 +463,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:55:13+00:00",
+     "checked": "2026-12-11T23:35:39+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": null
@@ -484,8 +483,8 @@
        66.99
       ]
      ],
-     "status": "no results",
-     "checked": "2026-12-11T05:55:16+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-11T23:35:42+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": "https://www.amazon.com/dp/B0G4GQBP44",
@@ -518,7 +517,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:55:26+00:00",
+     "checked": "2026-12-11T23:35:51+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": null
@@ -532,10 +531,14 @@
       [
        "2026-12-09",
        9.9
+      ],
+      [
+       "2026-12-11",
+       9.9
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-11T05:55:29+00:00",
+     "status": "ok",
+     "checked": "2026-12-11T23:35:56+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": "https://www.amazon.com/dp/B0DSVRHVW3",
@@ -568,7 +571,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:55:37+00:00",
+     "checked": "2026-12-11T23:36:05+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": null
@@ -584,8 +587,8 @@
        6.85
       ]
      ],
-     "status": "no results",
-     "checked": "2026-12-11T05:55:40+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-11T23:36:08+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": "https://www.amazon.com/dp/B0FTTKN73P",
@@ -618,7 +621,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:55:50+00:00",
+     "checked": "2026-12-11T23:36:17+00:00",
      "auto": true,
      "query": "board butter",
      "url": null
@@ -639,7 +642,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:55:53+00:00",
+     "checked": "2026-12-11T23:36:20+00:00",
      "auto": true,
      "query": "board butter",
      "url": "https://www.amazon.com/dp/B0D123JLG1",
@@ -672,7 +675,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:56:00+00:00",
+     "checked": "2026-12-11T23:36:28+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": null
@@ -693,7 +696,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:56:03+00:00",
+     "checked": "2026-12-11T23:36:31+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": "https://www.amazon.com/dp/B07587361G",
@@ -720,8 +723,8 @@
        10.59
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-11T05:56:16+00:00",
+     "status": "blocked",
+     "checked": "2026-12-11T23:36:41+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": "https://www.walmart.com/ip/Zyllora-N329082-Bearing-Housing-for-DWE6421-DWE6423-DCW210-Random-Orbital-Sander-Black-2-PCS/21414023346",
@@ -757,7 +760,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:56:19+00:00",
+     "checked": "2026-12-11T23:36:44+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": "https://www.amazon.com/dp/B098L66VWW",
@@ -790,7 +793,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:56:27+00:00",
+     "checked": "2026-12-11T23:36:53+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": null
@@ -803,7 +806,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:56:30+00:00",
+     "checked": "2026-12-11T23:36:56+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": "https://www.amazon.com/dp/B0GFMYRJZQ",
@@ -831,17 +834,7 @@
   },
   {
    "id": "clamps",
-   "deals": [
-    {
-     "title": "2-Pack IRWIN QUICK-GRIP 12\" One-Handed Mini Bar Clamps $19.29 at Amazon",
-     "url": "https://slickdeals.net/f/20472786-2-pack-irwin-quick-grip-12-one-handed-mini-bar-clamps-19-29-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 19.29,
-     "posted": "2026-12-04T06:38:00+00:00",
-     "source": "Slickdeals",
-     "query": "bar clamps"
-    }
-   ],
+   "deals": [],
    "prices": {
     "Walmart": {
      "history": [
@@ -850,8 +843,8 @@
        3.49
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-11T05:56:43+00:00",
+     "status": "blocked",
+     "checked": "2026-12-11T23:37:07+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": "https://www.walmart.com/ip/Hyper-Tough-6-inch-F-style-Bar-Clamp-with-Comfort-Grip-Handle/18751502981",
@@ -887,7 +880,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:56:46+00:00",
+     "checked": "2026-12-11T23:37:10+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": "https://www.amazon.com/dp/B0CY899V9V",
@@ -924,40 +917,13 @@
      "posted": "2026-12-06T06:07:43+00:00",
      "source": "Slickdeals",
      "query": "router bit set"
-    },
-    {
-     "title": "$69.99 | BOSCH RBS015MBS 15-Piece Carbide-Tipped Wood Router Bits Set at Amazon",
-     "url": "https://slickdeals.net/f/20473764-69-99-bosch-rbs015mbs-15-piece-carbide-tipped-wood-router-bits-set-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 69.99,
-     "posted": "2026-12-04T11:01:01+00:00",
-     "source": "Slickdeals",
-     "query": "router bit set"
-    },
-    {
-     "title": "BOSCH RBS006SBS 6-Piece Carbide-Tipped Groove Cutter Router Bit Assorted Set $42.5",
-     "url": "https://slickdeals.net/f/20473473-bosch-rbs006sbs-6-piece-carbide-tipped-groove-cutter-router-bit-assorted-set-42-5?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 42.0,
-     "posted": "2026-12-04T09:01:36+00:00",
-     "source": "Slickdeals",
-     "query": "router bit set"
-    },
-    {
-     "title": "BOSCH RBS006SBS 6-Piece Carbide-Tipped Groove Cutter Router Bit Assorted Set $42.50 @Amazon",
-     "url": "https://slickdeals.net/f/20473473-bosch-rbs006sbs-6-piece-carbide-tipped-groove-cutter-router-bit-assorted-set-42-50-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 42.5,
-     "posted": "2026-12-04T09:01:36+00:00",
-     "source": "Slickdeals",
-     "query": "router bit set"
     }
    ],
    "prices": {
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:56:57+00:00",
+     "checked": "2026-12-11T23:37:21+00:00",
      "auto": true,
      "query": "trim router",
      "url": null
@@ -978,7 +944,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-11T05:57:01+00:00",
+     "checked": "2026-12-11T23:37:25+00:00",
      "auto": true,
      "query": "trim router",
      "url": "https://www.amazon.com/dp/B0H2LVLGB9",
@@ -1011,7 +977,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:57:09+00:00",
+     "checked": "2026-12-11T23:37:33+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": null
@@ -1028,7 +994,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:57:12+00:00",
+     "checked": "2026-12-11T23:37:37+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": "https://www.amazon.com/dp/B0CP7MPD15",
@@ -1061,7 +1027,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:57:20+00:00",
+     "checked": "2026-12-11T23:37:45+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": null
@@ -1086,7 +1052,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:57:23+00:00",
+     "checked": "2026-12-11T23:37:48+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": "https://www.amazon.com/dp/B0D97B6VCN",
@@ -1115,6 +1081,15 @@
   {
    "id": "bambu-pla",
    "deals": [
+    {
+     "title": "Soleyin PLA Filament 1.75mm 4KG, 3D Printer Filament 4 Pack 1kg Spool (4 * 1kg Black)",
+     "url": "https://slickdeals.net/f/20515986-soleyin-pla-filament-1-75mm-4kg-3d-printer-filament-4-pack-1kg-spool-4-1kg-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
+     "store": "Amazon",
+     "price": null,
+     "posted": "2026-12-11T15:19:39+00:00",
+     "source": "Slickdeals",
+     "query": "pla filament"
+    },
     {
      "title": "ELEGOO RFID PLA 3D Printer Filament 1.75mm Black 4KG Tangle-Free & Reliable $38.66, and $9.7/kg",
      "url": "https://slickdeals.net/f/20512116-elegoo-rfid-pla-3d-printer-filament-1-75mm-black-4kg-tangle-free-reliable-38-66-and-9-7-kg?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1156,7 +1131,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:57:34+00:00",
+     "checked": "2026-12-11T23:37:58+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": null
@@ -1173,7 +1148,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:57:37+00:00",
+     "checked": "2026-12-11T23:38:01+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": "https://www.amazon.com/dp/B0CGR29R63",
@@ -1202,6 +1177,15 @@
   {
    "id": "petg-hf",
    "deals": [
+    {
+     "title": "PRIME: eSUN PETG Basic 3D Printer Filament 1.75mm, 4KG Bundle, Black (Buy 2 Receive BONUS) $34.99 + Free Shipping",
+     "url": "https://slickdeals.net/f/20516433-prime-esun-petg-basic-3d-printer-filament-1-75mm-4kg-bundle-black-buy-2-receive-bonus-34-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+     "store": "Amazon",
+     "price": 34.99,
+     "posted": "2026-12-11T16:14:53+00:00",
+     "source": "Slickdeals",
+     "query": "petg filament"
+    },
     {
      "title": "Prime:YOOPAI High Speed PETG 3D Printer Filament 1.75mm Yellow $10.99 + Free Shipping",
      "url": "https://slickdeals.net/f/20511777-prime-yoopai-high-speed-petg-3d-printer-filament-1-75mm-yellow-10-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1234,7 +1218,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:57:45+00:00",
+     "checked": "2026-12-11T23:38:09+00:00",
      "auto": true,
      "query": "petg hf",
      "url": null
@@ -1252,10 +1236,14 @@
       [
        "2026-12-09",
        10.99
+      ],
+      [
+       "2026-12-11",
+       10.99
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-11T05:57:48+00:00",
+     "status": "ok",
+     "checked": "2026-12-11T23:38:13+00:00",
      "auto": true,
      "query": "petg hf",
      "url": "https://www.amazon.com/dp/B0G2XY3BNJ",
@@ -1267,13 +1255,13 @@
       },
       {
        "title": "Bambu Lab PETG HF (1.75mm, 1kg)",
-       "price": 26.99,
-       "url": "https://www.amazon.com/dp/B0FPKG85B3"
+       "price": 26.28,
+       "url": "https://www.amazon.com/dp/B0DB1T7LFY"
       },
       {
        "title": "Bambu Lab PETG HF (1.75mm, 1kg)",
-       "price": 27.62,
-       "url": "https://www.amazon.com/dp/B0DB1T7LFY"
+       "price": 26.99,
+       "url": "https://www.amazon.com/dp/B0FPKG85B3"
       }
      ],
      "current": 10.99,
@@ -1288,7 +1276,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:57:56+00:00",
+     "checked": "2026-12-11T23:38:22+00:00",
      "auto": true,
      "query": "silk pla",
      "url": null
@@ -1308,8 +1296,8 @@
        16.99
       ]
      ],
-     "status": "no results",
-     "checked": "2026-12-11T05:58:00+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-11T23:38:25+00:00",
      "auto": true,
      "query": "silk pla",
      "url": "https://www.amazon.com/dp/B0FJCR7HM1",
@@ -1342,7 +1330,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:58:10+00:00",
+     "checked": "2026-12-11T23:38:35+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": null
@@ -1355,7 +1343,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:58:13+00:00",
+     "checked": "2026-12-11T23:38:38+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": "https://www.amazon.com/dp/B0H8S442QG",
@@ -1388,7 +1376,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:58:20+00:00",
+     "checked": "2026-12-11T23:38:45+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": null
@@ -1405,7 +1393,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:58:23+00:00",
+     "checked": "2026-12-11T23:38:48+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": "https://www.amazon.com/dp/B0G43ZFVHJ",
@@ -1438,7 +1426,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:58:32+00:00",
+     "checked": "2026-12-11T23:38:56+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": null
@@ -1455,7 +1443,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:58:35+00:00",
+     "checked": "2026-12-11T23:38:59+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": "https://www.amazon.com/dp/B0HC59G5YH",
@@ -1488,7 +1476,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:58:43+00:00",
+     "checked": "2026-12-11T23:39:07+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": null
@@ -1505,7 +1493,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:58:46+00:00",
+     "checked": "2026-12-11T23:39:11+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": "https://www.amazon.com/dp/B08ZHTMZ8G",
@@ -1538,7 +1526,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-11T05:58:54+00:00",
+     "checked": "2026-12-11T23:39:18+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": null
@@ -1559,7 +1547,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-11T05:58:57+00:00",
+     "checked": "2026-12-11T23:39:21+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": "https://www.amazon.com/dp/B0GJ512GBR",
