@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:21:52+00:00",
+ "updated": "2026-12-17T00:12:25+00:00",
  "errors": [],
  "auto_search": {
   "Walmart": {
@@ -17,7 +17,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:16:09+00:00",
+     "checked": "2026-12-17T00:07:01+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": null
@@ -55,23 +55,27 @@
       [
        "2026-12-16",
        17.99
+      ],
+      [
+       "2026-12-17",
+       17.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:16:14+00:00",
+     "checked": "2026-12-17T00:07:05+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
-     "url": "https://www.amazon.com/dp/B0B5SBC3H2",
+     "url": "https://www.amazon.com/dp/B0FZVNW3FK",
      "results": [
-      {
-       "title": "Basswood Sheets for Crafts 1/8 inch, 3mm Plywood Sheets for Laser Cutting, Wood Burning, Architectural Models, Drawing - 10 Pack Bass Wood 12 x 12 inch (Basswood 10 Pack)",
-       "price": 17.99,
-       "url": "https://www.amazon.com/dp/B0B5SBC3H2"
-      },
       {
        "title": "12 Pack Basswood Plywood Sheets 9\"x12\"x1/8\", 3mm Basswood for Laser Cutting",
        "price": 17.99,
        "url": "https://www.amazon.com/dp/B0FZVNW3FK"
+      },
+      {
+       "title": "Basswood Sheets for Crafts 1/8 inch, 3mm Plywood Sheets for Laser Cutting, Wood Burning, Architectural Models, Drawing - 10 Pack Bass Wood 12 x 12 inch (Basswood 10 Pack)",
+       "price": 17.99,
+       "url": "https://www.amazon.com/dp/B0B5SBC3H2"
       },
       {
        "title": "12Pack Basswood Sheets 1/8 Inch \u2013 3mm Unfinished Plywood Boards 12\"x12\" for Laser Cutting, Wood Crafts, DIY Model Building, Engraving, Painting & Staining",
@@ -91,7 +95,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:16:21+00:00",
+     "checked": "2026-12-17T00:07:12+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": null
@@ -121,14 +125,23 @@
       [
        "2026-12-16",
        17.99
+      ],
+      [
+       "2026-12-17",
+       9.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:16:26+00:00",
+     "checked": "2026-12-17T00:07:16+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
-     "url": "https://www.amazon.com/dp/B0GDYCS6JJ",
+     "url": "https://www.amazon.com/dp/B0GZVVT3KC",
      "results": [
+      {
+       "title": "3 Pack Walnut, Cherry & White Oak Plywood Sheets, 5 x 9 x 1/8 Inch, 3mm Unfinished Wood for Laser Cutting, Engraving, Wood Burning, Crafts, Architectural Models, Drawing & Painting, DIY Projects",
+       "price": 9.99,
+       "url": "https://www.amazon.com/dp/B0GZVVT3KC"
+      },
       {
        "title": "6 Pack Walnut Wood Plywood Sheets, 12\"x12\"x1/8\" Basswood + Walnut + Birch",
        "price": 17.99,
@@ -138,14 +151,9 @@
        "title": "6 Pack Black Walnut Plywood Sheets, 12\" x 12\" x 1/8\" Unfinished Wood Boards for Laser Cutting & Engraving, DIY Crafts, Wood Burning & Signs",
        "price": 24.99,
        "url": "https://www.amazon.com/dp/B0GT99R9GV"
-      },
-      {
-       "title": "Walnut Plywood Sheets for Crafts 1/8 inch, 3mm Plywood Sheet for Laser Cutting, Wood Burning, Architectural Models, Drawing - 6 Pack Walnut Wood Sheets 12 x 12 inch (SS Custom Products)",
-       "price": 26.09,
-       "url": "https://www.amazon.com/dp/B0CF5LFPKS"
       }
      ],
-     "current": 17.99,
+     "current": 9.99,
      "low": 9.99
     }
    }
@@ -157,7 +165,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:16:32+00:00",
+     "checked": "2026-12-17T00:07:24+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": null
@@ -195,19 +203,18 @@
       [
        "2026-12-16",
        7.99
+      ],
+      [
+       "2026-12-17",
+       9.98
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:16:37+00:00",
+     "checked": "2026-12-17T00:07:27+00:00",
      "auto": true,
      "query": "slate coasters",
-     "url": "https://www.amazon.com/dp/B0D3Q1DNVS",
+     "url": "https://www.amazon.com/dp/B0FRS6RXFY",
      "results": [
-      {
-       "title": "4 Pcs Slate Bar Coasters, Slate Drink Coaster Set, Stone Beermat Beverage Coaster 4\u201d Non Slip Coasters Round",
-       "price": 7.99,
-       "url": "https://www.amazon.com/dp/B0D3Q1DNVS"
-      },
       {
        "title": "Slate Coasters Set of 6, 4 Inch Black Round Stone Drink Coasters Bulk, Laser Engraving Blanks with Anti-Scratch Bottom for Coffee Bar Home Kitchen Decor, Ideal Housewarming Wedding Gifts",
        "price": 9.98,
@@ -217,9 +224,14 @@
        "title": "VIBRATITE 6 Pack 4 Inch Square Black Slate Drink Coasters",
        "price": 9.99,
        "url": "https://www.amazon.com/dp/B0BB7GB8NB"
+      },
+      {
+       "title": "4 PCS Round Slate Drink Coasters Set, SIJDIEE 4 Inch Laser Engraving Black Slate Stone Coasters with Anti-Scratch Bottom and Coaster Holder for Office Bar Kitchen Home Dinner Table Decor Supplies",
+       "price": 9.99,
+       "url": "https://www.amazon.com/dp/B0B81J6NWY"
       }
      ],
-     "current": 7.99,
+     "current": 9.98,
      "low": 7.99
     }
    }
@@ -231,7 +243,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:16:44+00:00",
+     "checked": "2026-12-17T00:07:35+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": null
@@ -273,10 +285,14 @@
       [
        "2026-12-16",
        6.99
+      ],
+      [
+       "2026-12-17",
+       6.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:16:49+00:00",
+     "checked": "2026-12-17T00:07:39+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": "https://www.amazon.com/dp/B08PZ15J2N",
@@ -309,7 +325,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:16:56+00:00",
+     "checked": "2026-12-17T00:07:46+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": null
@@ -359,23 +375,27 @@
       [
        "2026-12-16",
        9.98
+      ],
+      [
+       "2026-12-17",
+       13.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:17:00+00:00",
+     "checked": "2026-12-17T00:07:50+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
-     "url": "https://www.amazon.com/dp/B0C85DGWLH",
+     "url": "https://www.amazon.com/dp/B0BYSCZKPP",
      "results": [
-      {
-       "title": "Lesnlok 8 x 12 Black Cast Acrylic Sheet 1/8 inch Thick 3mm 2 Pieces",
-       "price": 9.98,
-       "url": "https://www.amazon.com/dp/B0C85DGWLH"
-      },
       {
        "title": "8x12 3mm 1/8\" Clear Cast Acrylic Sheets Plastic Board 4 Pack",
        "price": 13.99,
        "url": "https://www.amazon.com/dp/B0BYSCZKPP"
+      },
+      {
+       "title": "Clear Cast Acrylic Sheet 12\" x 16\" x 1/8\" Thick (3mm), Pack of 2",
+       "price": 18.99,
+       "url": "https://www.amazon.com/dp/B0BHSBV7CP"
       },
       {
        "title": "12x16 3mm 1/8\" Black Cast Acrylic Sheets Plastic Board 4 Pack",
@@ -383,7 +403,7 @@
        "url": "https://www.amazon.com/dp/B0BYSBGNYB"
       }
      ],
-     "current": 9.98,
+     "current": 13.99,
      "low": 8.85
     }
    }
@@ -395,7 +415,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:17:08+00:00",
+     "checked": "2026-12-17T00:07:59+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": null
@@ -433,10 +453,14 @@
       [
        "2026-12-16",
        9.99
+      ],
+      [
+       "2026-12-17",
+       9.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:17:13+00:00",
+     "checked": "2026-12-17T00:08:02+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": "https://www.amazon.com/dp/B0B99THZ5F",
@@ -469,7 +493,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:17:20+00:00",
+     "checked": "2026-12-17T00:08:09+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": null
@@ -507,10 +531,14 @@
       [
        "2026-12-16",
        5.99
+      ],
+      [
+       "2026-12-17",
+       5.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:17:25+00:00",
+     "checked": "2026-12-17T00:08:14+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": "https://www.amazon.com/dp/B0CWJXVL9G",
@@ -543,7 +571,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:17:35+00:00",
+     "checked": "2026-12-17T00:08:24+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": null
@@ -573,10 +601,14 @@
       [
        "2026-12-16",
        24.99
+      ],
+      [
+       "2026-12-17",
+       24.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:17:39+00:00",
+     "checked": "2026-12-17T00:08:28+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": "https://www.amazon.com/dp/B0HM6NKGV6",
@@ -609,7 +641,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:17:46+00:00",
+     "checked": "2026-12-17T00:08:35+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": null
@@ -643,10 +675,14 @@
       [
        "2026-12-16",
        66.99
+      ],
+      [
+       "2026-12-17",
+       66.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:17:50+00:00",
+     "checked": "2026-12-17T00:08:39+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": "https://www.amazon.com/dp/B0G4GQBP44",
@@ -679,7 +715,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:17:59+00:00",
+     "checked": "2026-12-17T00:08:48+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": null
@@ -717,10 +753,14 @@
       [
        "2026-12-16",
        9.9
+      ],
+      [
+       "2026-12-17",
+       9.9
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:18:04+00:00",
+     "checked": "2026-12-17T00:08:52+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": "https://www.amazon.com/dp/B0DSVRHVW3",
@@ -753,7 +793,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:18:12+00:00",
+     "checked": "2026-12-17T00:09:00+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": null
@@ -787,10 +827,14 @@
       [
        "2026-12-16",
        6.95
+      ],
+      [
+       "2026-12-17",
+       6.95
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:18:16+00:00",
+     "checked": "2026-12-17T00:09:04+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": "https://www.amazon.com/dp/B0FTTKN73P",
@@ -823,7 +867,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:18:26+00:00",
+     "checked": "2026-12-17T00:09:13+00:00",
      "auto": true,
      "query": "board butter",
      "url": null
@@ -861,10 +905,14 @@
       [
        "2026-12-16",
        7.95
+      ],
+      [
+       "2026-12-17",
+       7.95
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:18:30+00:00",
+     "checked": "2026-12-17T00:09:17+00:00",
      "auto": true,
      "query": "board butter",
      "url": "https://www.amazon.com/dp/B0D123JLG1",
@@ -897,7 +945,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:18:37+00:00",
+     "checked": "2026-12-17T00:09:24+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": null
@@ -935,10 +983,14 @@
       [
        "2026-12-16",
        18.04
+      ],
+      [
+       "2026-12-17",
+       18.04
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:18:42+00:00",
+     "checked": "2026-12-17T00:09:28+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": "https://www.amazon.com/dp/B07587361G",
@@ -976,7 +1028,7 @@
       ]
      ],
      "status": "blocked",
-     "checked": "2026-12-16T17:18:52+00:00",
+     "checked": "2026-12-17T00:09:38+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": "https://www.walmart.com/ip/Zyllora-N329082-Bearing-Housing-for-DWE6421-DWE6423-DCW210-Random-Orbital-Sander-Black-2-PCS/21414023346",
@@ -1029,19 +1081,18 @@
       [
        "2026-12-16",
        26.99
+      ],
+      [
+       "2026-12-17",
+       28.49
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:18:56+00:00",
+     "checked": "2026-12-17T00:09:42+00:00",
      "auto": true,
      "query": "random orbital sander",
-     "url": "https://www.amazon.com/dp/B0D9JG4KGY",
+     "url": "https://www.amazon.com/dp/B07RX6N12J",
      "results": [
-      {
-       "title": "Prostormer 5-Inch Random Orbital Sander with 21PCS Sandpapers",
-       "price": 26.99,
-       "url": "https://www.amazon.com/dp/B0D9JG4KGY"
-      },
       {
        "title": "GALAX PRO 13000OPM Random Orbital Sander 6 Variable Speed with 15 Sandpaper",
        "price": 28.49,
@@ -1051,9 +1102,14 @@
        "title": "HYCHIKA 5-Inch Random Orbital Sander, 13000RPM Electric Palm Sander with 6 Variable Speeds, Powerful Motor, 12PCS Sandpapers and Efficient Dust Collection Bag, for Woodworking, Finishing and Polishing",
        "price": 29.15,
        "url": "https://www.amazon.com/dp/B098L66VWW"
+      },
+      {
+       "title": "SKIL 5\u201d Random Orbital Sander with Cyclonic Dust Box & 3pc Sanding Sheet - SR211601, Multicolor",
+       "price": 29.98,
+       "url": "https://www.amazon.com/dp/B07FKBDNNQ"
       }
      ],
-     "current": 26.99,
+     "current": 28.49,
      "low": 26.99
     }
    }
@@ -1065,7 +1121,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:19:04+00:00",
+     "checked": "2026-12-17T00:09:50+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": null
@@ -1091,10 +1147,14 @@
       [
        "2026-12-16",
        4.59
+      ],
+      [
+       "2026-12-17",
+       4.59
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:19:08+00:00",
+     "checked": "2026-12-17T00:09:54+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": "https://www.amazon.com/dp/B0GFMYRJZQ",
@@ -1132,7 +1192,7 @@
       ]
      ],
      "status": "blocked",
-     "checked": "2026-12-16T17:19:18+00:00",
+     "checked": "2026-12-17T00:10:04+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": "https://www.walmart.com/ip/Hyper-Tough-6-inch-F-style-Bar-Clamp-with-Comfort-Grip-Handle/18751502981",
@@ -1181,10 +1241,14 @@
       [
        "2026-12-16",
        9.88
+      ],
+      [
+       "2026-12-17",
+       9.88
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:19:23+00:00",
+     "checked": "2026-12-17T00:10:08+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": "https://www.amazon.com/dp/B0CY899V9V",
@@ -1195,9 +1259,9 @@
        "url": "https://www.amazon.com/dp/B0CY899V9V"
       },
       {
-       "title": "WORKPRO 6\" Mini Bar Clamps for Woodworking, 50 lbs Load Limit, 2-Pack",
-       "price": 9.98,
-       "url": "https://www.amazon.com/dp/B0BXS8QJ9W"
+       "title": "4 Inch Bar Clamps for Woodworking, 8 Pack Quick Grip Clamps Trigger Clamp One Handed Ratchet Clamp, Mini Small Bar Clamp for Craft",
+       "price": 14.59,
+       "url": "https://www.amazon.com/dp/B08JZ5BMMG"
       },
       {
        "title": "3-Pack 12 Inch Bar Clamps for Woodworking with Clamp Connector, 12\" Quick-Release Wood Clamps with 150 LBS Load Limit, Trigger Clamp Set, One-Handed Clamps/Spreader Ideal for Woodworking DIY Projects",
@@ -1217,7 +1281,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:19:33+00:00",
+     "checked": "2026-12-17T00:10:18+00:00",
      "auto": true,
      "query": "trim router",
      "url": null
@@ -1255,10 +1319,14 @@
       [
        "2026-12-16",
        29.9
+      ],
+      [
+       "2026-12-17",
+       29.9
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:19:38+00:00",
+     "checked": "2026-12-17T00:10:23+00:00",
      "auto": true,
      "query": "trim router",
      "url": "https://www.amazon.com/dp/B0H2LVLGB9",
@@ -1291,7 +1359,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:19:46+00:00",
+     "checked": "2026-12-17T00:10:30+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": null
@@ -1325,14 +1393,23 @@
       [
        "2026-12-16",
        29.99
+      ],
+      [
+       "2026-12-17",
+       18.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:19:50+00:00",
+     "checked": "2026-12-17T00:10:34+00:00",
      "auto": true,
      "query": "deep pour epoxy",
-     "url": "https://www.amazon.com/dp/B0CP7MPD15",
+     "url": "https://www.amazon.com/dp/B0HCN6PNDB",
      "results": [
+      {
+       "title": "51oz Deep Pour Epoxy Resin Kit, 2:1 Mix Formula for 2-4 Inch Pour",
+       "price": 18.99,
+       "url": "https://www.amazon.com/dp/B0HCN6PNDB"
+      },
       {
        "title": "51OZ Deep Pour Epoxy Resin for 2-4 inch Pour",
        "price": 29.99,
@@ -1342,14 +1419,9 @@
        "title": "Craft Resin Deep Pour Epoxy Resin Kit, 2\u201d Pours, Crystal Clear, 51 Oz",
        "price": 29.99,
        "url": "https://www.amazon.com/dp/B0CCGY9PDF"
-      },
-      {
-       "title": "Superclear Deep Pour Epoxy Resin 48 oz Kit, Clear 2-4\" Casting Resin",
-       "price": 33.33,
-       "url": "https://www.amazon.com/dp/B0CZ7N37TQ"
       }
      ],
-     "current": 29.99,
+     "current": 18.99,
      "low": 18.99
     }
    }
@@ -1361,7 +1433,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:19:58+00:00",
+     "checked": "2026-12-17T00:10:42+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": null
@@ -1403,31 +1475,35 @@
       [
        "2026-12-16",
        6.99
+      ],
+      [
+       "2026-12-17",
+       4.49
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:20:02+00:00",
+     "checked": "2026-12-17T00:10:46+00:00",
      "auto": true,
      "query": "cutting board feet",
-     "url": "https://www.amazon.com/dp/B0HMBGJYPT",
+     "url": "https://www.amazon.com/dp/B0D97B6VCN",
      "results": [
       {
-       "title": "28PCS Round Non-Slip Rubber Feet, Rubber Feet for Cutting Board",
-       "price": 6.99,
-       "url": "https://www.amazon.com/dp/B0HMBGJYPT"
+       "title": "8 Pcs Cutting Board Feet with Stainless Steel Screws, 1/2 Inch Rubber Feet for Cutting Board, Non Slip Round Rubber Feet for Furniture Appliances Electronics",
+       "price": 4.49,
+       "url": "https://www.amazon.com/dp/B0D97B6VCN"
+      },
+      {
+       "title": "Walrus Oil Cutting Board Feet, Black, 1/2\", 4-Pack",
+       "price": 5.99,
+       "url": "https://www.amazon.com/dp/B0FH7FT699"
       },
       {
        "title": "144Pcs Rubber Feet for Cutting Board, Non-Slip Cutting Board Feet with 304 Stainless Steel Screws, 2 Sizes Screw-on Rubber Bumpers Pads for Furniture, Electronics, Cabinets and Tables",
        "price": 8.98,
        "url": "https://www.amazon.com/dp/B0FQ48VVQS"
-      },
-      {
-       "title": "Cutting Board Feet with Stainless Screws, 50 Pack",
-       "price": 8.99,
-       "url": "https://www.amazon.com/dp/B07MBN4WSR"
       }
      ],
-     "current": 6.99,
+     "current": 4.49,
      "low": 3.99
     }
    }
@@ -1494,7 +1570,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:20:13+00:00",
+     "checked": "2026-12-17T00:10:55+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": null
@@ -1528,10 +1604,14 @@
       [
        "2026-12-16",
        20.99
+      ],
+      [
+       "2026-12-17",
+       20.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:20:18+00:00",
+     "checked": "2026-12-17T00:11:00+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": "https://www.amazon.com/dp/B0CGR29R63",
@@ -1601,7 +1681,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:20:29+00:00",
+     "checked": "2026-12-17T00:11:08+00:00",
      "auto": true,
      "query": "petg hf",
      "url": null
@@ -1643,31 +1723,35 @@
       [
        "2026-12-16",
        25.75
+      ],
+      [
+       "2026-12-17",
+       10.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:20:33+00:00",
+     "checked": "2026-12-17T00:11:12+00:00",
      "auto": true,
      "query": "petg hf",
-     "url": "https://www.amazon.com/dp/B0FPKG85B3",
+     "url": "https://www.amazon.com/dp/B0G2XY3BNJ",
      "results": [
       {
+       "title": "PETG HF Black, 30-600mm/s Rapid Printing | Low Stringing, High Toughness, Odorless, Better Flow, 1KG (2.2lbs) High Speed 3D Printer Filament 1.75mm",
+       "price": 10.99,
+       "url": "https://www.amazon.com/dp/B0G2XY3BNJ"
+      },
+      {
        "title": "Bambu Lab PETG HF (1.75mm, 1kg)",
-       "price": 25.75,
+       "price": 28.45,
        "url": "https://www.amazon.com/dp/B0FPKG85B3"
       },
       {
        "title": "Bambu Lab PETG HF (1.75mm, 1kg)",
-       "price": 26.28,
+       "price": 29.99,
        "url": "https://www.amazon.com/dp/B0DB1T7LFY"
-      },
-      {
-       "title": "iSANMATE HF PETG Filament Bundle Multicolor Rapid PETG for Bambu Lab,12KG",
-       "price": 89.99,
-       "url": "https://www.amazon.com/dp/B0G23VNPJY"
       }
      ],
-     "current": 25.75,
+     "current": 10.99,
      "low": 10.99
     }
    }
@@ -1679,7 +1763,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:20:43+00:00",
+     "checked": "2026-12-17T00:11:20+00:00",
      "auto": true,
      "query": "silk pla",
      "url": null
@@ -1717,17 +1801,21 @@
       [
        "2026-12-16",
        12.97
+      ],
+      [
+       "2026-12-17",
+       11.69
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:20:47+00:00",
+     "checked": "2026-12-17T00:11:24+00:00",
      "auto": true,
      "query": "silk pla",
      "url": "https://www.amazon.com/dp/B0CRYZGWBB",
      "results": [
       {
        "title": "3DHoJor Silk PLA Filament 1.75mm Blue Green Dual Color PLA 3D Printer Filament 2 in 1 Coextrusion 1KG Spool(2.2lbs) 3D Printing Filament Dimensional Accuracy +/- 0.03mm Fits for Most FDM 3D Printers",
-       "price": 12.97,
+       "price": 11.69,
        "url": "https://www.amazon.com/dp/B0CRYZGWBB"
       },
       {
@@ -1741,8 +1829,8 @@
        "url": "https://www.amazon.com/dp/B0HNJXL22R"
       }
      ],
-     "current": 12.97,
-     "low": 12.97
+     "current": 11.69,
+     "low": 11.69
     }
    }
   },
@@ -1753,7 +1841,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:20:58+00:00",
+     "checked": "2026-12-17T00:11:33+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": null
@@ -1779,14 +1867,23 @@
       [
        "2026-12-16",
        45.99
+      ],
+      [
+       "2026-12-17",
+       23.39
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:21:02+00:00",
+     "checked": "2026-12-17T00:11:37+00:00",
      "auto": true,
      "query": "bambu ams",
-     "url": "https://www.amazon.com/dp/B0H8S442QG",
+     "url": "https://www.amazon.com/dp/B0F74DBT93",
      "results": [
+      {
+       "title": "Bambu Lab 3D Printer Filament TPU for AMS-Black with Spool",
+       "price": 23.39,
+       "url": "https://www.amazon.com/dp/B0F74DBT93"
+      },
       {
        "title": "YOOPAI Dual AMS Rack for Bambu AMS/AMS 2 Pro & Anycubic ACE Pro/ACE 2 Pro",
        "price": 45.99,
@@ -1796,15 +1893,10 @@
        "title": "for Bamboo Lab AMS Hub Connection for Bambu P1/X1 Series Printers AMS Unit Multi-AMS 16 Channels PTFE Feed Buffer Replacement Parts for Bambus X1C/P1S 3D Printer Accessories",
        "price": 55.99,
        "url": "https://www.amazon.com/dp/B0GGRCS15D"
-      },
-      {
-       "title": "Bambu Lab AMS Lite Enclosure, Sealed Filament Storage, 4 Hygrometers",
-       "price": 69.99,
-       "url": "https://www.amazon.com/dp/B0GVJN3T5Y"
       }
      ],
-     "current": 45.99,
-     "low": 45.99
+     "current": 23.39,
+     "low": 23.39
     }
    }
   },
@@ -1815,7 +1907,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:21:09+00:00",
+     "checked": "2026-12-17T00:11:44+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": null
@@ -1849,10 +1941,14 @@
       [
        "2026-12-16",
        12.89
+      ],
+      [
+       "2026-12-17",
+       12.89
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:21:13+00:00",
+     "checked": "2026-12-17T00:11:48+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": "https://www.amazon.com/dp/B0DHBQKLV8",
@@ -1885,7 +1981,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:21:21+00:00",
+     "checked": "2026-12-17T00:11:56+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": null
@@ -1919,31 +2015,35 @@
       [
        "2026-12-16",
        14.79
+      ],
+      [
+       "2026-12-17",
+       12.23
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:21:25+00:00",
+     "checked": "2026-12-17T00:12:00+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
-     "url": "https://www.amazon.com/dp/B0D7L2R73Y",
+     "url": "https://www.amazon.com/dp/B0DG4VQ9CF",
      "results": [
+      {
+       "title": "Upgraded Thicker 0.77mm PEI Build Plate with QR Code, 257x257mm Double-Sided Textured Spring Steel Print Bed for Bambu Lab X2D/P2S/X1/X1C/X1E/P1P/P1S/A1",
+       "price": 12.23,
+       "url": "https://www.amazon.com/dp/B0DG4VQ9CF"
+      },
       {
        "title": "Upgraded Thicker Textured PEI Plate 0.77mm with QR Code for Bambu Lab P1S/P2S/P1P/P3C/X1/X1C/A1/X2D 3D Printer, 257x257mm Dual-Textured Plate, Heated Bed Magnetic Flexible Spring Steel PEI Sheet Plate",
        "price": 14.79,
        "url": "https://www.amazon.com/dp/B0D7L2R73Y"
       },
       {
-       "title": "for Bambu Lab Textured PEI Plate with QR Code 256x256mm \u2013 Double-Sided Spring Steel Build Plate for P3C/X2D/P2S/X1/X1C/P1P/P1S/A1 \u2013 Excellent First-Layer Adhesion for PLA, PETG, ABS, TPU & Nylon",
-       "price": 14.99,
-       "url": "https://www.amazon.com/dp/B0HC59G5YH"
-      },
-      {
-       "title": "1 PCS Bamboo Textured PEI Plate with QR Code for P3C/X2D/P2S X1/X1C/P1P/A1/P1S Build Plate 256x256MM Excellent First-Layer Adhesion&Improved Durability for PLA, TPU, PETG,ABS,ect, for Bambu lab Plate",
-       "price": 15.49,
-       "url": "https://www.amazon.com/dp/B0HGNNTDZN"
+       "title": "P1S Textured PEI Print Plate for Bambu Lab 256x256mm, A1 X1C PEI Build Plate PLA 3D Printer Plate with Identification Code for Bambu Lab P1S A1 X1C P1P Platform",
+       "price": 15.89,
+       "url": "https://www.amazon.com/dp/B0FX1Z65VY"
       }
      ],
-     "current": 14.79,
+     "current": 12.23,
      "low": 12.23
     }
    }
@@ -1955,7 +2055,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:21:33+00:00",
+     "checked": "2026-12-17T00:12:07+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": null
@@ -1989,10 +2089,14 @@
       [
        "2026-12-16",
        32.29
+      ],
+      [
+       "2026-12-17",
+       32.29
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:21:37+00:00",
+     "checked": "2026-12-17T00:12:11+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": "https://www.amazon.com/dp/B08C9RZPMN",
@@ -2008,9 +2112,9 @@
        "url": "https://www.amazon.com/dp/B09HJL95RH"
       },
       {
-       "title": "SUNLU Official Filament Dryer S2, For PLA PETG ABS Filament, Black",
-       "price": 38.24,
-       "url": "https://www.amazon.com/dp/B0G4T7N4VQ"
+       "title": "Creality 2026 New Upgrade Filament Dryer Box Pro, Space Pi SE with High PTC Efficiency & Precision Sensor for 1KG Spools 45~65\u2103, 3D Printer Filament Dehydrator for PLA PETG ABS ASA TPU",
+       "price": 39.99,
+       "url": "https://www.amazon.com/dp/B0CJ2YVVFM"
       }
      ],
      "current": 32.29,
@@ -2025,7 +2129,7 @@
     "Walmart": {
      "history": [],
      "status": "blocked",
-     "checked": "2026-12-16T17:21:44+00:00",
+     "checked": "2026-12-17T00:12:18+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": null
@@ -2063,10 +2167,14 @@
       [
        "2026-12-16",
        10.99
+      ],
+      [
+       "2026-12-17",
+       10.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-16T17:21:49+00:00",
+     "checked": "2026-12-17T00:12:22+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": "https://www.amazon.com/dp/B0HHX5TT4Q",
@@ -2077,14 +2185,14 @@
        "url": "https://www.amazon.com/dp/B0HHX5TT4Q"
       },
       {
-       "title": "6PCS X2D P2S Nozzle Silicone Brushes for Bambu Lab X2D P2S Hotend 3D Printer Accessories, Quick-Release 3-Second Installation Cleaning Wipes for Bambus P2S X2D Nozzle Cleaning Tool",
-       "price": 14.99,
-       "url": "https://www.amazon.com/dp/B0GJ512GBR"
+       "title": "P2S Air Filters(HEPA 13 + Activated Carbon) for Bambu Lab P2S 3D Printer,Dual-Layer Upgrade Replacement Filter for VOCs,Odors,PM2.5 & Ultrafine Particles,Enhanced Filtration for 3D Printing",
+       "price": 16.99,
+       "url": "https://www.amazon.com/dp/B0GVDM6RNJ"
       },
       {
-       "title": "4PCS Upgraded Nozzle Wiper for Bambu Lab P2S, 360\u00b0 All-Around Cleaning Nozzle Brush, PETG Housing Hotend Protector, Quick Snap-On Replacement for Bambu Lab, with Spare Silicone Brushes",
-       "price": 15.99,
-       "url": "https://www.amazon.com/dp/B0GY8X8FZK"
+       "title": "2-Pack Replacement Air Filter for Bambu Lab X2D / P2S, Dual-Layer HEPA + Activated Carbon Combo Filter Cartridge for 3D Printer, Quick Snap-in Install, No Tools Required",
+       "price": 16.99,
+       "url": "https://www.amazon.com/dp/B0H2DVZJPX"
       }
      ],
      "current": 10.99,
