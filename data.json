@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:17:01+00:00",
+ "updated": "2026-12-29T17:23:57+00:00",
  "errors": [],
  "auto_search": {
   "Walmart": {
@@ -37,7 +37,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:10:55+00:00",
+     "checked": "2026-12-29T17:17:31+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": "https://www.walmart.com/ip/Uxcell-2pcs-3mm-Basswood-Plywood-Sheets-4-x-4-x-1-8-Thin-Unfinished-Plywood-Boards-Craft-Wood-Sheet-Laser-CNC-Cutting-Wood-Engraving-Burning-Drawing/19399853254",
@@ -141,7 +141,7 @@
       ]
      ],
      "status": "no results",
-     "checked": "2026-12-29T07:10:58+00:00",
+     "checked": "2026-12-29T17:17:34+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": "https://www.amazon.com/dp/B0DN1KTC4Y",
@@ -187,32 +187,32 @@
       ],
       [
        "2026-12-29",
-       13.15
+       13.63
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:11:07+00:00",
+     "checked": "2026-12-29T17:17:43+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
-     "url": "https://www.walmart.com/ip/SASABAXI-10Pcs-Walnut-Craft-Plywood-Sheets-for-Engraving-and-Wood-Burning-DIY-Home-Craft-Supplies/21355322018",
+     "url": "https://www.walmart.com/ip/IFANLANDOR-10Pcs-Walnut-Craft-Boards-for-Home-DIY-Light-Brown-Unfinished-Wood-Sheets-for-Burning-and-Painting/21215754744",
      "results": [
-      {
-       "title": "SASABAXI 10 Pieces Walnut Wood Craft Plywood Sheets for Engraving and Wood Burning, 22x13 cm",
-       "price": 13.15,
-       "url": "https://www.walmart.com/ip/SASABAXI-10Pcs-Walnut-Craft-Plywood-Sheets-for-Engraving-and-Wood-Burning-DIY-Home-Craft-Supplies/21355322018"
-      },
-      {
-       "title": "FONDOTIN 10-Piece Walnut Plywood Sheets Smooth Wood Panels for Carving and Craft Projects",
-       "price": 13.22,
-       "url": "https://www.walmart.com/ip/FONDOTIN-10Pcs-Walnut-Plywood-Sheets-Smooth-Surface-Wood-Panels-for-Home-Carving-Projects/21367012844"
-      },
       {
        "title": "IFANLANDOR Walnut Wood Sheets, Light Brown Unfinished Plywood for Carving and Burning, 10Pcs",
        "price": 13.63,
        "url": "https://www.walmart.com/ip/IFANLANDOR-10Pcs-Walnut-Craft-Boards-for-Home-DIY-Light-Brown-Unfinished-Wood-Sheets-for-Burning-and-Painting/21215754744"
+      },
+      {
+       "title": "YUYUETIME Walnut Plywood Sheets DIY Craft Wood for Home Projects 10Pcs",
+       "price": 15.62,
+       "url": "https://www.walmart.com/ip/YUYUETIME-10Pcs-Thin-Walnut-Boards-Crafted-from-Wood-with-Even-Thickness-for-Small-Wood-Projects/21117513250"
+      },
+      {
+       "title": "SOPOTUTU Coffee Walnut Craft Plywood Sheets for Engraving and Wood Burning",
+       "price": 17.65,
+       "url": "https://www.walmart.com/ip/SOPOTUTU-Walnut-Craft-Boards-Coffee-Solid-Wood-Sheets-for-DIY-Projects-Engraving-Burning-Cutting/21248968738"
       }
      ],
-     "current": 13.15,
+     "current": 13.63,
      "low": 13.15
     },
     "Amazon": {
@@ -286,8 +286,8 @@
        9.99
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-29T07:11:11+00:00",
+     "status": "no results",
+     "checked": "2026-12-29T17:17:47+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": "https://www.amazon.com/dp/B0GZVVT3KC",
@@ -337,20 +337,20 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:11:20+00:00",
+     "checked": "2026-12-29T17:17:56+00:00",
      "auto": true,
      "query": "slate coasters",
-     "url": "https://www.walmart.com/ip/Pavilion-Gift-Company-Golf-4-x-4-Slate-Engraved-Drink-Cup-Coaster-Encouragement-Man-Cave-Golfing-Golfer-Groom-Groomsman-Best-Man-Bar-Accessory/13187957675",
+     "url": "https://www.walmart.com/ip/Pavilion-Gift-Company-Special-4-Slate-Coaster/13188370968",
      "results": [
-      {
-       "title": "Pavilion Gift Company - Golf - 4\" x 4\" Slate Engraved Drink Cup Coaster Encouragement Man Cave Golfing Golfer Groom Groomsman Best Man Bar Accessory",
-       "price": 9.0,
-       "url": "https://www.walmart.com/ip/Pavilion-Gift-Company-Golf-4-x-4-Slate-Engraved-Drink-Cup-Coaster-Encouragement-Man-Cave-Golfing-Golfer-Groom-Groomsman-Best-Man-Bar-Accessory/13187957675"
-      },
       {
        "title": "Pavilion Gift Company - Special - 4\" Slate Coaster",
        "price": 9.0,
        "url": "https://www.walmart.com/ip/Pavilion-Gift-Company-Special-4-Slate-Coaster/13188370968"
+      },
+      {
+       "title": "Pavilion Gift Company - Golf - 4\" x 4\" Slate Engraved Drink Cup Coaster Encouragement Man Cave Golfing Golfer Groom Groomsman Best Man Bar Accessory",
+       "price": 9.0,
+       "url": "https://www.walmart.com/ip/Pavilion-Gift-Company-Golf-4-x-4-Slate-Engraved-Drink-Cup-Coaster-Encouragement-Man-Cave-Golfing-Golfer-Groom-Groomsman-Best-Man-Bar-Accessory/13187957675"
       },
       {
        "title": "Pavilion Gift Company - Drinker - 4\" Slate Coaster",
@@ -445,7 +445,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:11:24+00:00",
+     "checked": "2026-12-29T17:18:00+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": "https://www.amazon.com/dp/B0D3Q1DNVS",
@@ -456,14 +456,14 @@
        "url": "https://www.amazon.com/dp/B0D3Q1DNVS"
       },
       {
+       "title": "Slate Stone Drink Coasters - Set of 5 Square Black Natural Edge Stone Drink Coasters for Bar and Home- 4\" x 4\"",
+       "price": 8.99,
+       "url": "https://www.amazon.com/dp/B07Y2X16SD"
+      },
+      {
        "title": "8PCS Natural Slate Coaster 4 Inch Set with Stand,Slate Coasters for Laser Engraving,Cold and hot Drinks, DIY Hand Painted Crafts, Suitable for Coffee Tables, Bars, Kitchens and Home Decor",
        "price": 9.98,
        "url": "https://www.amazon.com/dp/B0GJF1VW7W"
-      },
-      {
-       "title": "4 PCS Round Slate Drink Coasters Set, SIJDIEE 4 Inch Laser Engraving Black Slate Stone Coasters with Anti-Scratch Bottom and Coaster Holder for Office Bar Kitchen Home Dinner Table Decor Supplies",
-       "price": 9.99,
-       "url": "https://www.amazon.com/dp/B0B81J6NWY"
       }
      ],
      "current": 7.99,
@@ -495,7 +495,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:11:33+00:00",
+     "checked": "2026-12-29T17:18:10+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": "https://www.walmart.com/ip/Cork-Coasters-for-Drinks-12-Pack-Absorbent-Heat-Resistant-Coasters-for-Coffee-Table-Eco-Friendly-Blank-Bulk-Coasters-for-Crafts-Housewarming-Gift/20293610360",
@@ -511,9 +511,9 @@
        "url": "https://www.walmart.com/ip/Cork-Coasters-for-Drinks-12-Pack-Absorbent-Heat-Resistant-Coasters-for-Coffee-Table-Eco-Friendly-Blank-Bulk-Coasters-for-Crafts-Housewarming-Gift/20293610360"
       },
       {
-       "title": "CIMAXIC 10Pcs Blank Cork Coasters Mat Brown for Home Decor and Craft Projects",
-       "price": 9.18,
-       "url": "https://www.walmart.com/ip/CIMAXIC-10Pcs-Table-Mat-Cork-Coasters-Square-Brown-Non-Toxic-Water-Absorbent-for-Coffee-Time/21195502165"
+       "title": "8pcs Cork Coaster for Drink Round Absorbent Tea or Coffee Coaster Cork Bulk Blank DIY Craft Gifts Coasters Warm Gifts Relatives and Friends in Office, Home, or Cottage (8pcs)",
+       "price": 10.58,
+       "url": "https://www.walmart.com/ip/8pcs-Cork-Coaster-Drink-Round-Absorbent-Tea-Coffee-Coaster-Cork-Bulk-Blank-DIY-Craft-Gifts-Coasters-Warm-Gifts-Relatives-Friends-Office-Home-Cottage/20337806857"
       }
      ],
      "current": 8.99,
@@ -603,7 +603,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:11:37+00:00",
+     "checked": "2026-12-29T17:18:14+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": "https://www.amazon.com/dp/B08PZ15J2N",
@@ -619,9 +619,9 @@
        "url": "https://www.amazon.com/dp/B09TWJYB9H"
       },
       {
-       "title": "50 pcs Cork Coasters for Drinks, Bulk Blank Coasters DIY Crafts, Non-Slip, Heat-Resistant, Absorbent and Reusable Coffee Coaster for Home Tabletop Decoration",
-       "price": 15.98,
-       "url": "https://www.amazon.com/dp/B0CLV1222Z"
+       "title": "18pcs Sublimation Square Coaster Blanks Bulk with Cork Back MDF Heat Transfer Wood Cork Coasters Product Blank Iteam 3.86x3.86 Inch",
+       "price": 14.99,
+       "url": "https://www.amazon.com/dp/B0H7X33BK5"
       }
      ],
      "current": 6.99,
@@ -653,7 +653,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:11:46+00:00",
+     "checked": "2026-12-29T17:18:22+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": "https://www.walmart.com/ip/Duco-USA-Made-Clear-Cast-Acrylic-Sheet-1-8-Inch-Thick-12-x-12-1-Pack-Transparent-Plexiglass-Sheet-Lightweight-Acrylic-Board-Window-Replacements-Displ/18783566560",
@@ -769,7 +769,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:11:49+00:00",
+     "checked": "2026-12-29T17:18:26+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": "https://www.amazon.com/dp/B0BYSCZKPP",
@@ -819,7 +819,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:11:59+00:00",
+     "checked": "2026-12-29T17:18:37+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": "https://www.walmart.com/ip/GAXIRE-Aluminum-Blank-Stamping-and-Business-for-20pcs-Cards-Engraving-Black/21265658264",
@@ -919,7 +919,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:12:03+00:00",
+     "checked": "2026-12-29T17:18:41+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": "https://www.amazon.com/dp/B07D4989XR",
@@ -969,7 +969,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:12:12+00:00",
+     "checked": "2026-12-29T17:18:50+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": "https://www.walmart.com/ip/HTVRONT-12-x-12-Feet-Transfer-Tape-Vinyl-Blue-Alignment-Grid-Transfer-paper-Perfect-Self-Adhesive-Vinyl-Signs-Stickers-Decals-Walls-Doors-Windows/416037684",
@@ -1062,14 +1062,23 @@
       [
        "2026-12-27",
        6.99
+      ],
+      [
+       "2026-12-29",
+       5.99
       ]
      ],
-     "status": "no results",
-     "checked": "2026-12-29T07:12:15+00:00",
+     "status": "ok",
+     "checked": "2026-12-29T17:18:54+00:00",
      "auto": true,
      "query": "transfer tape paper",
-     "url": "https://www.amazon.com/dp/B0DJ9245TW",
+     "url": "https://www.amazon.com/dp/B0CWJXVL9G",
      "results": [
+      {
+       "title": "Frisco Craft Roll of Paper Transfer Tape for Vinyl (4\u201d x 50ft)",
+       "price": 5.99,
+       "url": "https://www.amazon.com/dp/B0CWJXVL9G"
+      },
       {
        "title": "MAQIHAN Transfer Tape for Vinyl - 12 in x 16.4 Ft Vinyl Transfer Paper",
        "price": 6.99,
@@ -1079,14 +1088,9 @@
        "title": "Frisco Craft Roll of Paper Transfer Tape for Vinyl (6\u201d x 50ft)",
        "price": 7.99,
        "url": "https://www.amazon.com/dp/B0CWJCVZRL"
-      },
-      {
-       "title": "selizo Transfer Tape, 20 Pack Transfer Tape Clear Contact Paper for Craft",
-       "price": 7.99,
-       "url": "https://www.amazon.com/dp/B08927SC58"
       }
      ],
-     "current": 6.99,
+     "current": 5.99,
      "low": 5.99
     }
    }
@@ -1098,7 +1102,7 @@
     "Walmart": {
      "history": [],
      "status": "no matching results",
-     "checked": "2026-12-29T07:12:27+00:00",
+     "checked": "2026-12-29T17:19:07+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": null
@@ -1175,7 +1179,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:12:31+00:00",
+     "checked": "2026-12-29T17:19:12+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": "https://www.amazon.com/dp/B0HMH3KPKZ",
@@ -1208,7 +1212,7 @@
     "Walmart": {
      "history": [],
      "status": "no matching results",
-     "checked": "2026-12-29T07:12:39+00:00",
+     "checked": "2026-12-29T17:19:21+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": null
@@ -1288,8 +1292,8 @@
        66.99
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-29T07:12:44+00:00",
+     "status": "no results",
+     "checked": "2026-12-29T17:19:24+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": "https://www.amazon.com/dp/B0G4GQBP44",
@@ -1335,15 +1339,20 @@
       ],
       [
        "2026-12-29",
-       15.98
+       14.49
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:12:54+00:00",
+     "checked": "2026-12-29T17:19:35+00:00",
      "auto": true,
      "query": "walnut lumber",
-     "url": "https://www.walmart.com/ip/SOPOTUTU-4Pcs-Walnut-Wood-Boards-for-DIY-Crafts-Solid-Hardwood-with-Natural-Grain-Pattern/20968668961",
+     "url": "https://www.walmart.com/ip/OFFIGAM-4Pcs-Walnut-Wood-Rectangle-Lumber-Boards-for-Woodworking-and-Crafting-Use/20962464345",
      "results": [
+      {
+       "title": "OFFIGAM 4Pcs Walnut Wood Rectangle Lumber Boards for Woodworking and Crafting Use",
+       "price": 14.49,
+       "url": "https://www.walmart.com/ip/OFFIGAM-4Pcs-Walnut-Wood-Rectangle-Lumber-Boards-for-Woodworking-and-Crafting-Use/20962464345"
+      },
       {
        "title": "SOPOTUTU 4-Piece Walnut Wood Planks for Crafts, Hardwood Board Blanks, Brown Lumber, Grain Texture",
        "price": 15.98,
@@ -1353,14 +1362,9 @@
        "title": "ELAYARD 4 Pcs Walnut Wood Boards, Natural Grain Hardwood Lumber for Crafts, Woodworking, Model Making, Hobby Projects",
        "price": 16.0,
        "url": "https://www.walmart.com/ip/ELAYARD-4Pcs-Walnut-Wood-Boards-for-DIY-Crafts-Natural-Grain-Woodworking-Lumber/21006664731"
-      },
-      {
-       "title": "COSMOBETTY 4-Piece Walnut Wood Lumber Boards, Light Brown Woodcraft Planks with Natural Grain for Projects",
-       "price": 17.65,
-       "url": "https://www.walmart.com/ip/COSMOBETTY-4Pcs-Walnut-Wood-Lumber-Boards-Light-Brown-Woodcraft-Boards-for-DIY-Projects-with-Natural-Grain/21449570303"
       }
      ],
-     "current": 15.98,
+     "current": 14.49,
      "low": 14.49
     },
     "Amazon": {
@@ -1439,24 +1443,24 @@
       ],
       [
        "2026-12-29",
-       14.88
+       9.9
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:12:58+00:00",
+     "checked": "2026-12-29T17:19:39+00:00",
      "auto": true,
      "query": "walnut lumber",
-     "url": "https://www.amazon.com/dp/B08SVQBVJN",
+     "url": "https://www.amazon.com/dp/B0DSVRHVW3",
      "results": [
+      {
+       "title": "2 Pcs Walnut Wooden Log Lumber Board Knife Handle Material - 5.1\"x2.3\"x0.5\"",
+       "price": 9.9,
+       "url": "https://www.amazon.com/dp/B0DSVRHVW3"
+      },
       {
        "title": "Walnut Wood Sheets Thin Lumber, Black Dark Unfinished Board for Crafts - Pack of 5 by Craftiff",
        "price": 14.88,
        "url": "https://www.amazon.com/dp/B08SVQBVJN"
-      },
-      {
-       "title": "Black Walnut Lumber Turning Squares - 2\" x 2\" (4 Pieces) (2\" x 2\" x 6\")",
-       "price": 16.9,
-       "url": "https://www.amazon.com/dp/B07DY56L1J"
       },
       {
        "title": "Walnut Lumber Sheets Unfinished Walnut Wood Sheets Thick Board for Crafts, Woodworking, Building Models and DIY Projects, Laser Cutting and Engraving CNC Cutting (17 x 4 x 7/8 Inch - 1PCS)",
@@ -1464,7 +1468,7 @@
        "url": "https://www.amazon.com/dp/B0G3PBYB78"
       }
      ],
-     "current": 14.88,
+     "current": 9.9,
      "low": 9.9
     }
    }
@@ -1489,32 +1493,32 @@
       ],
       [
        "2026-12-29",
-       7.49
+       6.09
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:13:08+00:00",
+     "checked": "2026-12-29T17:19:49+00:00",
      "auto": true,
      "query": "food grade mineral oil",
-     "url": "https://www.walmart.com/ip/Viva-Doria-Food-Grade-Mineral-Oil-Conditioner-for-Wood-Cutting-Board-Countertop-Butcher-Block-Lubricant-for-Knife-and-Stainless-Steel-8-fl-oz/18060915711",
+     "url": "https://www.walmart.com/ip/Camnix-Cutting-Board-Oil-Food-Grade-Mineral-Oil-Cutting-Board-Enriched-Lemon-Orange-Oils-Butcher-Block-Oil-Conditioner-Mineral-Oil-Restores-Protects/19408109648",
      "results": [
       {
-       "title": "Viva Doria Food Grade Mineral Oil, Conditioner for Wood Cutting Board, Countertop, Butcher Block, Lubricant for Knife and Stainless Steel (8 fl oz)",
-       "price": 7.49,
-       "url": "https://www.walmart.com/ip/Viva-Doria-Food-Grade-Mineral-Oil-Conditioner-for-Wood-Cutting-Board-Countertop-Butcher-Block-Lubricant-for-Knife-and-Stainless-Steel-8-fl-oz/18060915711"
-      },
-      {
-       "title": "Viva Doria Food Grade Mineral Oil, Conditioner for Wood Cutting Board, Countertop, Butcher Block, Lubricant for Knife and Stainless Steel (8 fl oz)",
-       "price": 7.49,
-       "url": "https://www.walmart.com/ip/Viva-Doria-Food-Grade-Mineral-Oil-Conditioner-for-Wood-Cutting-Board-Countertop-Butcher-Block-Lubricant-for-Knife-and-Stainless-Steel-8-fl-oz/18060915711"
-      },
-      {
        "title": "Camnix Cutting Board Oil - Food Grade Mineral Oil for Cutting Board - Enriched with Lemon and Orange Oils - Butcher Block Oil and Conditioner - Mineral Oil - Restores and Protects All Wood",
-       "price": 7.98,
+       "price": 6.09,
        "url": "https://www.walmart.com/ip/Camnix-Cutting-Board-Oil-Food-Grade-Mineral-Oil-Cutting-Board-Enriched-Lemon-Orange-Oils-Butcher-Block-Oil-Conditioner-Mineral-Oil-Restores-Protects/19408109648"
+      },
+      {
+       "title": "Food Grade Cutting Board Conditioner & Beeswax, Wood Butcher Block Conditioner Oil, Mineral Oil Based Care Treatment for Wooden Cutting Boards, Bowls & Utensils",
+       "price": 7.16,
+       "url": "https://www.walmart.com/ip/Food-Grade-Cutting-Board-Conditioner-Beeswax-Wood-Butcher-Block-Conditioner-Oil-Mineral-Oil-Based-Care-Treatment-Wooden-Cutting-Boards-Bowls-Utensils/20398619985"
+      },
+      {
+       "title": "Viva Doria Food Grade Mineral Oil, Conditioner for Wood Cutting Board, Countertop, Butcher Block, Lubricant for Knife and Stainless Steel (8 fl oz)",
+       "price": 7.49,
+       "url": "https://www.walmart.com/ip/Viva-Doria-Food-Grade-Mineral-Oil-Conditioner-for-Wood-Cutting-Board-Countertop-Butcher-Block-Lubricant-for-Knife-and-Stainless-Steel-8-fl-oz/18060915711"
       }
      ],
-     "current": 7.49,
+     "current": 6.09,
      "low": 6.09
     },
     "Amazon": {
@@ -1593,7 +1597,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:13:12+00:00",
+     "checked": "2026-12-29T17:19:53+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": "https://www.amazon.com/dp/B08SHHYV4W",
@@ -1647,7 +1651,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:13:24+00:00",
+     "checked": "2026-12-29T17:20:05+00:00",
      "auto": true,
      "query": "board butter",
      "url": "https://www.walmart.com/ip/Cutting-Board-Wax-and-Conditioner-Butter-for-Boards-Butcher-Block-Utensils-and-Kitchen-Counter-Food-Safe-Care/21153657582",
@@ -1658,14 +1662,14 @@
        "url": "https://www.walmart.com/ip/Cutting-Board-Wax-and-Conditioner-Butter-for-Boards-Butcher-Block-Utensils-and-Kitchen-Counter-Food-Safe-Care/21153657582"
       },
       {
+       "title": "RAGUPEL Premium Beeswax for Cutting Boards,100G,Wood Butter Cutting Board Wax - Natural Wood Conditioner,Food Grade Wood Wax for Butcher Blocks and Wooden Utensils,No Mineral Oil",
+       "price": 10.05,
+       "url": "https://www.walmart.com/ip/RAGUPEL-Premium-Beeswax-Cutting-Boards-100G-Wood-Butter-Cutting-Board-Wax-Natural-Wood-Conditioner-Food-Grade-Wood-Wax-Butcher-Blocks-Wooden-Utensils/19848422171"
+      },
+      {
        "title": "Cutting Board Conditioner, Mineral Oil and Beeswax | 120ml Butcher Block Oil and Wax, Wood Butter Cream, Carnauba, Safe for Bamboo, Utensils, Bowls, Knife Care",
        "price": 10.15,
        "url": "https://www.walmart.com/ip/Cutting-Board-Conditioner-Mineral-Oil-Beeswax-120ml-Butcher-Block-Oil-Wax-Wood-Butter-Cream-Carnauba-Safe-Bamboo-Utensils-Bowls-Knife-Care/20795724055"
-      },
-      {
-       "title": "Cutting Board Beeswax 50 ml, Wood Conditioner Butter for Wooden Cutting Boards, Bowls, and Utensils",
-       "price": 10.24,
-       "url": "https://www.walmart.com/ip/Cutting-Board-Beeswax-50-ml-Wood-Conditioner-Butter-for-Wooden-Cutting-Boards-Bowls-and-Utensils/21792109653"
       }
      ],
      "current": 6.78,
@@ -1747,7 +1751,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:13:28+00:00",
+     "checked": "2026-12-29T17:20:09+00:00",
      "auto": true,
      "query": "board butter",
      "url": "https://www.amazon.com/dp/B0D123JLG1",
@@ -1758,14 +1762,14 @@
        "url": "https://www.amazon.com/dp/B0D123JLG1"
       },
       {
-       "title": "Natural Wood Wax (4 oz) for Cutting Boards, Wooden Utensils, Butcher Blocks, Wooden Surfaces - Made with Natural Beeswax and Mineral Oil, Handcrafted in USA, Food Safe, Conditioner, Wood Butter",
-       "price": 8.95,
-       "url": "https://www.amazon.com/dp/B0D4LLNZ7V"
-      },
-      {
        "title": "Wood Butter 4 fl oz Cutting Board Wax Conditioner for Butcher Block and Wooden Kitchen Tools. Macy;s Place Food Grade Protective Mineral Oil and Beeswax for Wooden Cutting Boards, Surfaces, and Tools.",
        "price": 9.99,
        "url": "https://www.amazon.com/dp/B09MMMKLZF"
+      },
+      {
+       "title": "Wood Butter Cutting Board Wax, Food Grade Mineral Oil and Beeswax Conditioner for Butcher Blocks, Wooden Utensils and Serving Boards, Handmade in USA (4 FL OZ)",
+       "price": 9.99,
+       "url": "https://www.amazon.com/dp/B0H2N24N29"
       }
      ],
      "current": 7.95,
@@ -1797,7 +1801,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:13:36+00:00",
+     "checked": "2026-12-29T17:20:23+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": "https://www.walmart.com/ip/Titebond-III-Ultimate-Tan-Wood-Glue-8-oz/20371066",
@@ -1889,7 +1893,7 @@
       ]
      ],
      "status": "no matching results",
-     "checked": "2026-12-29T07:13:40+00:00",
+     "checked": "2026-12-29T17:20:27+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": "https://www.amazon.com/dp/B07587361G",
@@ -1943,7 +1947,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:13:52+00:00",
+     "checked": "2026-12-29T17:20:39+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": "https://www.walmart.com/ip/HYCHIKA-5-Inch-Random-Orbital-Sander-13000RPM-Electric-Palm-Sander-6-Variable-Speeds-Includes-12-Sandpapers-Dust-Collection-Bag-Woodworking-Finishing/20025406321",
@@ -2038,8 +2042,8 @@
        19.99
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-29T07:13:56+00:00",
+     "status": "no results",
+     "checked": "2026-12-29T17:20:43+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": "https://www.amazon.com/dp/B0CYPXWNR9",
@@ -2089,7 +2093,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:14:06+00:00",
+     "checked": "2026-12-29T17:20:53+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": "https://www.walmart.com/ip/Gator-403655-5-in-Very-Fine-320-Grit-Hook-Loop-Sanding-Discs-5-Pieces/19311554683",
@@ -2185,7 +2189,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:14:10+00:00",
+     "checked": "2026-12-29T17:20:57+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": "https://www.amazon.com/dp/B0HK3KRJ2T",
@@ -2263,23 +2267,23 @@
       ],
       [
        "2026-12-29",
-       3.49
+       3.48
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:14:22+00:00",
+     "checked": "2026-12-29T17:21:11+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": "https://www.walmart.com/ip/Hyper-Tough-6-inch-F-style-Bar-Clamp-with-Comfort-Grip-Handle/18751502981",
      "results": [
       {
        "title": "Hyper Tough 6-inch F-style Bar Clamp with Comfort Grip Handle",
-       "price": 3.49,
+       "price": 3.48,
        "url": "https://www.walmart.com/ip/Hyper-Tough-6-inch-F-style-Bar-Clamp-with-Comfort-Grip-Handle/18751502981"
       },
       {
        "title": "Hyper Tough 6-inch F-style Bar Clamp with Comfort Grip Handle",
-       "price": 3.49,
+       "price": 3.48,
        "url": "https://www.walmart.com/ip/Hyper-Tough-6-inch-F-style-Bar-Clamp-with-Comfort-Grip-Handle/18751502981"
       },
       {
@@ -2288,7 +2292,7 @@
        "url": "https://www.walmart.com/ip/Hyper-Tough-4-in-Trigger-Ratcheting-Mini-Bar-Clamp-and-Spreader-Model-6504/16303771265"
       }
      ],
-     "current": 3.49,
+     "current": 3.48,
      "low": 3.48
     },
     "Amazon": {
@@ -2363,7 +2367,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:14:26+00:00",
+     "checked": "2026-12-29T17:21:15+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": "https://www.amazon.com/dp/B0DZ1SC9J9",
@@ -2423,7 +2427,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:14:38+00:00",
+     "checked": "2026-12-29T17:21:30+00:00",
      "auto": true,
      "query": "trim router",
      "url": "https://www.walmart.com/ip/Upgraded-Compact-Trim-Router-for-Woodworking/21474619534",
@@ -2439,9 +2443,9 @@
        "url": "https://www.walmart.com/ip/Handheld-Wood-Edge-Trimmer-Compact-Trim-Router-for-Woodworking/21346566614"
       },
       {
-       "title": "Upgraded Compact Trim Router for Woodworking",
-       "price": 29.3,
-       "url": "https://www.walmart.com/ip/Upgraded-Compact-Trim-Router-for-Woodworking/21337851113"
+       "title": "4 Pieces Flush Trim Router Bit Set 1/4 Inch Shank, Top Bearing Flush Trim Router Bits, Cutting Diameters: 3/4\", 1-1/64\", 1-3/16\", 1-3/16\"",
+       "price": 27.47,
+       "url": "https://www.walmart.com/ip/4-Pieces-Flush-Trim-Router-Bit-Set-1-4-Inch-Shank-Top-Bearing-Flush-Trim-Router-Bits-Cutting-Diameters-3-4-1-1-64-1-3-16-1-3-16/21416450445"
       }
      ],
      "current": 23.0,
@@ -2527,7 +2531,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:14:43+00:00",
+     "checked": "2026-12-29T17:21:35+00:00",
      "auto": true,
      "query": "trim router",
      "url": "https://www.amazon.com/dp/B08V4XB5NW",
@@ -2538,14 +2542,14 @@
        "url": "https://www.amazon.com/dp/B08V4XB5NW"
       },
       {
-       "title": "AVID POWER Compact Wood Router Tool for Woodworking 630W 5.3 Amp, Trim Bits",
-       "price": 39.99,
-       "url": "https://www.amazon.com/dp/B0FMRC4SBJ"
+       "title": "Compact Wood Router Tool for Woodworking, 800W Trim Router",
+       "price": 45.97,
+       "url": "https://www.amazon.com/dp/B08QV9TQL2"
       },
       {
-       "title": "AVID POWER Compact Wood Router Tool for Woodworking 630W 5.3 Amp, Trim Bits (Blue)",
-       "price": 39.99,
-       "url": "https://www.amazon.com/dp/B0H1CL4F4W"
+       "title": "SKIL 6.5 Amp Corded Trim Router - RT1324-00",
+       "price": 49.0,
+       "url": "https://www.amazon.com/dp/B0HHMXD98H"
       }
      ],
      "current": 32.99,
@@ -2577,7 +2581,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:14:51+00:00",
+     "checked": "2026-12-29T17:21:44+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": "https://www.walmart.com/ip/Rolio-Deep-Pour-Epoxy-Resin-Epoxy-Resin-Kit-for-Wood-Casting-Coating-River-Table-Jewelry-Clear-Resin-Epoxy-for-Crafts-DIY-Projects-51-oz/19647867558",
@@ -2685,7 +2689,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:14:55+00:00",
+     "checked": "2026-12-29T17:21:48+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": "https://www.amazon.com/dp/B0HCN6PNDB",
@@ -2731,32 +2735,32 @@
       ],
       [
        "2026-12-29",
-       5.69
+       3.89
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:15:05+00:00",
+     "checked": "2026-12-29T17:21:59+00:00",
      "auto": true,
      "query": "cutting board feet",
-     "url": "https://www.walmart.com/ip/Metal-Cutting-Board-Feet-1-18-x-0-39-Inch-Cutting-Board-Feet-Legs-Non-Slip-Silicone-Pads-Screws-Metal-Boards-Legs-Kitchen-Unfinished-Furniture-Leg-Fi/21475514494",
+     "url": "https://www.walmart.com/ip/Cutting-Board-Feet-Fmnung-Non-Slip-Rubber-Feet-Screws-Wood-Cutting-Boards-Aluminum-Shock-Absorbing-Pads-2cm-Diameter-Easy-Install-Protects-Countertop/20778703943",
      "results": [
       {
+       "title": "Cutting Board Feet, Fmnung, Non-Slip Rubber Feet with Screws for Wood Cutting Boards, Aluminum Shock-Absorbing Pads, 2cm Diameter, Easy Install, Protects Countertops from Scratches",
+       "price": 3.89,
+       "url": "https://www.walmart.com/ip/Cutting-Board-Feet-Fmnung-Non-Slip-Rubber-Feet-Screws-Wood-Cutting-Boards-Aluminum-Shock-Absorbing-Pads-2cm-Diameter-Easy-Install-Protects-Countertop/20778703943"
+      },
+      {
        "title": "Metal Cutting Board Feet,1.18 x 0.39 Inch Cutting Board Feet Legs with Non Slip Silicone Pads and Screws,Metal Boards Legs for Kitchen Unfinished,Furniture Leg Fixing Accessories,Gold",
-       "price": 5.69,
+       "price": 5.09,
        "url": "https://www.walmart.com/ip/Metal-Cutting-Board-Feet-1-18-x-0-39-Inch-Cutting-Board-Feet-Legs-Non-Slip-Silicone-Pads-Screws-Metal-Boards-Legs-Kitchen-Unfinished-Furniture-Leg-Fi/21475514494"
       },
       {
        "title": "Mainstays Bamboo Cutting Board, 8.5 in x 11 in, with Juice Groove and Non-Slip Feet",
        "price": 5.97,
        "url": "https://www.walmart.com/ip/Mainstays-Bamboo-Cutting-Board-8-5-in-x-11-in-with-Juice-Groove-and-Non-Slip-Feet/14281311928"
-      },
-      {
-       "title": "NORIZF 8 Pcs Anti Slip Cutting Board Pads,Self-Adhesive Rubber Feet for Cutting Board,Waterproof,Shock-Absorbent,Non-Marking Grips for Kitchen Counter Protection",
-       "price": 6.46,
-       "url": "https://www.walmart.com/ip/NORIZF-8-Pcs-Anti-Slip-Cutting-Board-Pads-Self-Adhesive-Rubber-Feet-Cutting-Board-Waterproof-Shock-Absorbent-Non-Marking-Grips-Kitchen-Counter-Protec/20794917945"
       }
      ],
-     "current": 5.69,
+     "current": 3.89,
      "low": 3.59
     },
     "Amazon": {
@@ -2843,7 +2847,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:15:09+00:00",
+     "checked": "2026-12-29T17:22:03+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": "https://www.amazon.com/dp/B0D97B6VCN",
@@ -2854,14 +2858,14 @@
        "url": "https://www.amazon.com/dp/B0D97B6VCN"
       },
       {
-       "title": "144Pcs Rubber Feet for Cutting Board, Non-Slip Cutting Board Feet with 304 Stainless Steel Screws, 2 Sizes Screw-on Rubber Bumpers Pads for Furniture, Electronics, Cabinets and Tables",
-       "price": 8.98,
-       "url": "https://www.amazon.com/dp/B0FQ48VVQS"
+       "title": "128PCS Cutting Board Rubber Feet Non Slip with 304 Stainless Screws Small and Large Size Rubber Bumpers for Cutting Board, Furniture, Electronics YY009-KIT",
+       "price": 7.99,
+       "url": "https://www.amazon.com/dp/B0F12GKDMZ"
       },
       {
-       "title": "Cutting Board Feet with Stainless Screws, 50 Pack",
-       "price": 8.99,
-       "url": "https://www.amazon.com/dp/B07MBN4WSR"
+       "title": "12Pcs Rubber Feet for Cutting Board, 1.6 Inch Non Slip Cutting Board Feet",
+       "price": 8.49,
+       "url": "https://www.amazon.com/dp/B0HPN5BH64"
       }
      ],
      "current": 4.49,
@@ -2916,15 +2920,6 @@
      "posted": "2026-12-23T13:12:36+00:00",
      "source": "Slickdeals",
      "query": "pla filament"
-    },
-    {
-     "title": "4-Kg Creality PLA 3D Printer Filament (White, Black, Red, Yellow) $30.59 w/ S&S",
-     "url": "https://slickdeals.net/f/20573316-4-kg-creality-pla-3d-printer-filament-white-black-red-yellow-30-59-w-s-s?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 30.59,
-     "posted": "2026-12-22T13:58:02+00:00",
-     "source": "Slickdeals",
-     "query": "pla filament"
     }
    ],
    "prices": {
@@ -2948,7 +2943,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:15:20+00:00",
+     "checked": "2026-12-29T17:22:15+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": "https://www.walmart.com/ip/Bambu-Lab-Filament-Carft-3D-Printer-PLA-Basic-Brown-A00-N0-1-75-1000-SPLFREE/18011713995",
@@ -3040,22 +3035,32 @@
       ],
       [
        "2026-12-29",
-       55.99
+       23.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:15:25+00:00",
+     "checked": "2026-12-29T17:22:19+00:00",
      "auto": true,
      "query": "bambu pla",
-     "url": "https://www.amazon.com/dp/B0H4QZGG1V",
+     "url": "https://www.amazon.com/dp/B0FGT5J76D",
      "results": [
+      {
+       "title": "Bamboo PLA Basic Refill Filament 1.75mm 1 KG (2.2lbs) with RFID for Bambu Lab A1/X1/P1 Series 3D Printers,Easy to Print, 3D Printing Filament,No Spool, +/- 0.03mm (Jade White 10100)",
+       "price": 23.99,
+       "url": "https://www.amazon.com/dp/B0FGT5J76D"
+      },
+      {
+       "title": "Bamboo PLA Matte Refill Filament 1.75mm 1 KG (2.2lbs) with RFID for Bambu Lab A1/X1/P1 Series 3D Printers,Easy to Print, 3D Printing Filament,No Spool, +/- 0.03mm (Charcoal Black 11101)",
+       "price": 23.99,
+       "url": "https://www.amazon.com/dp/B0FGTQCYXW"
+      },
       {
        "title": "Pre-Dried PLA Basic Bundle for Bambu Lab 3D Printers, 8 x 250g",
        "price": 55.99,
        "url": "https://www.amazon.com/dp/B0H4QZGG1V"
       }
      ],
-     "current": 55.99,
+     "current": 23.99,
      "low": 19.99
     }
    }
@@ -3063,6 +3068,15 @@
   {
    "id": "petg-hf",
    "deals": [
+    {
+     "title": "Prime: YOOPAI 1.75mm High-Speed PETG 3D Printer Filament (Yellow) $10.99 + Free Shipping",
+     "url": "https://slickdeals.net/f/20604120-prime-yoopai-1-75mm-high-speed-petg-3d-printer-filament-yellow-10-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+     "store": "Amazon",
+     "price": 10.99,
+     "posted": "2026-12-29T16:10:47+00:00",
+     "source": "Slickdeals",
+     "query": "petg filament"
+    },
     {
      "title": "SUNLU PETG 4pk 1kg filament (mint green/lemon yellow/bone white/coffee brown) $32",
      "url": "https://slickdeals.net/f/20601000-sunlu-petg-4pk-1kg-filament-mint-green-lemon-yellow-bone-white-coffee-brown-32?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -3107,15 +3121,6 @@
      "posted": "2026-12-24T13:32:43+00:00",
      "source": "Slickdeals",
      "query": "petg filament"
-    },
-    {
-     "title": "4 kg SUNLU PETG 3D Printer Filament (White) + 1kg PC Engineering Filament $39.99 w/ Prime s/h",
-     "url": "https://slickdeals.net/f/20579145-4-kg-sunlu-petg-3d-printer-filament-white-1kg-pc-engineering-filament-39-99-w-prime-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 39.99,
-     "posted": "2026-12-23T16:18:48+00:00",
-     "source": "Slickdeals",
-     "query": "petg filament"
     }
    ],
    "prices": {
@@ -3139,7 +3144,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:15:34+00:00",
+     "checked": "2026-12-29T17:22:28+00:00",
      "auto": true,
      "query": "petg hf",
      "url": "https://www.walmart.com/ip/10KG-HF-PETG-Filament-Bundle-Black-Rapid-50-400mm-s-for-Bambu-Lab/21309761389",
@@ -3233,32 +3238,32 @@
       ],
       [
        "2026-12-29",
-       25.77
+       16.99
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:15:38+00:00",
+     "checked": "2026-12-29T17:22:32+00:00",
      "auto": true,
      "query": "petg hf",
-     "url": "https://www.amazon.com/dp/B0DB1T7LFY",
+     "url": "https://www.amazon.com/dp/B0G7G597Q1",
      "results": [
       {
+       "title": "PETG HF Forest Green, 30-600mm/s Rapid Printing | Low Stringing, High Toughness, Odorless, Better Flow, 1KG (2.2lbs) High Speed 3D Printer Filament 1.75mm",
+       "price": 16.99,
+       "url": "https://www.amazon.com/dp/B0G7G597Q1"
+      },
+      {
        "title": "Bambu Lab PETG HF (1.75mm, 1kg)",
-       "price": 25.77,
+       "price": 26.99,
        "url": "https://www.amazon.com/dp/B0DB1T7LFY"
       },
       {
        "title": "Bambu Lab PETG HF (1.75mm, 1kg)",
-       "price": 31.0,
+       "price": 29.95,
        "url": "https://www.amazon.com/dp/B0FPKG85B3"
-      },
-      {
-       "title": "iSANMATE HF PETG Filament Bundle Multicolor Rapid PETG for Bambu Lab,12KG",
-       "price": 89.99,
-       "url": "https://www.amazon.com/dp/B0G23VNPJY"
       }
      ],
-     "current": 25.77,
+     "current": 16.99,
      "low": 10.99
     }
    }
@@ -3306,7 +3311,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:15:48+00:00",
+     "checked": "2026-12-29T17:22:43+00:00",
      "auto": true,
      "query": "silk pla",
      "url": "https://www.walmart.com/ip/Silk-PLA-Printer-Filament-1-75mm-250g/21785214662",
@@ -3322,9 +3327,9 @@
        "url": "https://www.walmart.com/ip/Cailab-PLA-Silk-3D-Printer-Filaments-0-44lb-200G-Spool-for-FDM-3D-Printer-Bluish-Violet-1-Count/16857865348"
       },
       {
-       "title": "Silk Gold PLA Filament 1.75 mm 250g/0.55LBS Spool 3D Printing Filament 3D Printer Material Shine Silky Shiny Metallic Metal Silk PLA Gold Filament",
-       "price": 14.99,
-       "url": "https://www.walmart.com/ip/Silk-Gold-PLA-Filament-1-75-mm-250g-0-55LBS-Spool-3D-Printing-Filament-3D-Printer-Material-Shine-Silky-Shiny-Metallic-Metal-Silk-PLA-Gold-Filament/19155274706"
+       "title": "Filajoy3D Silk PLA 3D Printer Filaments for 1.75mm 3D Printers, Multicolor 250g(0.55lbs)",
+       "price": 12.99,
+       "url": "https://www.walmart.com/ip/Filajoy3D-Silk-PLA-3D-Printer-Filaments-for-1-75mm-3D-Printers-Multicolor-250g-0-55lbs/20769800401"
       }
      ],
      "current": 11.88,
@@ -3403,31 +3408,35 @@
       [
        "2026-12-28",
        7.99
+      ],
+      [
+       "2026-12-29",
+       15.29
       ]
      ],
-     "status": "no results",
-     "checked": "2026-12-29T07:15:51+00:00",
+     "status": "ok",
+     "checked": "2026-12-29T17:22:47+00:00",
      "auto": true,
      "query": "silk pla",
-     "url": "https://www.amazon.com/dp/B0C9DQ6H8Z",
+     "url": "https://www.amazon.com/dp/B07KFX5THQ",
      "results": [
-      {
-       "title": "Silk Triple Color PLA Filament 1.75mm, 3-in-1 Coextruded Shiny Multicolor 3D Printer Filament, 250g(0.55lbs) Spool, Silk Rose Red/Sky Blue/Green, Clog-Free & Bubble-Free for FDM 3D Printers",
-       "price": 7.99,
-       "url": "https://www.amazon.com/dp/B0C9DQ6H8Z"
-      },
-      {
-       "title": "GIANTARM PLA Filament 1.75mm, Silk Metallic Silver, 1KG",
-       "price": 14.99,
-       "url": "https://www.amazon.com/dp/B08VS41SDQ"
-      },
       {
        "title": "ERYONE Silk PLA Filament for 3D Printer 1.75mm +/- 0.03mm, Shiny Filament 1kg (2.1lbs)/Spool, Silk Silver",
        "price": 15.29,
        "url": "https://www.amazon.com/dp/B07KFX5THQ"
+      },
+      {
+       "title": "ERYONE Silk PLA Filament for 3D Printer 1.75mm +/- 0.03mm, Shiny Filament 1kg (2.1lbs)/Spool, Liquid Gold",
+       "price": 15.99,
+       "url": "https://www.amazon.com/dp/B0FJCR7HM1"
+      },
+      {
+       "title": "SUNLU 3D Printer Silk Filament,Shiny Silk PLA Filament 1.75mm, Smooth Silky Surface, Great Easy to Print for 3D Printers, Dimensional Accuracy +/- 0.02mm, Silk Silver 1KG",
+       "price": 16.14,
+       "url": "https://www.amazon.com/dp/B0B5ZLFTRN"
       }
      ],
-     "current": 7.99,
+     "current": 15.29,
      "low": 6.99
     }
    }
@@ -3470,7 +3479,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:16:03+00:00",
+     "checked": "2026-12-29T17:22:59+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": "https://www.walmart.com/ip/Bambu-Lab-Filament-Carft-3D-Printer-Bambu-TPU-for-AMS-Blue-U02-B0-1-75-1000-SPL/18186855065",
@@ -3559,18 +3568,22 @@
       [
        "2026-12-28",
        14.99
+      ],
+      [
+       "2026-12-29",
+       19.99
       ]
      ],
-     "status": "no results",
-     "checked": "2026-12-29T07:16:06+00:00",
+     "status": "ok",
+     "checked": "2026-12-29T17:23:03+00:00",
      "auto": true,
      "query": "bambu ams",
-     "url": "https://www.amazon.com/dp/B0FC6F53ST",
+     "url": "https://www.amazon.com/dp/B0HP8SHFLT",
      "results": [
       {
-       "title": "for Bambu lab A1/A1 Mini AMS Lite Filament Hub,5-Way Filament Hub",
-       "price": 14.99,
-       "url": "https://www.amazon.com/dp/B0FC6F53ST"
+       "title": "AMS Lite Filament Hub for Bambu Lab A1/A1 Mini, 4-in-1 Adapter",
+       "price": 19.99,
+       "url": "https://www.amazon.com/dp/B0HP8SHFLT"
       },
       {
        "title": "12-Pack AMS Silicone Desiccant \u2013 Orange Indicating Silica Gel Desiccant Beads for Bambu Lab AMS/AMS Pro/AMS HT/AMS 3P/AMS 3H and Any 3D Printer Filament Storage, for 3D Printer Desiccant",
@@ -3578,12 +3591,12 @@
        "url": "https://www.amazon.com/dp/B0HKNQP271"
       },
       {
-       "title": "3DTOOLS Bamboo Original A1 AMS Hub A1 Series for Bambu A1,A1mini AMS, AMS 2 Pro, AMS HT",
-       "price": 49.99,
-       "url": "https://www.amazon.com/dp/B0GJRVTW85"
+       "title": "3D Printer Desiccant Packs, Activated Alumina Desiccant Beads for Bambu AMS",
+       "price": 23.99,
+       "url": "https://www.amazon.com/dp/B0HPP8T6PZ"
       }
      ],
-     "current": 14.99,
+     "current": 19.99,
      "low": 9.99
     }
    }
@@ -3612,7 +3625,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:16:15+00:00",
+     "checked": "2026-12-29T17:23:11+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": "https://www.walmart.com/ip/Nexvoroi-3D-Printer-Extruder-Nozzle-Bambu-X1-P1-3-Pack-Silicone-Brass-Hardened-Steel-for-MK8-Ender-CR-10-3D/20987418134",
@@ -3708,24 +3721,24 @@
       ],
       [
        "2026-12-29",
-       12.89
+       12.58
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:16:19+00:00",
+     "checked": "2026-12-29T17:23:15+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
-     "url": "https://www.amazon.com/dp/B0DHBQKLV8",
+     "url": "https://www.amazon.com/dp/B0H6JZ6KRL",
      "results": [
+      {
+       "title": "2 Pack 0.4mm Hardened Steel Nozzle Hotend Kit for Bambu Lab A1 Mini/A1/A2L",
+       "price": 12.58,
+       "url": "https://www.amazon.com/dp/B0H6JZ6KRL"
+      },
       {
        "title": "2 Pack 0.4mm A1 Mini/A1/A2L Hotend Kit Hardened Steel Nozzle for Bambu Lab",
        "price": 12.89,
        "url": "https://www.amazon.com/dp/B0DHBQKLV8"
-      },
-      {
-       "title": "10PCS Hardened Steel Nozzles for Bambu Lab A1/A1 Mini, Quick Replacement Nozzles 0.2MM 0.4MM 0.6MM Nozzles for A1/A1 Mini 3D Printer",
-       "price": 12.99,
-       "url": "https://www.amazon.com/dp/B0DX1Z9V51"
       },
       {
        "title": "2PK 0.4mm Universal Standard Nozzle for Bambu Lab P2S/X2D/H2D/H2C/H2S/A1 Hotend Hardened Steel,Wear\u2011Resistant Stable Extrusion, Leak\u2011Free for Bambu P2S Nozzle for Bmabu lab 3D Printer Accessories",
@@ -3733,7 +3746,7 @@
        "url": "https://www.amazon.com/dp/B0G43ZFVHJ"
       }
      ],
-     "current": 12.89,
+     "current": 12.58,
      "low": 7.88
     }
    }
@@ -3762,7 +3775,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:16:29+00:00",
+     "checked": "2026-12-29T17:23:25+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": "https://www.walmart.com/ip/Mini-PEI-Powder-Coating-Build-Plate-184-X-184-Mm-7-24-X-7-24inchs-for-Bambu-Lab-A1-Textured-Spring-Steel-Sheet-1-x-Build-Plate-Gold/11033107658",
@@ -3858,15 +3871,20 @@
       ],
       [
        "2026-12-29",
-       14.79
+       14.62
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:16:33+00:00",
+     "checked": "2026-12-29T17:23:29+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
-     "url": "https://www.amazon.com/dp/B0D7L2R73Y",
+     "url": "https://www.amazon.com/dp/B0GZHV2K5X",
      "results": [
+      {
+       "title": "Thickened P2S/P1S Build Plate with QR Code for Bambu Lab, Double-Sided Textured PEI Plate for Bamboo Lab X2D/P1S/P2S/A1/X1C/P1P/X1/X1E 3D Printer, 10.12x10.12 inch 3D Printer Accessories.",
+       "price": 14.62,
+       "url": "https://www.amazon.com/dp/B0GZHV2K5X"
+      },
       {
        "title": "Upgraded Thicker Textured PEI Plate 0.77mm with QR Code for Bambu Lab P1S/P2S/P1P/P3C/X1/X1C/A1/X2D 3D Printer, 257x257mm Dual-Textured Plate, Heated Bed Magnetic Flexible Spring Steel PEI Sheet Plate",
        "price": 14.79,
@@ -3876,14 +3894,9 @@
        "title": "1 PCS Bamboo Textured PEI Plate with QR Code for P3C/X2D/P2S X1/X1C/P1P/A1/P1S Build Plate 256x256MM Excellent First-Layer Adhesion&Improved Durability for PLA, TPU, PETG,ABS,ect, for Bambu lab Plate",
        "price": 14.89,
        "url": "https://www.amazon.com/dp/B0HGNNTDZN"
-      },
-      {
-       "title": "for Bambu Lab Textured PEI Plate with QR Code 256x256mm \u2013 Double-Sided Spring Steel Build Plate for P3C/X2D/P2S/X1/X1C/P1P/P1S/A1 \u2013 Excellent First-Layer Adhesion for PLA, PETG, ABS, TPU & Nylon",
-       "price": 15.19,
-       "url": "https://www.amazon.com/dp/B0HC59G5YH"
       }
      ],
-     "current": 14.79,
+     "current": 14.62,
      "low": 12.23
     }
    }
@@ -3912,7 +3925,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:16:42+00:00",
+     "checked": "2026-12-29T17:23:38+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": "https://www.walmart.com/ip/3D-Printer-Dryer-Box-Precise-Humidity-Temperature-Monitor-for-Filaments-Storage/19225859683",
@@ -3928,9 +3941,9 @@
        "url": "https://www.walmart.com/ip/Luxshiny-Filament-Dryer-Ptfe-Connectors-Multi-for-3D-Printers-Compatible-Efficient-Durable-Home-Use-2Sets/20969454744"
       },
       {
-       "title": "3D Printer PLA/ABS/TPU Filament Vacuum Storage Bag Filament Dryer 11pcs",
-       "price": 16.96,
-       "url": "https://www.walmart.com/ip/3D-Printer-PLA-ABS-TPU-Filament-Vacuum-Storage-Bag-Filament-Dryer-11pcs/881331738"
+       "title": "Milisten Clear Airtight Filament Dryer Box for 3D Printer Filament Moisture and Storage Solution",
+       "price": 22.15,
+       "url": "https://www.walmart.com/ip/Milisten-Clear-Airtight-Filament-Dryer-Box-for-3D-Printer-Filament-Moisture-and-Storage-Solution/20626623095"
       }
      ],
      "current": 9.49,
@@ -4016,7 +4029,7 @@
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:16:46+00:00",
+     "checked": "2026-12-29T17:23:42+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": "https://www.amazon.com/dp/B08C9RZPMN",
@@ -4066,24 +4079,24 @@
       ],
       [
        "2026-12-29",
-       20.99
+       11.09
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:16:55+00:00",
+     "checked": "2026-12-29T17:23:50+00:00",
      "auto": true,
      "query": "bambu p2s",
-     "url": "https://www.walmart.com/ip/2-count-X2D-P2S-External-Exhaust-Fan-Air-Filters-for-Bambu-Lab-X2D-P2S-Layer-HEPA-13-Activated-Carbon-Effectively-Filters-VOCs-Odors-PM2-5-Ultrafine/21378812210",
+     "url": "https://www.walmart.com/ip/Homena-For-Bambu-Lab-P2S-Extruder-Sensor-Kit-with-Industrial-Grade-PCB-Components/20417024547",
      "results": [
+      {
+       "title": "Homena For Bambu Lab P2S Extruder Sensor Kit with Industrial Grade PCB Components",
+       "price": 11.09,
+       "url": "https://www.walmart.com/ip/Homena-For-Bambu-Lab-P2S-Extruder-Sensor-Kit-with-Industrial-Grade-PCB-Components/20417024547"
+      },
       {
        "title": "2 count X2D/P2S External Exhaust Fan Air Filters,for Bambu Lab X2D/P2S,-Layer HEPA 13+Activated Carbon,Effectively Filters VOCs,Odors,PM2.5&Ultrafine Particles,Ideal for ABS/PC/PA/PETG",
        "price": 20.99,
        "url": "https://www.walmart.com/ip/2-count-X2D-P2S-External-Exhaust-Fan-Air-Filters-for-Bambu-Lab-X2D-P2S-Layer-HEPA-13-Activated-Carbon-Effectively-Filters-VOCs-Odors-PM2-5-Ultrafine/21378812210"
-      },
-      {
-       "title": "CATPAN 2Pcs 0.4mm P2S H2S H2D Hotend, Detachable Hardened Steel Nozzle Print Head Hotend Extruder Kit for Bambu Lab P2S/H2S/H2D/H2D Combo/A1/Mini 3D Printer Accessories",
-       "price": 25.99,
-       "url": "https://www.walmart.com/ip/CATPAN-2Pcs-0-4mm-P2S-H2S-H2D-Hotend-Detachable-Hardened-Steel-Nozzle-Print-Head-Hotend-Extruder-Kit-Bambu-Lab-P2S-H2S-H2D-H2D-Combo-A1-Mini-3D-Print/20086669007"
       },
       {
        "title": "p2s Hotend Heating Assembly Ceramic Heater Base for Bambu P2S, Quick-Change Replacement with Thermistor Sensor & Heat-Insulating Base Clip for Bam bu Lab P2S 3D Printer Accessories",
@@ -4091,8 +4104,8 @@
        "url": "https://www.walmart.com/ip/p2s-Hotend-Heating-Assembly-Ceramic-Heater-Base-Bambu-P2S-Quick-Change-Replacement-Thermistor-Sensor-Heat-Insulating-Base-Clip-Bam-bu-Lab-P2S-3D-Prin/21752851160"
       }
      ],
-     "current": 20.99,
-     "low": 20.99
+     "current": 11.09,
+     "low": 11.09
     },
     "Amazon": {
      "history": [
@@ -4170,32 +4183,32 @@
       ],
       [
        "2026-12-29",
-       6.99
+       15.19
       ]
      ],
      "status": "ok",
-     "checked": "2026-12-29T07:16:58+00:00",
+     "checked": "2026-12-29T17:23:54+00:00",
      "auto": true,
      "query": "bambu p2s",
-     "url": "https://www.amazon.com/dp/B0GDV5TG6S",
+     "url": "https://www.amazon.com/dp/B0HP1V67N5",
      "results": [
       {
-       "title": "Air Filter for Bambu lab P2S,HEPA Activated Carbon Air Filter 3D Printer Replacement Accessory(2pcs)",
-       "price": 6.99,
-       "url": "https://www.amazon.com/dp/B0GDV5TG6S"
+       "title": "4-in-1 PTFE Adapter for Bambu Lab P2S H2D H2S H2C X2D X1 Series P1 Series",
+       "price": 15.19,
+       "url": "https://www.amazon.com/dp/B0HP1V67N5"
       },
       {
-       "title": "6PCS X2D P2S Nozzle Silicone Brushes for Bambu Lab X2D P2S Hotend 3D Printer Accessories, Quick-Release 3-Second Installation Cleaning Wipes for Bambus P2S X2D Nozzle Cleaning Tool",
-       "price": 14.99,
-       "url": "https://www.amazon.com/dp/B0GJ512GBR"
+       "title": "2-Pack 0.4mm Hotend for Bambu Lab P2S/X2D/H2D/H2S/A1/A1 Mini",
+       "price": 16.99,
+       "url": "https://www.amazon.com/dp/B0HHM8WXXG"
       },
       {
-       "title": "3PK 0.2+0.4+0.6mm P2S Hotend Kit for Bambu Lab P2S/X2D/H2D/H2S/H2C Anti-Clogging & Leak-Proof Design for Bambu Lab P2S Nozzle Hardened Steel Wear-Resistant P2S Extruder Kit for Bambu P2S Combo",
+       "title": "Upgrade Hardened Steel Hotend Nozzle Kit for Bambu Lab X2D/P2S/H2D/H2S/H2C/A1/A1 mini 3D Printers\u2013 Full-Metal Integrated Hotend with Silicone Covers, Cleaning Needle & Tweezers- 0.4mm",
        "price": 18.99,
-       "url": "https://www.amazon.com/dp/B0G482ZWVG"
+       "url": "https://www.amazon.com/dp/B0HHD2HHFH"
       }
      ],
-     "current": 6.99,
+     "current": 15.19,
      "low": 6.99
     }
    }
