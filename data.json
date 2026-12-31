@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-31T17:19:39+00:00",
+ "updated": "2026-12-31T23:43:08+00:00",
  "errors": [],
  "auto_search": {
   "Walmart": {
-   "ok": 25,
-   "no matching results": 2
+   "blocked": 27
   },
   "Amazon": {
-   "error": 25,
-   "no results": 2
+   "error": 23,
+   "no results": 2,
+   "ok": 2
   }
  },
  "items": [
@@ -43,8 +43,8 @@
        7.98
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:14:02+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:38:04+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": "https://www.walmart.com/ip/Uxcell-2pcs-3mm-Basswood-Plywood-Sheets-4-x-4-x-1-8-Thin-Unfinished-Plywood-Boards-Craft-Wood-Sheet-Laser-CNC-Cutting-Wood-Engraving-Burning-Drawing/19399853254",
@@ -160,7 +160,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:14:05+00:00",
+     "checked": "2026-12-31T23:38:07+00:00",
      "auto": true,
      "query": "basswood plywood 3mm",
      "url": "https://www.amazon.com/dp/B0DN1KTC4Y",
@@ -217,8 +217,8 @@
        14.68
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:14:13+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:38:14+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": "https://www.walmart.com/ip/PAMINGONO-Walnut-Plywood-Sheets-Unfinished-Wood-Boards-for-DIY-Woodworking-and-Painting/21243974306",
@@ -322,7 +322,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:14:16+00:00",
+     "checked": "2026-12-31T23:38:17+00:00",
      "auto": true,
      "query": "walnut plywood sheets laser",
      "url": "https://www.amazon.com/dp/B0GZVVT3KC",
@@ -379,8 +379,8 @@
        9.0
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:14:25+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:38:25+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": "https://www.walmart.com/ip/Pavilion-Gift-Company-50-Years-4-x-4-Slate-Engraved-Drink-Cup-Coaster-Milestone-Birthday-Party-Bar-Accessory/13172718927",
@@ -496,7 +496,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:14:28+00:00",
+     "checked": "2026-12-31T23:38:28+00:00",
      "auto": true,
      "query": "slate coasters",
      "url": "https://www.amazon.com/dp/B07Y2X16SD",
@@ -553,8 +553,8 @@
        8.99
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:14:37+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:38:35+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": "https://www.walmart.com/ip/Cork-Coasters-for-Drinks-12-Pack-Absorbent-Heat-Resistant-Coasters-for-Coffee-Table-Eco-Friendly-Blank-Bulk-Coasters-for-Crafts-Housewarming-Gift/20293610360",
@@ -670,7 +670,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:14:40+00:00",
+     "checked": "2026-12-31T23:38:38+00:00",
      "auto": true,
      "query": "cork coasters blank",
      "url": "https://www.amazon.com/dp/B08PZ15J2N",
@@ -727,8 +727,8 @@
        8.25
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:14:49+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:38:45+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": "https://www.walmart.com/ip/Duco-USA-Made-Clear-Cast-Acrylic-Sheet-1-8-Inch-Thick-12-x-12-1-Pack-Transparent-Plexiglass-Sheet-Lightweight-Acrylic-Board-Window-Replacements-Displ/18783566560",
@@ -852,7 +852,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:14:52+00:00",
+     "checked": "2026-12-31T23:38:48+00:00",
      "auto": true,
      "query": "cast acrylic sheet 1/8",
      "url": "https://www.amazon.com/dp/B0BYSCZKPP",
@@ -909,8 +909,8 @@
        8.88
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:15:02+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:38:57+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": "https://www.walmart.com/ip/GAXIRE-Aluminum-Blank-Stamping-and-Business-for-20pcs-Cards-Engraving-Black/21265658264",
@@ -1018,7 +1018,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:15:05+00:00",
+     "checked": "2026-12-31T23:39:00+00:00",
      "auto": true,
      "query": "anodized aluminum business card blanks",
      "url": "https://www.amazon.com/dp/B07D4989XR",
@@ -1075,8 +1075,8 @@
        10.0
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:15:14+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:39:08+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": "https://www.walmart.com/ip/HTVRONT-12-x-12-Feet-Transfer-Tape-Vinyl-Blue-Alignment-Grid-Transfer-paper-Perfect-Self-Adhesive-Vinyl-Signs-Stickers-Decals-Walls-Doors-Windows/416037684",
@@ -1179,8 +1179,8 @@
        5.99
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-31T17:15:17+00:00",
+     "status": "no results",
+     "checked": "2026-12-31T23:39:11+00:00",
      "auto": true,
      "query": "transfer tape paper",
      "url": "https://www.amazon.com/dp/B0CWJXVL9G",
@@ -1212,8 +1212,8 @@
    "prices": {
     "Walmart": {
      "history": [],
-     "status": "no matching results",
-     "checked": "2026-12-31T17:15:29+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:39:21+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": null
@@ -1293,8 +1293,8 @@
        24.99
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-31T17:15:32+00:00",
+     "status": "no results",
+     "checked": "2026-12-31T23:39:24+00:00",
      "auto": true,
      "query": "xtool s1",
      "url": "https://www.amazon.com/dp/B0HM6NKGV6",
@@ -1326,8 +1326,8 @@
    "prices": {
     "Walmart": {
      "history": [],
-     "status": "no matching results",
-     "checked": "2026-12-31T17:15:40+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:39:31+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": null
@@ -1416,7 +1416,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:15:43+00:00",
+     "checked": "2026-12-31T23:39:35+00:00",
      "auto": true,
      "query": "xtool smoke purifier",
      "url": "https://www.amazon.com/dp/B0G4GQBP44",
@@ -1473,8 +1473,8 @@
        15.98
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:15:54+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:39:44+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": "https://www.walmart.com/ip/SOPOTUTU-4Pcs-Walnut-Wood-Boards-for-DIY-Crafts-Solid-Hardwood-with-Natural-Grain-Pattern/20968668961",
@@ -1582,7 +1582,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:15:57+00:00",
+     "checked": "2026-12-31T23:39:47+00:00",
      "auto": true,
      "query": "walnut lumber",
      "url": "https://www.amazon.com/dp/B08SVQBVJN",
@@ -1639,8 +1639,8 @@
        6.09
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:16:06+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:39:55+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": "https://www.walmart.com/ip/Camnix-Cutting-Board-Oil-Food-Grade-Mineral-Oil-Cutting-Board-Enriched-Lemon-Orange-Oils-Butcher-Block-Oil-Conditioner-Mineral-Oil-Restores-Protects/19408109648",
@@ -1744,7 +1744,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:16:09+00:00",
+     "checked": "2026-12-31T23:39:58+00:00",
      "auto": true,
      "query": "food grade mineral oil",
      "url": "https://www.amazon.com/dp/B08SHHYV4W",
@@ -1805,8 +1805,8 @@
        6.78
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:16:20+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:40:08+00:00",
      "auto": true,
      "query": "board butter",
      "url": "https://www.walmart.com/ip/Cutting-Board-Wax-and-Conditioner-Butter-for-Boards-Butcher-Block-Utensils-and-Kitchen-Counter-Food-Safe-Care/21153657582",
@@ -1910,7 +1910,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:16:23+00:00",
+     "checked": "2026-12-31T23:40:11+00:00",
      "auto": true,
      "query": "board butter",
      "url": "https://www.amazon.com/dp/B0D123JLG1",
@@ -1967,8 +1967,8 @@
        6.26
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:16:32+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:40:18+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": "https://www.walmart.com/ip/Titebond-III-Ultimate-Tan-Wood-Glue-8-oz/20371066",
@@ -2060,7 +2060,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:16:35+00:00",
+     "checked": "2026-12-31T23:40:21+00:00",
      "auto": true,
      "query": "titebond iii",
      "url": "https://www.amazon.com/dp/B07587361G",
@@ -2121,8 +2121,8 @@
        7.59
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:16:46+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:40:32+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": "https://www.walmart.com/ip/Zyllora-N329082-Bearing-Housing-for-DWE6421-DWE6423-DCW210-Random-Orbital-Sander-Black-2-PCS/21414023346",
@@ -2226,7 +2226,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:16:49+00:00",
+     "checked": "2026-12-31T23:40:35+00:00",
      "auto": true,
      "query": "random orbital sander",
      "url": "https://www.amazon.com/dp/B0CYPXWNR9",
@@ -2283,8 +2283,8 @@
        2.89
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:16:59+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:40:43+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": "https://www.walmart.com/ip/Plorith-Foam-Interface-Pad-5-inch-Suitable-for-Use-with-Sanding-Discs-to-Provide-Vibration-Dampening/21051870904",
@@ -2388,7 +2388,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:17:02+00:00",
+     "checked": "2026-12-31T23:40:46+00:00",
      "auto": true,
      "query": "sanding discs 5 inch",
      "url": "https://www.amazon.com/dp/B0HK3KRJ2T",
@@ -2468,8 +2468,8 @@
        3.49
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:17:13+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:40:56+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": "https://www.walmart.com/ip/Hyper-Tough-6-inch-F-style-Bar-Clamp-with-Comfort-Grip-Handle/18751502981",
@@ -2573,7 +2573,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:17:16+00:00",
+     "checked": "2026-12-31T23:40:59+00:00",
      "auto": true,
      "query": "bar clamps",
      "url": "https://www.amazon.com/dp/B0DZ1SC9J9",
@@ -2640,8 +2640,8 @@
        23.0
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:17:28+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:41:09+00:00",
      "auto": true,
      "query": "trim router",
      "url": "https://www.walmart.com/ip/Upgraded-Compact-Trim-Router-for-Woodworking/21474619534",
@@ -2753,7 +2753,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:17:31+00:00",
+     "checked": "2026-12-31T23:41:12+00:00",
      "auto": true,
      "query": "trim router",
      "url": "https://www.amazon.com/dp/B08V4XB5NW",
@@ -2810,8 +2810,8 @@
        23.99
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:17:40+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:41:20+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": "https://www.walmart.com/ip/Rolio-Deep-Pour-Epoxy-Resin-Epoxy-Resin-Kit-for-Wood-Casting-Coating-River-Table-Jewelry-Clear-Resin-Epoxy-for-Crafts-DIY-Projects-51-oz/19647867558",
@@ -2927,7 +2927,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:17:43+00:00",
+     "checked": "2026-12-31T23:41:23+00:00",
      "auto": true,
      "query": "deep pour epoxy",
      "url": "https://www.amazon.com/dp/B0HCN6PNDB",
@@ -2984,8 +2984,8 @@
        3.89
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:17:52+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:41:30+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": "https://www.walmart.com/ip/Cutting-Board-Feet-Fmnung-Non-Slip-Rubber-Feet-Screws-Wood-Cutting-Boards-Aluminum-Shock-Absorbing-Pads-2cm-Diameter-Easy-Install-Protects-Countertop/20778703943",
@@ -3101,7 +3101,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:17:55+00:00",
+     "checked": "2026-12-31T23:41:33+00:00",
      "auto": true,
      "query": "cutting board feet",
      "url": "https://www.amazon.com/dp/B0GK7PM9F1",
@@ -3204,8 +3204,8 @@
        14.99
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:18:07+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:41:43+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": "https://www.walmart.com/ip/Bambu-Lab-Filament-Carft-3D-Printer-PLA-Basic-Brown-A00-N0-1-75-1000-SPLFREE/18011713995",
@@ -3308,8 +3308,8 @@
        23.79
       ]
      ],
-     "status": "no results",
-     "checked": "2026-12-31T17:18:10+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-31T23:41:47+00:00",
      "auto": true,
      "query": "bambu pla",
      "url": "https://www.amazon.com/dp/B0FGTQCYXW",
@@ -3382,15 +3382,6 @@
      "posted": "2026-12-25T14:39:52+00:00",
      "source": "Slickdeals",
      "query": "petg filament"
-    },
-    {
-     "title": "4kg Sunlu PETG Filament (Black) + 500g Easy PA Engineering Filament $37.99 w/ Prime s/h",
-     "url": "https://slickdeals.net/f/20584752-4kg-sunlu-petg-filament-black-500g-easy-pa-engineering-filament-37-99-w-prime-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
-     "store": "Amazon",
-     "price": 37.99,
-     "posted": "2026-12-24T19:52:10+00:00",
-     "source": "Slickdeals",
-     "query": "petg filament"
     }
    ],
    "prices": {
@@ -3421,8 +3412,8 @@
        99.99
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:18:19+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:41:54+00:00",
      "auto": true,
      "query": "petg hf",
      "url": "https://www.walmart.com/ip/10KG-HF-PETG-Filament-Bundle-Black-Rapid-50-400mm-s-for-Bambu-Lab/21309761389",
@@ -3527,8 +3518,8 @@
        13.99
       ]
      ],
-     "status": "no results",
-     "checked": "2026-12-31T17:18:22+00:00",
+     "status": "error: HTTPError",
+     "checked": "2026-12-31T23:41:57+00:00",
      "auto": true,
      "query": "petg hf",
      "url": "https://www.amazon.com/dp/B0FDWL1L8L",
@@ -3604,8 +3595,8 @@
        12.99
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:18:32+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:42:05+00:00",
      "auto": true,
      "query": "silk pla",
      "url": "https://www.walmart.com/ip/Cailab-PLA-Silk-3D-Printer-Filaments-0-44lb-200G-Spool-for-FDM-3D-Printer-Bluish-Violet-1-Count/16857865348",
@@ -3716,8 +3707,8 @@
        15.29
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-31T17:18:35+00:00",
+     "status": "ok",
+     "checked": "2026-12-31T23:42:09+00:00",
      "auto": true,
      "query": "silk pla",
      "url": "https://www.amazon.com/dp/B07KFX5THQ",
@@ -3788,8 +3779,8 @@
        23.39
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:18:46+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:42:19+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": "https://www.walmart.com/ip/Bambu-Lab-Filament-Carft-3D-Printer-Bambu-TPU-for-AMS-Blue-U02-B0-1-75-1000-SPL/18186855065",
@@ -3893,7 +3884,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:18:49+00:00",
+     "checked": "2026-12-31T23:42:22+00:00",
      "auto": true,
      "query": "bambu ams",
      "url": "https://www.amazon.com/dp/B0D8VMLFSS",
@@ -3950,8 +3941,8 @@
        7.79
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:18:57+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:42:29+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": "https://www.walmart.com/ip/Nexvoroi-3D-Printer-Extruder-Nozzle-Bambu-X1-P1-3-Pack-Silicone-Brass-Hardened-Steel-for-MK8-Ender-CR-10-3D/20987418134",
@@ -4059,7 +4050,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:19:00+00:00",
+     "checked": "2026-12-31T23:42:32+00:00",
      "auto": true,
      "query": "bambu hardened nozzle",
      "url": "https://www.amazon.com/dp/B0GS8B6VNV",
@@ -4116,8 +4107,8 @@
        10.74
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:19:10+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:42:40+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": "https://www.walmart.com/ip/Mini-PEI-Powder-Coating-Build-Plate-184-X-184-Mm-7-24-X-7-24inchs-for-Bambu-Lab-A1-Textured-Spring-Steel-Sheet-1-x-Build-Plate-Gold/11033107658",
@@ -4225,7 +4216,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:19:13+00:00",
+     "checked": "2026-12-31T23:42:43+00:00",
      "auto": true,
      "query": "textured pei plate bambu",
      "url": "https://www.amazon.com/dp/B0DG4VQ9CF",
@@ -4282,8 +4273,8 @@
        9.49
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:19:22+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:42:51+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": "https://www.walmart.com/ip/3D-Printer-Dryer-Box-Precise-Humidity-Temperature-Monitor-for-Filaments-Storage/19225859683",
@@ -4394,8 +4385,8 @@
        37.99
       ]
      ],
-     "status": "error: HTTPError",
-     "checked": "2026-12-31T17:19:25+00:00",
+     "status": "ok",
+     "checked": "2026-12-31T23:42:55+00:00",
      "auto": true,
      "query": "filament dryer",
      "url": "https://www.amazon.com/dp/B08C9RZPMN",
@@ -4412,7 +4403,7 @@
       },
       {
        "title": "Creality Filament Dryer Box Space Pi SE 2026",
-       "price": 38.99,
+       "price": 39.99,
        "url": "https://www.amazon.com/dp/B0GHTWQNR7"
       }
      ],
@@ -4456,8 +4447,8 @@
        20.99
       ]
      ],
-     "status": "ok",
-     "checked": "2026-12-31T17:19:33+00:00",
+     "status": "blocked",
+     "checked": "2026-12-31T23:43:02+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": "https://www.walmart.com/ip/2-count-X2D-P2S-External-Exhaust-Fan-Air-Filters-for-Bambu-Lab-X2D-P2S-Layer-HEPA-13-Activated-Carbon-Effectively-Filters-VOCs-Odors-PM2-5-Ultrafine/21378812210",
@@ -4569,7 +4560,7 @@
       ]
      ],
      "status": "error: HTTPError",
-     "checked": "2026-12-31T17:19:36+00:00",
+     "checked": "2026-12-31T23:43:05+00:00",
      "auto": true,
      "query": "bambu p2s",
      "url": "https://www.amazon.com/dp/B0GVNDTNFW",
